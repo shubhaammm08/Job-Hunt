@@ -5039,5 +5039,74 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4495397942": {
+    "first_seen": "2026-11-29T12:26:48+00:00",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4495397942",
+    "score": 3.0,
+    "reason": "Wrong location and primary focus is data analysis rather than target software roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495849000": {
+    "first_seen": "2026-11-29T12:26:48+00:00",
+    "company": "HP",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4495849000",
+    "score": 4.0,
+    "reason": "Role is located in Bengaluru while candidate targets Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4494200448": {
+    "first_seen": "2026-11-29T12:26:48+00:00",
+    "company": "TalentRabbit",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4494200448",
+    "score": 4.0,
+    "reason": "Job location is Bengaluru, failing the candidate's geographic preference.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
