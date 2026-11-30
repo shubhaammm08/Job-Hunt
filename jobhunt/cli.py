@@ -176,13 +176,15 @@ def cmd_run(args) -> int:
 
     # ---- 1. fetch
     print("\n[1/5] fetching boards & registered sources")
+    raw_platforms = getattr(args, "platforms", None)
+    platforms_set = {p.strip().lower() for p in raw_platforms.split(",") if p.strip()} if raw_platforms else None
     if args.mock:
         jobs = fetch_all_mock()
     else:
         companies = _cfg(cfg.get("companies_file", "companies.yaml")).get("companies") or []
-        jobs = fetch_all(companies) if companies else []
+        jobs = fetch_all(companies) if (companies and (platforms_set is None or "ats" in platforms_set)) else []
         from .sources import REGISTRY
-        source_jobs = REGISTRY.fetch_all_sources(cfg)
+        source_jobs = REGISTRY.fetch_all_sources(cfg, platforms=platforms_set)
         jobs.extend(source_jobs)
     scanned = len(jobs)
     if not scanned:
@@ -572,6 +574,7 @@ def main(argv=None) -> int:
     sr.add_argument("--whatsapp", action="store_true", help="send digest/high-match alerts to WhatsApp")
     sr.add_argument("--telegram", action="store_true", help="send digest/high-match alerts to Telegram")
     sr.add_argument("--limit", type=int, help="cap jobs sent to the LLM (cost guard)")
+    sr.add_argument("--platforms", help="comma-separated platform groups to scan: naukri,linkedin,ats,remote")
     sr.set_defaults(func=cmd_run)
 
     sa = sub.add_parser("applied", help="mark a job_id as applied")

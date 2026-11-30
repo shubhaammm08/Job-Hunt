@@ -394,6 +394,17 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
                 self._send_json(400, {"success": False, "error": "Invalid JSON body"})
                 return
 
+            allowed_platforms = {"naukri", "linkedin", "ats", "remote"}
+            selected_platforms: list[str] = []
+            if "platforms" in req_data:
+                raw_platforms = req_data.get("platforms")
+                if not isinstance(raw_platforms, list) or not all(
+                    isinstance(p, str) and p.strip().lower() in allowed_platforms for p in raw_platforms
+                ):
+                    self._send_json(400, {"success": False, "error": "Invalid platforms list"})
+                    return
+                selected_platforms = sorted({p.strip().lower() for p in raw_platforms})
+
             with PIPELINE_STATUS_LOCK:
                 if PIPELINE_STATUS.get("is_running"):
                     self._send_json(409, {
@@ -403,24 +414,53 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
                     })
                     return
 
+                with SEEN_LOCK:
+                    pre_seen = load_json_safe(ROOT / "seen.json")
+                pre_ids = set(pre_seen.keys()) if isinstance(pre_seen, dict) else set()
+
+                plat_label = ", ".join(selected_platforms) if selected_platforms else "all platforms"
                 PIPELINE_STATUS["is_running"] = True
                 PIPELINE_STATUS["status"] = "running"
                 PIPELINE_STATUS["started_at"] = datetime.now(timezone.utc).isoformat()
                 PIPELINE_STATUS["finished_at"] = None
                 PIPELINE_STATUS["error"] = None
-                PIPELINE_STATUS["message"] = "Scanning Naukri, LinkedIn, and ATS boards..."
+                PIPELINE_STATUS["platforms"] = selected_platforms
+                PIPELINE_STATUS["new_jobs"] = []
+                PIPELINE_STATUS["new_count"] = 0
+                PIPELINE_STATUS["message"] = f"Scanning {plat_label}..."
 
             def _bg_pipeline_run():
                 cmd = [sys.executable, "-m", "jobhunt", "run"]
+                if selected_platforms:
+                    cmd.extend(["--platforms", ",".join(selected_platforms)])
                 try:
                     res = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True)
+                    new_jobs_list: list[dict[str, Any]] = []
+                    if res.returncode == 0:
+                        with SEEN_LOCK:
+                            post_seen = load_json_safe(ROOT / "seen.json")
+                        if isinstance(post_seen, dict):
+                            for jid, meta in post_seen.items():
+                                if jid not in pre_ids and isinstance(meta, dict):
+                                    new_jobs_list.append({
+                                        "job_id": jid,
+                                        "title": meta.get("title", "Untitled Role"),
+                                        "company": meta.get("company", "Unknown Company"),
+                                        "location": meta.get("location", ""),
+                                        "url": meta.get("url", ""),
+                                        "score": meta.get("score", 0.0),
+                                        "platform": meta.get("platform", jid.split(":", 1)[0] if ":" in jid else ""),
+                                    })
+                            new_jobs_list.sort(key=lambda x: float(x.get("score") or 0.0), reverse=True)
                     with PIPELINE_STATUS_LOCK:
                         PIPELINE_STATUS["is_running"] = False
                         PIPELINE_STATUS["status"] = "completed" if res.returncode == 0 else "error"
                         PIPELINE_STATUS["finished_at"] = datetime.now(timezone.utc).isoformat()
                         PIPELINE_STATUS["exit_code"] = res.returncode
+                        PIPELINE_STATUS["new_jobs"] = new_jobs_list
+                        PIPELINE_STATUS["new_count"] = len(new_jobs_list)
                         if res.returncode == 0:
-                            PIPELINE_STATUS["message"] = "Scan completed successfully!"
+                            PIPELINE_STATUS["message"] = f"Scan complete: {len(new_jobs_list)} new job(s) added."
                         else:
                             PIPELINE_STATUS["message"] = "Scan finished with errors."
                             PIPELINE_STATUS["error"] = res.stderr[-400:] if res.stderr else "Unknown error"
@@ -436,7 +476,8 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
             self._send_json(200, {
                 "success": True,
                 "status": "running",
-                "message": "Full fresh scan started in background."
+                "platforms": selected_platforms,
+                "message": f"Full fresh scan started ({plat_label})."
             })
             return
 

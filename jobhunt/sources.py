@@ -1061,7 +1061,25 @@ class SourceRegistry:
         for name, slug, tier in ai_sources:
             self._register(CredentialGuardedAdapter(name, slug, "ai_specific", tier=tier))
 
-    def fetch_all_sources(self, config: dict[str, Any], max_workers: int = 8) -> list[Job]:
+    @staticmethod
+    def _matches_platform_filter(name: str, adapter: BaseSourceAdapter, platforms: set[str] | None) -> bool:
+        if not platforms:
+            return True
+        low = name.lower()
+        if "naukri" in low:
+            return "naukri" in platforms
+        if "linkedin" in low:
+            return "linkedin" in platforms
+        if getattr(adapter, "category", "") == "direct_ats":
+            return "ats" in platforms
+        return "remote" in platforms
+
+    def fetch_all_sources(
+        self,
+        config: dict[str, Any],
+        max_workers: int = 8,
+        platforms: set[str] | None = None,
+    ) -> list[Job]:
         """Fetch all configured and active sources concurrently with failure isolation."""
         all_jobs: list[Job] = []
 
@@ -1076,7 +1094,7 @@ class SourceRegistry:
 
         active_adapters = [
             (name, ad) for name, ad in self.adapters.items()
-            if name not in DISABLED_PAYWALLED_SOURCES
+            if name not in DISABLED_PAYWALLED_SOURCES and self._matches_platform_filter(name, ad, platforms)
         ]
         with ThreadPoolExecutor(max_workers=max_workers) as pool:
             futures = [pool.submit(_fetch_safe, name, ad) for name, ad in active_adapters]

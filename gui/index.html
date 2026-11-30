@@ -6052,50 +6052,71 @@
     </div>
   </div>
 
-  <!-- Modal: Early Morning On-Demand Cloud Scan -->
-  <div class="modal-backdrop" id="modal-cloud-scan" onclick="if(event.target===this)closeCloudScanModal()">
-    <div class="modal-card" style="max-width:540px;" role="dialog" aria-modal="true" aria-labelledby="cloud-scan-title">
+  <!-- Modal: Simple Platform Selector for Job Scan -->
+  <div class="modal-backdrop" id="modal-scan-platforms" onclick="if(event.target===this)closeScanPlatformModal()">
+    <div class="modal-card" style="max-width:460px;" role="dialog" aria-modal="true" aria-labelledby="scan-platform-title">
       <div class="modal-header">
         <div>
-          <h2 id="cloud-scan-title" style="font-size:16px;font-weight:800;color:var(--text-main);">Early Morning Cloud Scan</h2>
-          <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">Trigger fresh autonomous job ingestion before the 9:00 AM schedule</div>
+          <h2 id="scan-platform-title" style="font-size:16px;font-weight:800;color:var(--text-main);">Scan Fresh Jobs</h2>
+          <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">Select platforms to scan and fetch new openings</div>
         </div>
-        <button class="modal-close-btn" onclick="closeCloudScanModal()" aria-label="Close modal">
+        <button class="modal-close-btn" onclick="closeScanPlatformModal()" aria-label="Close modal">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="18" y1="6" x2="6" y2="18" />
             <line x1="6" y1="6" x2="18" y2="18" />
           </svg>
         </button>
       </div>
-      <div style="font-size:13px;color:var(--text-secondary);display:flex;flex-direction:column;gap:12px;line-height:1.5;">
-        <div id="cloud-scan-msg" style="display:none;padding:8px 12px;border-radius:8px;background:rgba(239,68,68,0.1);color:var(--accent-red,#ef4444);font-size:12px;border:1px solid rgba(239,68,68,0.25);"></div>
-        
-        <!-- Direct 1-Click Option -->
-        <div style="background:var(--bg-surface-subtle);border:1px solid var(--border-subtle);border-radius:10px;padding:12px 14px;">
-          <div style="font-weight:700;font-size:13px;color:var(--text-main);margin-bottom:4px;">1-Click Launch on GitHub Actions</div>
-          <div style="font-size:12px;color:var(--text-muted);margin-bottom:10px;">Launch directly on GitHub's cloud without saving any tokens on this device:</div>
-          <a href="https://github.com/shubhaammm08/Job-Hunt/actions/workflows/jobhunter.yml" target="_blank" rel="noopener noreferrer" class="btn-applied-export" style="background:var(--accent-indigo,#4F46E5);color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:6px;">
-            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-            </svg>
-            <span>Open GitHub Actions &amp; Run</span>
-          </a>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:13px;">
+        <label style="display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:8px;background:var(--bg-surface-subtle);border:1px solid var(--border-subtle);cursor:pointer;font-weight:700;color:var(--text-main);">
+          <span>Select All Platforms</span>
+          <input type="checkbox" id="scan-plat-all" checked onchange="toggleAllScanPlatforms(this.checked)" style="width:16px;height:16px;accent-color:var(--accent-indigo,#4F46E5);cursor:pointer;" />
+        </label>
+
+        <div style="display:flex;flex-direction:column;gap:8px;" id="scan-platform-list">
+          <label style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;border:1px solid var(--border-subtle);background:var(--bg-card);cursor:pointer;">
+            <input type="checkbox" class="scan-plat-cb" value="naukri" checked onchange="syncScanSelectAllState()" style="width:16px;height:16px;accent-color:var(--accent-indigo,#4F46E5);cursor:pointer;" />
+            <div style="flex:1;">
+              <div style="font-weight:700;color:var(--text-main);">Naukri</div>
+              <div style="font-size:11.5px;color:var(--text-muted);">India job listings &amp; fresher/graduate openings</div>
+            </div>
+          </label>
+
+          <label style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;border:1px solid var(--border-subtle);background:var(--bg-card);cursor:pointer;">
+            <input type="checkbox" class="scan-plat-cb" value="linkedin" checked onchange="syncScanSelectAllState()" style="width:16px;height:16px;accent-color:var(--accent-indigo,#4F46E5);cursor:pointer;" />
+            <div style="flex:1;">
+              <div style="font-weight:700;color:var(--text-main);">LinkedIn</div>
+              <div style="font-size:11.5px;color:var(--text-muted);">India &amp; global engineering roles</div>
+            </div>
+          </label>
+
+          <label style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;border:1px solid var(--border-subtle);background:var(--bg-card);cursor:pointer;">
+            <input type="checkbox" class="scan-plat-cb" value="ats" checked onchange="syncScanSelectAllState()" style="width:16px;height:16px;accent-color:var(--accent-indigo,#4F46E5);cursor:pointer;" />
+            <div style="flex:1;">
+              <div style="font-weight:700;color:var(--text-main);">Direct Company ATS</div>
+              <div style="font-size:11.5px;color:var(--text-muted);">Greenhouse, Ashby &amp; Lever career boards</div>
+            </div>
+          </label>
+
+          <label style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;border:1px solid var(--border-subtle);background:var(--bg-card);cursor:pointer;">
+            <input type="checkbox" class="scan-plat-cb" value="remote" checked onchange="syncScanSelectAllState()" style="width:16px;height:16px;accent-color:var(--accent-indigo,#4F46E5);cursor:pointer;" />
+            <div style="flex:1;">
+              <div style="font-weight:700;color:var(--text-main);">Remote &amp; Startup Boards</div>
+              <div style="font-size:11.5px;color:var(--text-muted);">Remotive, Himalayas, Hacker News &amp; AI boards</div>
+            </div>
+          </label>
         </div>
 
-        <!-- 1-Tap Dashboard Trigger (With Saved PAT) -->
-        <div style="background:var(--bg-surface-subtle);border:1px solid var(--border-subtle);border-radius:10px;padding:12px 14px;">
-          <div style="font-weight:700;font-size:13px;color:var(--text-main);margin-bottom:4px;">1-Tap In-Dashboard Trigger (1-Time Setup)</div>
-          <div style="font-size:12px;color:var(--text-muted);margin-bottom:8px;">Save a GitHub Personal Access Token (classic or fine-grained with Actions write permission) to trigger scans directly from this button without leaving the dashboard:</div>
-          <input type="password" id="github-pat-input" placeholder="github_pat_... or ghp_..." style="width:100%;box-sizing:border-box;padding:8px 10px;border-radius:6px;border:1px solid var(--border-subtle);background:var(--bg-card);color:var(--text-main);font-family:var(--font-mono);font-size:12px;margin-bottom:8px;" />
-          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-            <button onclick="saveGitHubPatAndTrigger()" class="btn-applied-export" style="background:var(--accent-emerald,#059669);color:#fff;font-weight:700;padding:6px 14px;border-radius:6px;">
-              <span>Save &amp; Trigger Cloud Scan</span>
-            </button>
-            <button id="btn-clear-pat" onclick="clearGitHubPat()" class="btn-applied-export" style="display:none;background:transparent;border:1px solid var(--border-subtle);color:var(--text-muted);padding:6px 12px;border-radius:6px;">
-              <span>Remove Saved Token</span>
-            </button>
-          </div>
-          <div style="font-size:11px;color:var(--text-muted);margin-top:6px;">Stored securely only in this browser's localStorage. Never sent to any third party.</div>
+        <div id="scan-plat-error" style="display:none;font-size:12px;color:var(--accent-red,#ef4444);padding:4px 2px;">Please select at least one platform to scan.</div>
+
+        <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:4px;">
+          <button type="button" onclick="closeScanPlatformModal()" class="btn-applied-export" style="background:transparent;border:1px solid var(--border-subtle);color:var(--text-muted);padding:8px 14px;border-radius:8px;">Cancel</button>
+          <button type="button" id="btn-start-platform-scan" onclick="executeSelectedPlatformScan()" class="btn-scan-pipeline" style="padding:8px 18px;border-radius:8px;">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+            <span>Scan Selected</span>
+          </button>
         </div>
       </div>
     </div>
@@ -6450,20 +6471,28 @@
       <div class="bin-progress-track">
         <div class="bin-progress-bar" id="bin-progress-bar" style="width: 15%;"></div>
       </div>
-      <div class="bin-telemetry-row">
+      <div class="bin-telemetry-row" id="bin-telemetry-row">
         <span class="bin-telemetry-stage" id="bin-telemetry-stage">
           <span class="status-pulse-dot"></span>
           <span id="bin-stage-text">Connecting to scraper...</span>
         </span>
         <span class="bin-telemetry-percent" id="bin-telemetry-percent">15%</span>
       </div>
-      <div class="bin-loader-actions">
+      <div id="bin-loader-results" style="display:none;text-align:left;margin-top:12px;">
+        <div id="bin-results-note" style="font-size:12px;color:var(--text-muted);margin-bottom:8px;"></div>
+        <div id="bin-results-list" style="max-height:220px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;"></div>
+      </div>
+      <div class="bin-loader-actions" id="bin-loader-actions-running">
         <button class="btn-loader-minimize" onclick="closeBinLoaderModal()" title="Keep running in the background">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <line x1="5" y1="12" x2="19" y2="12" />
           </svg>
           <span>Run in Background</span>
         </button>
+      </div>
+      <div class="bin-loader-actions" id="bin-loader-actions-done" style="display:none;gap:8px;">
+        <button class="btn-loader-minimize" onclick="closeBinLoaderModal()">Close</button>
+        <button class="btn-scan-pipeline" onclick="viewFreshScannedJobs()" style="padding:7px 14px;border-radius:8px;font-size:12.5px;">View in Fresh Feed</button>
       </div>
     </div>
   </div>
@@ -8623,6 +8652,14 @@
     function openBinLoaderModal(title, subtitle, initialPercent, initialStage) {
       const modal = document.getElementById('bin-loader-modal');
       if (!modal) return;
+      const resultsBox = document.getElementById('bin-loader-results');
+      const runActions = document.getElementById('bin-loader-actions-running');
+      const doneActions = document.getElementById('bin-loader-actions-done');
+      const telemetryRow = document.getElementById('bin-telemetry-row');
+      if (resultsBox) resultsBox.style.display = 'none';
+      if (runActions) runActions.style.display = 'flex';
+      if (doneActions) doneActions.style.display = 'none';
+      if (telemetryRow) telemetryRow.style.display = 'flex';
       if (title) {
         const titleEl = document.getElementById('bin-loader-title');
         if (titleEl) titleEl.innerText = title;
@@ -8633,6 +8670,64 @@
       }
       updateBinLoaderProgress(initialPercent || 15, initialStage || 'Connecting...');
       modal.classList.add('open');
+    }
+
+    function showBinLoaderScanResults(newJobs = [], noteText = '') {
+      const modal = document.getElementById('bin-loader-modal');
+      if (!modal) return;
+      updateBinLoaderProgress(100, 'Scan complete');
+      const titleEl = document.getElementById('bin-loader-title');
+      const subEl = document.getElementById('bin-loader-sub');
+      const resultsBox = document.getElementById('bin-loader-results');
+      const resultsNote = document.getElementById('bin-results-note');
+      const resultsList = document.getElementById('bin-results-list');
+      const runActions = document.getElementById('bin-loader-actions-running');
+      const doneActions = document.getElementById('bin-loader-actions-done');
+
+      const count = Array.isArray(newJobs) ? newJobs.length : 0;
+      if (titleEl) titleEl.innerText = `Scan Complete: ${count} New Job${count === 1 ? '' : 's'} Found`;
+      if (subEl) {
+        subEl.innerText = count > 0
+          ? 'Newly added opportunities are ready below and synced to your feed.'
+          : 'No brand-new postings since your last scan.';
+      }
+      if (resultsNote) {
+        resultsNote.textContent = noteText || '';
+        resultsNote.style.display = noteText ? 'block' : 'none';
+      }
+      if (resultsList) {
+        if (count > 0) {
+          resultsList.innerHTML = newJobs.slice(0, 30).map(j => {
+            const safeTitle = escapeHtml(j.title || 'Role');
+            const safeCompany = escapeHtml(j.company || 'Company');
+            const safePlat = escapeHtml((j.platform || 'ats').toUpperCase());
+            const safeUrl = escapeHtml(j.url || '#');
+            return `
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 11px;border-radius:8px;border:1px solid var(--border-subtle);background:var(--bg-surface-subtle);">
+                <div style="min-width:0;flex:1;">
+                  <div style="font-size:12.5px;font-weight:700;color:var(--text-main);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${safeTitle}</div>
+                  <div style="font-size:11.5px;color:var(--text-muted);display:flex;align-items:center;gap:6px;margin-top:2px;">
+                    <span>${safeCompany}</span>
+                    <span class="tag tag-family" style="font-size:10px;padding:1px 6px;">${safePlat}</span>
+                  </div>
+                </div>
+                <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="btn-apply-link" style="padding:5px 10px;font-size:11.5px;flex-shrink:0;">Apply</a>
+              </div>`;
+          }).join('');
+        } else {
+          resultsList.innerHTML = `<div style="padding:12px;border-radius:8px;border:1px dashed var(--border-subtle);color:var(--text-muted);font-size:12px;text-align:center;">Everything is up to date for the selected platforms.</div>`;
+        }
+      }
+      if (resultsBox) resultsBox.style.display = 'block';
+      if (runActions) runActions.style.display = 'none';
+      if (doneActions) doneActions.style.display = 'flex';
+      modal.classList.add('open');
+    }
+
+    function viewFreshScannedJobs() {
+      closeBinLoaderModal();
+      const freshChip = document.getElementById('chip-fresh');
+      if (freshChip) freshChip.click();
     }
 
     function updateBinLoaderProgress(percent, stageText) {
@@ -9187,7 +9282,175 @@
     // -------------------------------------------------------------------------
     let pipelinePollInterval = null;
 
-    async function triggerPipelineScan() {
+    const SCAN_PLATFORMS_STORAGE_KEY = 'jobhunt_scan_platforms';
+
+    function triggerPipelineScan() {
+      openScanPlatformModal();
+    }
+
+    function openScanPlatformModal() {
+      const modal = document.getElementById('modal-scan-platforms');
+      if (!modal) return;
+      const errEl = document.getElementById('scan-plat-error');
+      if (errEl) errEl.style.display = 'none';
+      try {
+        const saved = JSON.parse(localStorage.getItem(SCAN_PLATFORMS_STORAGE_KEY) || 'null');
+        if (Array.isArray(saved) && saved.length) {
+          document.querySelectorAll('.scan-plat-cb').forEach(cb => {
+            cb.checked = saved.includes(cb.value);
+          });
+        }
+      } catch (_) { }
+      syncScanSelectAllState();
+      modal.classList.add('open');
+    }
+
+    function closeScanPlatformModal() {
+      const modal = document.getElementById('modal-scan-platforms');
+      if (modal) modal.classList.remove('open');
+    }
+
+    function toggleAllScanPlatforms(checked) {
+      document.querySelectorAll('.scan-plat-cb').forEach(cb => {
+        cb.checked = !!checked;
+      });
+      const errEl = document.getElementById('scan-plat-error');
+      if (errEl && checked) errEl.style.display = 'none';
+    }
+
+    function syncScanSelectAllState() {
+      const cbs = Array.from(document.querySelectorAll('.scan-plat-cb'));
+      const allCb = document.getElementById('scan-plat-all');
+      if (allCb && cbs.length) {
+        allCb.checked = cbs.every(cb => cb.checked);
+      }
+      const anyChecked = cbs.some(cb => cb.checked);
+      const errEl = document.getElementById('scan-plat-error');
+      if (errEl && anyChecked) errEl.style.display = 'none';
+    }
+
+    async function scanPublicBoardsInBrowser(platforms) {
+      const existingIds = new Set((appData.jobs || []).map(j => j.job_id));
+      const existingTitleCo = new Set((appData.jobs || []).map(j => `${(j.title || '').toLowerCase()}::${(j.company || '').toLowerCase()}`));
+      const newlyFound = [];
+      const todayStr = new Date().toISOString().slice(0, 10);
+
+      const addIfNew = (jobObj) => {
+        const key = `${(jobObj.title || '').toLowerCase()}::${(jobObj.company || '').toLowerCase()}`;
+        if (existingIds.has(jobObj.job_id) || existingTitleCo.has(key)) return;
+        existingIds.add(jobObj.job_id);
+        existingTitleCo.add(key);
+        newlyFound.push(jobObj);
+      };
+
+      if (platforms.includes('remote')) {
+        updateBinLoaderProgress(40, 'Fetching Remotive & Himalayas remote boards...');
+        try {
+          const r = await fetch('https://remotive.com/api/remote-jobs?limit=25');
+          if (r.ok) {
+            const d = await r.json();
+            (d.jobs || []).forEach(item => {
+              const title = item.title || '';
+              if (!/(engineer|developer|python|data|ai|ml|analyst|backend|software)/i.test(title)) return;
+              addIfNew({
+                job_id: `remotive:${item.id}`,
+                title,
+                company: item.company_name || 'Remote Co',
+                location: item.candidate_required_location || 'Remote',
+                url: item.url || '#',
+                platform: 'remotive',
+                workplace: 'remote',
+                score: 7.0,
+                fresh: true,
+                first_seen: todayStr,
+                reason: 'Live remote board scan match.'
+              });
+            });
+          }
+        } catch (_) { }
+
+        try {
+          const h = await fetch('https://himalayas.app/jobs/api?limit=25');
+          if (h.ok) {
+            const d = await h.json();
+            (d.jobs || []).forEach(item => {
+              const title = item.title || '';
+              if (!/(engineer|developer|python|data|ai|ml|analyst|backend|software)/i.test(title)) return;
+              addIfNew({
+                job_id: `himalayas:${item.guid || item.applicationLink || title}`,
+                title,
+                company: item.companyName || 'Startup',
+                location: (item.locationRestrictions && item.locationRestrictions.join(', ')) || 'Remote',
+                url: item.applicationLink || '#',
+                platform: 'himalayas',
+                workplace: 'remote',
+                score: 7.0,
+                fresh: true,
+                first_seen: todayStr,
+                reason: 'Live Himalayas board scan match.'
+              });
+            });
+          }
+        } catch (_) { }
+      }
+
+      if (platforms.includes('ats')) {
+        updateBinLoaderProgress(68, 'Checking Direct Company ATS boards...');
+        const sampleBoards = [
+          { ats: 'greenhouse', slug: 'stripe', company: 'Stripe' },
+          { ats: 'greenhouse', slug: 'razorpay', company: 'Razorpay' },
+          { ats: 'greenhouse', slug: 'databricks', company: 'Databricks' }
+        ];
+        await Promise.allSettled(sampleBoards.map(async b => {
+          try {
+            const res = await fetch(`https://boards-api.greenhouse.io/v1/boards/${b.slug}/jobs`);
+            if (!res.ok) return;
+            const d = await res.json();
+            (d.jobs || []).slice(0, 40).forEach(item => {
+              const title = item.title || '';
+              const loc = (item.location && item.location.name) || '';
+              if (!/(python|ai|ml|data|software|backend|graduate|intern|junior)/i.test(title)) return;
+              if (!/(india|bangalore|bengaluru|mumbai|pune|hyderabad|remote)/i.test(loc)) return;
+              addIfNew({
+                job_id: `greenhouse:${b.slug}:${item.id}`,
+                title,
+                company: b.company,
+                location: loc,
+                url: item.absolute_url || '#',
+                platform: 'greenhouse',
+                workplace: /remote/i.test(loc) ? 'remote' : 'onsite',
+                score: 7.5,
+                fresh: true,
+                first_seen: todayStr,
+                reason: 'Live Greenhouse ATS board scan match.'
+              });
+            });
+          } catch (_) { }
+        }));
+      }
+
+      if (newlyFound.length > 0 && Array.isArray(appData.jobs)) {
+        appData.jobs = [...newlyFound, ...appData.jobs];
+        renderStats();
+        renderJobs();
+      }
+      await pullCloudSync(true);
+      return newlyFound;
+    }
+
+    async function executeSelectedPlatformScan() {
+      const selected = Array.from(document.querySelectorAll('.scan-plat-cb:checked')).map(cb => cb.value);
+      if (!selected.length) {
+        const errEl = document.getElementById('scan-plat-error');
+        if (errEl) errEl.style.display = 'block';
+        return;
+      }
+      try {
+        localStorage.setItem(SCAN_PLATFORMS_STORAGE_KEY, JSON.stringify(selected));
+      } catch (_) { }
+
+      closeScanPlatformModal();
+
       const btn = document.getElementById('btn-scan-pipeline');
       const mobileBtn = document.getElementById('mobile-scan-btn');
       const label = document.getElementById('btn-scan-label');
@@ -9207,75 +9470,28 @@
           if (mobSvg) mobSvg.classList.add('icon-spin');
         }
 
-        const isLocal = isLocalHostOrLan();
-        if (!isLocal) {
-          const pat = (localStorage.getItem('jobhunt_github_pat') || '').trim();
-          if (!pat) {
-            resetScanBtn();
-            openCloudScanModal();
-            return;
-          }
-
-          openBinLoaderModal(
-            'Triggering Cloud Scan',
-            'Dispatching GitHub Actions cloud runner for fresh job ingestion...',
-            25,
-            'Authenticating with GitHub Actions API...'
-          );
-
-          try {
-            const res = await fetch('https://api.github.com/repos/shubhaammm08/Job-Hunt/actions/workflows/jobhunter.yml/dispatches', {
-              method: 'POST',
-              headers: {
-                'Authorization': `Bearer ${pat}`,
-                'Accept': 'application/vnd.github.v3+json',
-                'Content-Type': 'application/json'
-              },
-              body: JSON.stringify({ ref: 'main' })
-            });
-
-            if (res.status === 204 || res.ok) {
-              updateBinLoaderProgress(80, 'GitHub Actions cloud runner started! Scrapes live in ~2-3 mins.');
-              setTimeout(() => {
-                updateBinLoaderProgress(100, 'Cloud scan initiated successfully!');
-                setTimeout(() => {
-                  closeBinLoaderModal();
-                  resetScanBtn();
-                  showToast('Cloud scan triggered! New jobs will appear on this dashboard in 2-3 mins.');
-                }, 800);
-              }, 800);
-              return;
-            } else if (res.status === 401 || res.status === 403) {
-              closeBinLoaderModal();
-              resetScanBtn();
-              localStorage.removeItem('jobhunt_github_pat');
-              openCloudScanModal('Invalid or expired GitHub Token. Please re-enter your Personal Access Token.');
-              return;
-            } else {
-              closeBinLoaderModal();
-              resetScanBtn();
-              openCloudScanModal('GitHub API returned status ' + res.status + '. You can launch directly below:');
-              return;
-            }
-          } catch (e) {
-            closeBinLoaderModal();
-            resetScanBtn();
-            openCloudScanModal('Failed to trigger GitHub Actions (' + (e.message || 'error') + '). You can launch directly below:');
-            return;
-          }
-        }
-
+        const platNames = selected.map(p => p.toUpperCase()).join(', ');
         openBinLoaderModal(
           'Ingesting Opportunities',
-          'Aggregating fresh job postings from Naukri, LinkedIn, Greenhouse & Ashby...',
+          `Scanning selected platforms: ${platNames}...`,
           15,
-          'Connecting to scrapers & ATS endpoints...'
+          'Starting scan...'
         );
+
+        if (!isLocalHostOrLan()) {
+          const found = await scanPublicBoardsInBrowser(selected);
+          resetScanBtn();
+          const needsLocalNote = (selected.includes('naukri') || selected.includes('linkedin'))
+            ? 'Note: Live Naukri & LinkedIn scraping requires the local server; public ATS & Remote boards were scanned live.'
+            : '';
+          showBinLoaderScanResults(found, needsLocalNote);
+          return;
+        }
 
         const res = await fetch('/api/run-pipeline', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({})
+          body: JSON.stringify({ platforms: selected })
         });
 
         if (res.status === 409) {
@@ -9292,12 +9508,10 @@
           return;
         }
 
-        const data = await res.json();
-        showToast('Scan started: fetching Naukri, LinkedIn, and ATS boards in background...');
-        updateBinLoaderProgress(25, 'Fetching listings from 30+ boards...');
+        updateBinLoaderProgress(28, `Scanning ${platNames}...`);
         pollPipelineStatus();
       } catch (err) {
-        showToast('Network error connecting to backend API.');
+        showToast('Network error connecting to scan engine.');
         closeBinLoaderModal();
         resetScanBtn();
       }
@@ -9322,59 +9536,6 @@
       }
     }
 
-    function openCloudScanModal(errorMsg = '') {
-      const modal = document.getElementById('modal-cloud-scan');
-      if (!modal) return;
-      const msgEl = document.getElementById('cloud-scan-msg');
-      if (msgEl) {
-        if (errorMsg) {
-          msgEl.textContent = errorMsg;
-          msgEl.style.display = 'block';
-        } else {
-          msgEl.style.display = 'none';
-        }
-      }
-      const patInput = document.getElementById('github-pat-input');
-      const clearBtn = document.getElementById('btn-clear-pat');
-      const savedPat = localStorage.getItem('jobhunt_github_pat') || '';
-      if (patInput) patInput.value = savedPat ? '••••••••••••••••' : '';
-      if (clearBtn) clearBtn.style.display = savedPat ? 'inline-block' : 'none';
-      modal.classList.add('open');
-    }
-
-    function closeCloudScanModal() {
-      const modal = document.getElementById('modal-cloud-scan');
-      if (modal) modal.classList.remove('open');
-    }
-
-    async function saveGitHubPatAndTrigger() {
-      const input = document.getElementById('github-pat-input');
-      if (!input) return;
-      const val = input.value.trim();
-      if (!val || val === '••••••••••••••••') {
-        if (localStorage.getItem('jobhunt_github_pat')) {
-          closeCloudScanModal();
-          triggerPipelineScan();
-          return;
-        }
-        showToast('Please enter a GitHub Personal Access Token.');
-        return;
-      }
-      localStorage.setItem('jobhunt_github_pat', val);
-      showToast('Token saved! Triggering cloud scan...');
-      closeCloudScanModal();
-      triggerPipelineScan();
-    }
-
-    function clearGitHubPat() {
-      localStorage.removeItem('jobhunt_github_pat');
-      const input = document.getElementById('github-pat-input');
-      if (input) input.value = '';
-      const clearBtn = document.getElementById('btn-clear-pat');
-      if (clearBtn) clearBtn.style.display = 'none';
-      showToast('GitHub token removed.');
-    }
-
     async function pollPipelineStatus() {
       if (pipelinePollInterval) {
         clearInterval(pipelinePollInterval);
@@ -9391,11 +9552,11 @@
             if (curP < 90) {
               const nextP = Math.min(90, curP + 12);
               const stages = [
-                'Scanning ATS endpoints (Greenhouse, Ashby, Lever)...',
-                'Parsing Naukri & LinkedIn job feeds...',
-                'Deduplicating cross-platform listings...',
-                'Synthesizing match scores via Gemini AI...',
-                'Accumulating opportunities into intake bin...'
+                'Scanning selected job boards...',
+                'Parsing fresh listings...',
+                'Deduplicating cross-platform postings...',
+                'Scoring candidate-role fit...',
+                'Finalizing newly added opportunities...'
               ];
               const stageIdx = Math.min(stages.length - 1, Math.floor((nextP - 20) / 15));
               updateBinLoaderProgress(nextP, stages[stageIdx] || 'Processing opportunities...');
@@ -9408,12 +9569,8 @@
             resetScanBtn();
 
             if (st.status === 'completed') {
-              updateBinLoaderProgress(100, 'Ingestion complete! Loading fresh opportunities...');
-              setTimeout(() => {
-                closeBinLoaderModal();
-              }, 700);
-              showToast('Scan completed! Fresh jobs loaded.');
               await loadData();
+              showBinLoaderScanResults(st.new_jobs || [], '');
             } else if (st.status === 'error') {
               closeBinLoaderModal();
               showToast('Scan error: ' + (st.error || 'Check logs'));
@@ -10139,6 +10296,7 @@
         if (event.key === 'Escape') {
           closeMobileMoreMenu();
           closeBinLoaderModal();
+          closeScanPlatformModal();
         }
       });
       // Keep the feed in sync when a phone rotates between portrait and landscape.
