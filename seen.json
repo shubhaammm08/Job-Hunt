@@ -4912,5 +4912,97 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "nodesk:rss:anufacturing-automation-engineer": {
+    "first_seen": "2026-11-30T04:49:32+00:00",
+    "company": "Avery Dennison",
+    "title": "Manufacturing Automation Engineer",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/avery-dennison-manufacturing-automation-engineer/",
+    "score": 3.0,
+    "reason": "Manufacturing automation focuses on industrial hardware and PLCs rather than the candidate's software and workflow automation stack.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "AUTOMATION"
+    ],
+    "matched_roles": [
+      "Automation Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ngineering-specialist-ai-trainer": {
+    "first_seen": "2026-11-30T04:49:32+00:00",
+    "company": "Remote Employer",
+    "title": "Full Stack Engineering Specialist - AI Trainer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/inv/jobs/full-stack-engineering-specialist-ai-trainer",
+    "score": 4.0,
+    "reason": "Requires an experienced full stack engineer, making it too senior for a junior candidate.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:tack-developer-ai-trainer-sweden": {
+    "first_seen": "2026-11-30T04:49:32+00:00",
+    "company": "Remote Employer",
+    "title": "Full-Stack Developer - AI Trainer (Sweden)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-sweden",
+    "score": 4.0,
+    "reason": "Requires an experienced full-stack developer profile working with a leading AI lab.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "naukri:291126003758": {
+    "first_seen": "2026-11-30T04:49:32+00:00",
+    "company": "Bonzer Business Solutions(BBS)",
+    "title": "Data Analyst",
+    "location": "Delhi / NCR, Mumbai (All Areas)",
+    "url": "https://www.naukri.com/job-listings-data-analyst-bonzer-business-solutions-bbs-delhi-ncr-mumbai-all-areas-0-to-1-years-291126003758",
+    "score": 7.0,
+    "reason": "Matches the candidate's Mumbai location preference, entry-level experience, and generative AI interest.",
+    "canonical_source": "naukri",
+    "sources": [
+      "naukri"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }

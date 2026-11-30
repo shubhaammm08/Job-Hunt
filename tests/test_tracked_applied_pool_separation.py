@@ -4,14 +4,17 @@ and idempotent reload persistence across gui/server.py and gui/index.html -> ind
 from __future__ import annotations
 
 import base64
-from http.server import HTTPServer
+from concurrent.futures import ThreadPoolExecutor
+from http.server import ThreadingHTTPServer
 import json
 from pathlib import Path
 import re
 import socket
 import sys
 import threading
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 import pytest
@@ -127,7 +130,7 @@ def isolated_server(tmp_path, monkeypatch):
     monkeypatch.setattr(server_mod, "ROOT", tmp_path)
 
     port = _get_free_port()
-    srv = HTTPServer(("127.0.0.1", port), server_mod.JobHuntHandler)
+    srv = server_mod.JobHuntHTTPServer(("127.0.0.1", port), server_mod.JobHuntHandler)
     thread = threading.Thread(target=srv.serve_forever, daemon=True)
     thread.start()
     try:
@@ -596,3 +599,368 @@ def test_import_applied_sync_code_clears_unmarked_tombstones(isolated_server):
         assert page.inner_text("#metric-total").strip() == "2"
 
         browser.close()
+
+
+def test_server_uses_threading_http_server_and_handles_idle_socket_concurrently(isolated_server, monkeypatch):
+    """gui/server.py uses ThreadingHTTPServer (daemon_threads=True, allow_reuse_address=True)
+    and does not deadlock when an idle TCP client holds an open socket while concurrent requests arrive.
+    """
+    base_url, _ = isolated_server
+    parsed = urllib.parse.urlparse(base_url)
+
+    assert issubclass(server_mod.JobHuntHTTPServer, ThreadingHTTPServer)
+    assert server_mod.JobHuntHTTPServer.daemon_threads is True
+    assert server_mod.JobHuntHTTPServer.allow_reuse_address is True
+    assert server_mod.JobHuntHandler.timeout == 30
+
+    server_src = (ROOT_DIR / "gui" / "server.py").read_text(encoding="utf-8")
+    assert "JobHuntHTTPServer(" in server_src
+    assert "ThreadingHTTPServer" in server_src
+
+    # Hold an idle TCP connection open without sending HTTP bytes
+    idle_sock = socket.create_connection((parsed.hostname, parsed.port), timeout=5)
+    try:
+        def fetch_path(path: str) -> tuple[int, int]:
+            with urllib.request.urlopen(f"{base_url}{path}", timeout=3) as resp:
+                body = resp.read()
+                return resp.status, len(body)
+
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            futures = [
+                pool.submit(fetch_path, "/" if i % 2 == 0 else "/api/data")
+                for i in range(6)
+            ]
+            results = [f.result(timeout=5) for f in futures]
+
+        assert all(status == 200 and length > 0 for status, length in results)
+    finally:
+        idle_sock.close()
+
+    # Verify request timeout closes an idle socket rather than hanging indefinitely
+    monkeypatch.setattr(server_mod.JobHuntHandler, "timeout", 0.25)
+    timeout_sock = socket.create_connection((parsed.hostname, parsed.port), timeout=2)
+    try:
+        timeout_sock.settimeout(2.0)
+        deadline = time.monotonic() + 2.0
+        closed = False
+        while time.monotonic() < deadline:
+            data = timeout_sock.recv(1024)
+            if data == b"":
+                closed = True
+                break
+        assert closed, "Expected server to close idle socket after JobHuntHandler.timeout"
+    finally:
+        timeout_sock.close()
+
+
+def test_api_responses_include_exact_content_length(isolated_server):
+    """GET /api/data, GET /, and POST /api/toggle-applied (200/400/404) send exact Content-Length."""
+    base_url, _ = isolated_server
+
+    for path in ["/", "/api/data"]:
+        with urllib.request.urlopen(f"{base_url}{path}", timeout=3) as resp:
+            raw = resp.read()
+            cl = resp.headers.get("Content-Length")
+            assert cl is not None, f"Missing Content-Length on GET {path}"
+            assert int(cl) == len(raw)
+
+    def post_check(raw_bytes: bytes, expected_status: int) -> None:
+        req = urllib.request.Request(
+            f"{base_url}/api/toggle-applied",
+            data=raw_bytes,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=3) as resp:
+                raw = resp.read()
+                assert resp.status == expected_status
+                cl = resp.headers.get("Content-Length")
+                assert cl is not None
+                assert int(cl) == len(raw)
+        except urllib.error.HTTPError as err:
+            raw = err.read()
+            assert err.code == expected_status
+            cl = err.headers.get("Content-Length")
+            assert cl is not None
+            assert int(cl) == len(raw)
+
+    post_check(b'{"job_id": "linkedin:100001", "applied": true}', 200)
+    post_check(b"{bad json", 400)
+    post_check(b'{"applied": true}', 400)
+    post_check(b'{"job_id": "unknown:999999", "applied": true}', 404)
+
+
+def test_immediate_reload_after_keepalive_mark_and_unmark_does_not_deadlock(isolated_server):
+    """Mark Applied (keepalive: true) and unmark immediately followed by page.reload()
+    against ThreadingHTTPServer complete promptly without timeout and persist state.
+    """
+    base_url, tmp_path = isolated_server
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(viewport={"width": 1440, "height": 900})
+        page = context.new_page()
+
+        cloud_ids = ["naukri:200002"]
+
+        def handle_firestore(route):
+            req = route.request
+            if req.method == "PATCH":
+                body = json.loads(req.post_data or "{}")
+                vals = (
+                    body.get("fields", {})
+                    .get("applied_ids", {})
+                    .get("arrayValue", {})
+                    .get("values", [])
+                )
+                cloud_ids[:] = [v["stringValue"] for v in vals if "stringValue" in v]
+                route.fulfill(status=200, content_type="application/json", body=json.dumps({"fields": {}}))
+            else:
+                doc = {
+                    "fields": {
+                        "applied_ids": {
+                            "arrayValue": {"values": [{"stringValue": jid} for jid in cloud_ids]}
+                        },
+                        "applied_jobs": {"mapValue": {"fields": {}}},
+                    }
+                }
+                route.fulfill(status=200, content_type="application/json", body=json.dumps(doc))
+
+        page.route("https://firestore.googleapis.com/**", handle_firestore)
+        page.goto(f"{base_url}/", wait_until="networkidle", timeout=5000)
+        page.wait_for_selector(".job-card", timeout=5000)
+
+        # Mark Applied (fires keepalive: true POST /api/toggle-applied) and IMMEDIATELY reload
+        page.click("[id='card-linkedin:100001'] .btn-applied")
+        page.reload(wait_until="networkidle", timeout=5000)
+        page.wait_for_selector(".job-card", timeout=5000)
+
+        assert page.inner_text("#metric-total").strip() == "1"
+        assert page.inner_text("#metric-applied").strip() == "2"
+        assert page.query_selector("[id='card-linkedin:100001']") is None
+        seen_after_mark = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))
+        assert seen_after_mark["linkedin:100001"]["applied"] is True
+
+        # Unmark linkedin:100001 via Applied Hub and IMMEDIATELY reload
+        page.click("button:has-text('Applied Hub')")
+        page.wait_for_selector("#modal-applied-tracker.open", timeout=3000)
+        page.click("#applied-tracker-list button:has-text('Remove')")
+        page.reload(wait_until="networkidle", timeout=5000)
+        page.wait_for_selector(".job-card", timeout=5000)
+
+        assert page.inner_text("#metric-total").strip() == "2"
+        assert page.inner_text("#metric-applied").strip() == "1"
+        assert page.query_selector("[id='card-linkedin:100001']") is not None
+        seen_after_unmark = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))
+        assert seen_after_unmark["linkedin:100001"]["applied"] is False
+
+        browser.close()
+
+
+def test_concurrent_toggle_applied_preserves_both_updates(isolated_server):
+    """Concurrent POST /api/toggle-applied calls are serialized by SEEN_LOCK without lost updates."""
+    base_url, tmp_path = isolated_server
+
+    def post_toggle(job_id: str, applied: bool) -> int:
+        req = urllib.request.Request(
+            f"{base_url}/api/toggle-applied",
+            data=json.dumps({"job_id": job_id, "applied": applied}).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=3) as resp:
+            return resp.status
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        f1 = pool.submit(post_toggle, "linkedin:100001", True)
+        f2 = pool.submit(post_toggle, "greenhouse:gamma:300003", True)
+        assert f1.result(timeout=5) == 200
+        assert f2.result(timeout=5) == 200
+
+    seen = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))
+    assert seen["linkedin:100001"]["applied"] is True
+    assert seen["greenhouse:gamma:300003"]["applied"] is True
+
+
+def _raw_http_post(
+    host: str,
+    port: int,
+    path: str,
+    headers: dict[str, str],
+    body: bytes,
+) -> tuple[int, dict[str, str], bytes]:
+    lines = [f"POST {path} HTTP/1.0", f"Host: {host}:{port}"]
+    for k, v in headers.items():
+        lines.append(f"{k}: {v}")
+    raw_req = ("\r\n".join(lines) + "\r\n\r\n").encode("ascii") + body
+    with socket.create_connection((host, port), timeout=5) as sock:
+        sock.sendall(raw_req)
+        chunks = []
+        while True:
+            chunk = sock.recv(4096)
+            if not chunk:
+                break
+            chunks.append(chunk)
+    raw_resp = b"".join(chunks)
+    head, _, resp_body = raw_resp.partition(b"\r\n\r\n")
+    head_lines = head.decode("latin-1").split("\r\n")
+    status_code = int(head_lines[0].split(" ", 2)[1])
+    resp_headers: dict[str, str] = {}
+    for hl in head_lines[1:]:
+        if ":" in hl:
+            k, v = hl.split(":", 1)
+            resp_headers[k.strip().lower()] = v.strip()
+    return status_code, resp_headers, resp_body
+
+
+def test_post_run_local_and_launch_browser_reject_invalid_inputs_with_400(isolated_server, monkeypatch):
+    """POST /api/run-local and /api/launch-browser return 400 with exact Content-Length on
+    non-dict JSON ([]), malformed JSON, negative/non-numeric Content-Length, and invalid/empty
+    payloads without invoking subprocess.run, webbrowser, or external browser launchers.
+    """
+    base_url, _ = isolated_server
+    parsed = urllib.parse.urlparse(base_url)
+    host = parsed.hostname or "127.0.0.1"
+    port = parsed.port
+    assert port is not None
+
+    subproc_calls = []
+    browser_calls = []
+    webbrowser_calls = []
+
+    monkeypatch.setattr(server_mod.subprocess, "run", lambda *a, **kw: subproc_calls.append((a, kw)))
+    monkeypatch.setattr(server_mod.subprocess, "Popen", lambda *a, **kw: subproc_calls.append((a, kw)))
+    monkeypatch.setattr(server_mod, "_launch_external_browser", lambda *a, **kw: browser_calls.append((a, kw)))
+    monkeypatch.setattr(server_mod.webbrowser, "open", lambda *a, **kw: webbrowser_calls.append((a, kw)))
+
+    # 1. /api/run-local invalid payloads & Content-Length cases
+    run_local_cases = [
+        ({"Content-Type": "application/json", "Content-Length": "2"}, b"[]"),
+        ({"Content-Type": "application/json", "Content-Length": "9"}, b"{bad json"),
+        ({"Content-Type": "application/json", "Content-Length": "0"}, b""),
+        ({"Content-Type": "application/json", "Content-Length": "2"}, b"{}"),
+        ({"Content-Type": "application/json", "Content-Length": "18"}, b'{"action":"bogus"}'),
+        ({"Content-Type": "application/json", "Content-Length": "-5"}, b""),
+        ({"Content-Type": "application/json", "Content-Length": "not-a-number"}, b""),
+    ]
+    for headers, body in run_local_cases:
+        status, resp_headers, raw_body = _raw_http_post(host, port, "/api/run-local", headers, body)
+        assert status == 400, f"/api/run-local expected 400 for {headers} {body!r}, got {status} {raw_body!r}"
+        assert int(resp_headers["content-length"]) == len(raw_body)
+        payload = json.loads(raw_body.decode("utf-8"))
+        assert payload.get("success") is False
+
+    # 2. /api/launch-browser invalid payloads & Content-Length cases
+    launch_browser_cases = [
+        ({"Content-Type": "application/json", "Content-Length": "2"}, b"[]"),
+        ({"Content-Type": "application/json", "Content-Length": "9"}, b"{bad json"),
+        ({"Content-Type": "application/json", "Content-Length": "0"}, b""),
+        ({"Content-Type": "application/json", "Content-Length": "2"}, b"{}"),
+        ({"Content-Type": "application/json", "Content-Length": "12"}, b'{"url":"  "}'),
+        ({"Content-Type": "application/json", "Content-Length": "11"}, b'{"url":123}'),
+        ({"Content-Type": "application/json", "Content-Length": "-5"}, b""),
+        ({"Content-Type": "application/json", "Content-Length": "abc"}, b""),
+    ]
+    for headers, body in launch_browser_cases:
+        status, resp_headers, raw_body = _raw_http_post(host, port, "/api/launch-browser", headers, body)
+        assert status == 400, f"/api/launch-browser expected 400 for {headers} {body!r}, got {status} {raw_body!r}"
+        assert int(resp_headers["content-length"]) == len(raw_body)
+        payload = json.loads(raw_body.decode("utf-8"))
+        assert payload.get("success") is False
+
+    # 3. /api/run-pipeline & /api/sources/linkedin/scrape reject non-dict non-empty JSON, malformed JSON, and bad CL
+    for ep in ["/api/run-pipeline", "/api/sources/linkedin/scrape"]:
+        for headers, body in [
+            ({"Content-Type": "application/json", "Content-Length": "2"}, b"[]"),
+            ({"Content-Type": "application/json", "Content-Length": "9"}, b"{bad json"),
+            ({"Content-Type": "application/json", "Content-Length": "-5"}, b""),
+            ({"Content-Type": "application/json", "Content-Length": "abc"}, b""),
+        ]:
+            status, resp_headers, raw_body = _raw_http_post(host, port, ep, headers, body)
+            assert status == 400, f"{ep} expected 400 for {headers} {body!r}, got {status} {raw_body!r}"
+            assert int(resp_headers["content-length"]) == len(raw_body)
+            payload = json.loads(raw_body.decode("utf-8"))
+            assert payload.get("success") is False
+
+    assert subproc_calls == []
+    assert browser_calls == []
+    assert webbrowser_calls == []
+
+
+def test_post_valid_routes_and_server_type_annotations(isolated_server, monkeypatch):
+    """Valid dict payloads continue working for /api/run-local, /api/launch-browser,
+    /api/run-pipeline, and /api/sources/linkedin/scrape, and gui.server type annotations resolve.
+    """
+    import typing
+    import urllib.parse as urlparse
+
+    hints = typing.get_type_hints(server_mod.JobHuntHandler._send_bytes)
+    assert "body" in hints
+    assert "Any" in server_mod.__dict__
+
+    base_url, _ = isolated_server
+    parsed = urlparse.urlparse(base_url)
+    host = parsed.hostname or "127.0.0.1"
+    port = parsed.port
+    assert port is not None
+
+    launched = []
+    monkeypatch.setattr(server_mod, "_launch_external_browser", lambda u, b="edge": launched.append((u, b)) or True)
+    body_lb = b'{"url": "https://example.com/jobs/1"}'
+    status, resp_headers, raw_body = _raw_http_post(
+        host,
+        port,
+        "/api/launch-browser",
+        {"Content-Type": "application/json", "Content-Length": str(len(body_lb))},
+        body_lb,
+    )
+    assert status == 200
+    assert int(resp_headers["content-length"]) == len(raw_body)
+    assert launched == [("https://example.com/jobs/1", "edge")]
+
+    # Intercept background worker threads (daemon=True, no args) without breaking ThreadingMixIn
+    started_threads = []
+    real_thread = threading.Thread
+
+    class _SelectiveThread:
+        def __init__(self, target=None, args=(), kwargs=None, daemon=None):
+            if args or kwargs:
+                self._real = real_thread(target=target, args=args, kwargs=kwargs or {}, daemon=daemon)
+            else:
+                self._real = None
+                self.target = target
+
+        def start(self):
+            if self._real is not None:
+                self._real.start()
+            else:
+                started_threads.append(self.target)
+
+    monkeypatch.setattr(server_mod.threading, "Thread", _SelectiveThread)
+
+    body_rl = b'{"action": "test"}'
+    status, resp_headers, raw_body = _raw_http_post(
+        host, port, "/api/run-local",
+        {"Content-Type": "application/json", "Content-Length": str(len(body_rl))},
+        body_rl,
+    )
+    assert status == 200
+    assert json.loads(raw_body.decode("utf-8")) == {"success": True, "started": "test"}
+
+    try:
+        for ep in ["/api/run-pipeline", "/api/sources/linkedin/scrape"]:
+            status, resp_headers, raw_body = _raw_http_post(
+                host, port, ep,
+                {"Content-Type": "application/json", "Content-Length": "2"},
+                b"{}",
+            )
+            assert status == 200, f"Expected 200 for {ep} with {{}}, got {status} {raw_body!r}"
+            assert int(resp_headers["content-length"]) == len(raw_body)
+    finally:
+        with server_mod.PIPELINE_STATUS_LOCK:
+            server_mod.PIPELINE_STATUS["is_running"] = False
+            server_mod.PIPELINE_STATUS["status"] = "idle"
+        server_mod.reset_linkedin_status()
+
+    assert len(started_threads) == 3

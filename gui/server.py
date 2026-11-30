@@ -11,15 +11,18 @@ from pathlib import Path
 import subprocess
 import sys
 import threading
+from typing import Any
 import urllib.parse
-from http.server import HTTPServer, SimpleHTTPRequestHandler
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import webbrowser
 
 ROOT = Path(__file__).resolve().parent.parent
 GUI_DIR = Path(__file__).resolve().parent
 HOST = os.environ.get("JOBHUNT_HOST", "0.0.0.0")
 PORT = 8080
+REQUEST_TIMEOUT = 30
 
+SEEN_LOCK = threading.Lock()
 LINKEDIN_STATUS_LOCK = threading.Lock()
 LINKEDIN_STATUS = {
     "status": "idle",              # "idle" | "running" | "completed" | "error" | "auth_required"
@@ -145,9 +148,47 @@ def _launch_external_browser(url: str, browser: str = "edge") -> bool:
     return True
 
 
+class JobHuntHTTPServer(ThreadingHTTPServer):
+    daemon_threads = True
+    allow_reuse_address = True
+
+
 class JobHuntHandler(SimpleHTTPRequestHandler):
+    timeout = REQUEST_TIMEOUT
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(GUI_DIR), **kwargs)
+
+    def setup(self):
+        if getattr(self, "request", None) is not None:
+            self.request.settimeout(self.timeout)
+        super().setup()
+
+    def _send_bytes(
+        self,
+        status: int,
+        content_type: str,
+        body: bytes,
+        extra_headers: dict[str, str] | None = None,
+    ) -> None:
+        self.send_response(status)
+        self.send_header("Content-Type", content_type)
+        if extra_headers:
+            for key, value in extra_headers.items():
+                self.send_header(key, value)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _send_json(
+        self,
+        status: int,
+        payload: dict | list,
+        extra_headers: dict[str, str] | None = None,
+        content_type: str = "application/json",
+    ) -> None:
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        self._send_bytes(status, content_type, body, extra_headers=extra_headers)
 
     def do_GET(self):
         parsed = urllib.parse.urlparse(self.path)
@@ -156,21 +197,14 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
         if path in ("", "/", "/index.html"):
             root_index = ROOT / "index.html"
             if root_index.exists():
-                self.send_response(200)
-                self.send_header("Content-Type", "text/html; charset=utf-8")
-                self.end_headers()
-                self.wfile.write(root_index.read_bytes())
+                self._send_bytes(200, "text/html; charset=utf-8", root_index.read_bytes())
                 return
             self.path = "/index.html"
             return super().do_GET()
 
         if path == "/api/data":
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
-            self.send_header("Cache-Control", "no-store")
-            self.end_headers()
-
-            seen_data = load_json_safe(ROOT / "seen.json")
+            with SEEN_LOCK:
+                seen_data = load_json_safe(ROOT / "seen.json")
             if not isinstance(seen_data, dict):
                 seen_data = {}
 
@@ -224,31 +258,27 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
                 "profile": profile_data,
                 "source_health": health_data,
             }
-            self.wfile.write(json.dumps(payload, ensure_ascii=False).encode("utf-8"))
+            self._send_json(
+                200,
+                payload,
+                extra_headers={"Cache-Control": "no-store"},
+                content_type="application/json; charset=utf-8",
+            )
             return
 
         if path == "/api/digest":
             digest_file = ROOT / "out" / "digest.html"
             content = digest_file.read_text(encoding="utf-8") if digest_file.exists() else "<h3>No digest generated yet today.</h3>"
-            self.send_response(200)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.end_headers()
-            self.wfile.write(content.encode("utf-8"))
+            self._send_bytes(200, "text/html; charset=utf-8", content.encode("utf-8"))
             return
 
         if path == "/api/pipeline/status":
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
-            self.end_headers()
             with PIPELINE_STATUS_LOCK:
                 status_copy = dict(PIPELINE_STATUS)
-            self.wfile.write(json.dumps(status_copy, ensure_ascii=False).encode("utf-8"))
+            self._send_json(200, status_copy, content_type="application/json; charset=utf-8")
             return
 
         if path == "/api/sources/linkedin/status":
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
-            self.end_headers()
             with LINKEDIN_STATUS_LOCK:
                 if LINKEDIN_STATUS.get("last_scan") is None and not LINKEDIN_STATUS.get("is_running"):
                     # Optionally inspect out/linkedin_status.json or out/source_health.json to load previous status
@@ -284,7 +314,7 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
                 "progress_percent", "error", "auth_valid",
             }
             safe_status = {k: status_copy[k] for k in safe_keys if k in status_copy}
-            self.wfile.write(json.dumps(safe_status, ensure_ascii=False).encode("utf-8"))
+            self._send_json(200, safe_status, content_type="application/json; charset=utf-8")
             return
 
         return super().do_GET()
@@ -293,8 +323,19 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
 
-        content_len = int(self.headers.get("Content-Length", 0))
-        body = self.rfile.read(content_len).decode("utf-8", errors="replace")
+        raw_cl = self.headers.get("Content-Length")
+        if raw_cl is None:
+            content_len = 0
+        else:
+            try:
+                content_len = int(raw_cl)
+            except (TypeError, ValueError):
+                self._send_json(400, {"success": False, "error": "Invalid Content-Length"})
+                return
+            if content_len < 0:
+                self._send_json(400, {"success": False, "error": "Invalid Content-Length"})
+                return
+        body = self.rfile.read(content_len).decode("utf-8", errors="replace") if content_len > 0 else ""
         json_error = False
         try:
             req_data = json.loads(body) if body else {}
@@ -304,68 +345,62 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
 
         if path == "/api/toggle-applied":
             if json_error or not body.strip() or not isinstance(req_data, dict):
-                self.send_response(400)
-                self.send_header("Content-Type", "application/json")
-                self.end_headers()
-                self.wfile.write(json.dumps({"success": False, "error": "Invalid JSON body"}).encode("utf-8"))
+                self._send_json(400, {"success": False, "error": "Invalid JSON body"})
                 return
 
             job_id = req_data.get("job_id")
             if not job_id or not isinstance(job_id, str):
-                self.send_response(400)
-                self.send_header("Content-Type", "application/json")
-                self.end_headers()
-                self.wfile.write(json.dumps({"success": False, "error": "Missing job_id"}).encode("utf-8"))
+                self._send_json(400, {"success": False, "error": "Missing job_id"})
                 return
 
             seen_file = ROOT / "seen.json"
             from jobhunt.store import Store
-            store = Store(seen_file)
-            if job_id in store.data and isinstance(store.data[job_id], dict):
-                curr = bool(store.data[job_id].get("applied", False))
-                if "applied" in req_data and isinstance(req_data["applied"], bool):
-                    target = req_data["applied"]
-                else:
-                    target = not curr
+            target = False
+            found = False
+            with SEEN_LOCK:
+                store = Store(seen_file)
+                if job_id in store.data and isinstance(store.data[job_id], dict):
+                    curr = bool(store.data[job_id].get("applied", False))
+                    if "applied" in req_data and isinstance(req_data["applied"], bool):
+                        target = req_data["applied"]
+                    else:
+                        target = not curr
 
-                store.data[job_id]["applied"] = target
-                if target:
-                    if not curr or not store.data[job_id].get("applied_on"):
-                        store.data[job_id]["applied_on"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-                else:
-                    store.data[job_id]["applied_on"] = None
+                    store.data[job_id]["applied"] = target
+                    if target:
+                        if not curr or not store.data[job_id].get("applied_on"):
+                            store.data[job_id]["applied_on"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+                    else:
+                        store.data[job_id]["applied_on"] = None
 
-                store.save()
+                    store.save()
 
-                # Also update tracker.csv
-                try:
-                    store.export_csv(ROOT / "out" / "tracker.csv")
-                except Exception:
-                    pass
+                    # Also update tracker.csv
+                    try:
+                        store.export_csv(ROOT / "out" / "tracker.csv")
+                    except Exception:
+                        pass
+                    found = True
 
-                self.send_response(200)
-                self.send_header("Content-Type", "application/json")
-                self.end_headers()
-                self.wfile.write(json.dumps({"success": True, "job_id": job_id, "applied": target}).encode("utf-8"))
+            if found:
+                self._send_json(200, {"success": True, "job_id": job_id, "applied": target})
                 return
 
-            self.send_response(404)
-            self.send_header("Content-Type", "application/json")
-            self.end_headers()
-            self.wfile.write(json.dumps({"success": False, "error": "Job not found"}).encode("utf-8"))
+            self._send_json(404, {"success": False, "error": "Job not found"})
             return
 
         if path == "/api/run-pipeline":
+            if json_error or (body.strip() and not isinstance(req_data, dict)):
+                self._send_json(400, {"success": False, "error": "Invalid JSON body"})
+                return
+
             with PIPELINE_STATUS_LOCK:
                 if PIPELINE_STATUS.get("is_running"):
-                    self.send_response(409)
-                    self.send_header("Content-Type", "application/json")
-                    self.end_headers()
-                    self.wfile.write(json.dumps({
+                    self._send_json(409, {
                         "success": False,
                         "status": "already_running",
                         "message": "Pipeline scan is already running in background."
-                    }).encode("utf-8"))
+                    })
                     return
 
                 PIPELINE_STATUS["is_running"] = True
@@ -398,18 +433,23 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
                         PIPELINE_STATUS["message"] = f"Execution failed: {ex}"
 
             threading.Thread(target=_bg_pipeline_run, daemon=True).start()
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json")
-            self.end_headers()
-            self.wfile.write(json.dumps({
+            self._send_json(200, {
                 "success": True,
                 "status": "running",
                 "message": "Full fresh scan started in background."
-            }).encode("utf-8"))
+            })
             return
 
         if path == "/api/run-local":
-            action = req_data.get("action", "test")
+            if json_error or not body.strip() or not isinstance(req_data, dict):
+                self._send_json(400, {"success": False, "error": "Invalid JSON body"})
+                return
+
+            action = req_data.get("action")
+            if not isinstance(action, str) or action not in {"test", "full", "inbox"}:
+                self._send_json(400, {"success": False, "error": "Invalid action"})
+                return
+
             cmd = []
             py_exe = sys.executable
             if action == "test":
@@ -425,39 +465,38 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
                 except Exception as e:
                     print("Background action error:", e)
 
-            if cmd:
-                threading.Thread(target=_bg_run, daemon=True).start()
-                self.send_response(200)
-                self.send_header("Content-Type", "application/json")
-                self.end_headers()
-                self.wfile.write(json.dumps({"success": True, "started": action}).encode("utf-8"))
-                return
+            threading.Thread(target=_bg_run, daemon=True).start()
+            self._send_json(200, {"success": True, "started": action})
+            return
 
         if path == "/api/launch-browser":
-            target_url = req_data.get("url")
-            target_browser = req_data.get("browser", "edge")
-            if target_url:
-                _launch_external_browser(target_url, target_browser)
-                self.send_response(200)
-                self.send_header("Content-Type", "application/json")
-                self.end_headers()
-                self.wfile.write(json.dumps({"success": True, "browser": target_browser}).encode("utf-8"))
+            if json_error or not body.strip() or not isinstance(req_data, dict):
+                self._send_json(400, {"success": False, "error": "Invalid JSON body"})
                 return
 
+            target_url = req_data.get("url")
+            if not isinstance(target_url, str) or not target_url.strip():
+                self._send_json(400, {"success": False, "error": "Missing or invalid url"})
+                return
+
+            raw_browser = req_data.get("browser", "edge")
+            target_browser = raw_browser if isinstance(raw_browser, str) and raw_browser.strip() else "edge"
+            _launch_external_browser(target_url.strip(), target_browser)
+            self._send_json(200, {"success": True, "browser": target_browser})
+            return
+
         if path == "/api/sources/linkedin/scrape":
-            if not isinstance(req_data, dict):
-                req_data = {}
+            if json_error or (body.strip() and not isinstance(req_data, dict)):
+                self._send_json(400, {"success": False, "error": "Invalid JSON body"})
+                return
 
             with LINKEDIN_STATUS_LOCK:
                 if LINKEDIN_STATUS.get("is_running"):
-                    self.send_response(409)
-                    self.send_header("Content-Type", "application/json")
-                    self.end_headers()
-                    self.wfile.write(json.dumps({
+                    self._send_json(409, {
                         "success": False,
                         "status": "already_running",
                         "message": "A LinkedIn scrape task is currently in progress."
-                    }).encode("utf-8"))
+                    })
                     return
 
                 now_iso = datetime.now(timezone.utc).isoformat()
@@ -490,23 +529,19 @@ class JobHuntHandler(SimpleHTTPRequestHandler):
 
             threading.Thread(target=_bg_scrape, daemon=True).start()
 
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json")
-            self.end_headers()
-            self.wfile.write(json.dumps({
+            self._send_json(200, {
                 "success": True,
                 "status": "running",
                 "message": "LinkedIn scrape initiated in background.",
                 "started_at": now_iso
-            }).encode("utf-8"))
+            })
             return
 
-        self.send_response(400)
-        self.end_headers()
+        self._send_json(400, {"success": False, "error": "Invalid request"})
 
 
 def start_server(port: int = PORT, open_browser: bool = True):
-    server = HTTPServer((HOST, port), JobHuntHandler)
+    server = JobHuntHTTPServer((HOST, port), JobHuntHandler)
     url = f"http://localhost:{port}"
     local_ip = "127.0.0.1"
     try:
