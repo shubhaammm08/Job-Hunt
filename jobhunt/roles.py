@@ -252,7 +252,10 @@ TECH_SKILLS = [
     "aws", "gcp", "azure", "git", "rest api", "rest apis", "spark", "kafka", "dbt",
     "selenium", "playwright", "pytest", "devops", "ci/cd", "linux",
     "react", "node.js", "nodejs", "flutter", "dart", "genai", "generative ai",
-    "automation", "workflow automation"
+    "automation", "workflow automation",
+    "claude api", "gemini api", "streamlit", "express", "sqlalchemy",
+    "typescript", "javascript", "tailwind css", "html", "css",
+    "firebase", "google maps platform", "docker compose", "gitlab ci/cd"
 ]
 
 EXPERIENCE_PATTERNS = [
