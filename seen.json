@@ -5108,5 +5108,319 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "greenhouse:vercel:6273062004": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Vercel",
+    "title": "Security Software Engineer, Detection & Response",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
+    "score": 2.0,
+    "reason": "Wrong domain and geography; requires US/UK/Canada location and security engineering experience.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:aijobsfull-stack-developer-italy": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Full-Stack Developer (Italy)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-italy",
+    "score": 3.0,
+    "reason": "Requires Italian language fluency which the candidate does not have.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ck-developer-ai-trainer-portugal": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Full-Stack Developer - AI Trainer (Portugal)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-portugal",
+    "score": 3.0,
+    "reason": "Requires Portugal location and local language/residency context.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:machine-learning-engineer-intern": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Machine Learning Engineer (Intern)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/ciphersense-ai/jobs/machine-learning-engineer-intern",
+    "score": 8.0,
+    "reason": "Good match for a junior candidate with matching ML skills and entry-level experience requirements.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:adiological-health-ai-specialist": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Radiological Health AI Specialist",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rise-data-labs/jobs/radiological-health-ai-specialist",
+    "score": 2.0,
+    "reason": "Specialized radiological domain requirements not met by the candidate's profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:aniesinetumjobsbackend-developer": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Backend Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/inetum/jobs/backend-developer",
+    "score": 3.0,
+    "reason": "Job description is entirely in Spanish, indicating a Spanish-speaking regional requirement.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ython-developer-remote-in-brazil": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Python Developer - Remote in Brazil",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/python-developer-remote-in-brazil",
+    "score": 2.0,
+    "reason": "Restricted to candidates based in Brazil.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ical-leader-java-react-o-angular": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Technical Leader (Java & React o Angular)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/flux-it/jobs/technical-leader-java-react-o-angular",
+    "score": 2.0,
+    "reason": "Requires senior technical leadership experience and Java, which the candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:anufacturing-automation-engineer": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Avery Dennison",
+    "title": "Manufacturing Automation Engineer",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/avery-dennison-manufacturing-automation-engineer/",
+    "score": 3.0,
+    "reason": "Manufacturing automation focuses on industrial hardware and PLCs, whereas candidate specializes in software workflow automation.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "AUTOMATION"
+    ],
+    "matched_roles": [
+      "Automation Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495026743": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "NuPlay AI",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4495026743",
+    "score": 5.0,
+    "reason": "Machine learning role matches stack, but requires relocation to Bengaluru against target location preferences.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496099530": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Wipro",
+    "title": "DATA ANALYST L3",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4496099530",
+    "score": 4.0,
+    "reason": "Data analyst level 3 indicates a mid-to-senior level mismatch for a junior candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495942492": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4495942492",
+    "score": 4.0,
+    "reason": "Role is based in Bengaluru and targets data analysis rather than the candidate's core AI or backend focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4494527870": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "TalentRabbit",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4494527870",
+    "score": 5.0,
+    "reason": "Matches Python stack, but requires relocation to Bengaluru outside target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495625122": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Xloud Technologies",
+    "title": "Backend Engineer (Python)",
+    "location": "New Delhi, Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4495625122",
+    "score": 5.0,
+    "reason": "Backend Python stack matches, but location is New Delhi instead of Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
