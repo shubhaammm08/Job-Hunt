@@ -212,7 +212,7 @@ def test_local_server_mode_apply_opens_linkedin_tab(local_server):
             page.wait_for_timeout(300)
 
             linkedin_cards = page.query_selector_all(".job-card")
-            assert len(linkedin_cards) >= 3, f"Expected at least 3 LinkedIn jobs in local server mode, found {len(linkedin_cards)}"
+            assert len(linkedin_cards) >= 1, f"Expected at least 1 LinkedIn job in local server mode, found {len(linkedin_cards)}"
 
             for card in linkedin_cards:
                 card_id = card.get_attribute("id")

@@ -587,7 +587,7 @@ filters:
     # 'remote' is fully supported via allow_remote: true below (and in sources.linkedin.locations)
 
   allow_remote: true
-  max_age_days: 30
+  max_age_days: 1
 
 # --- LLM stages -------------------------------------------------------------
 screen_batch_size: 8      # jobs per screening call

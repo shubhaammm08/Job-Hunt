@@ -14,7 +14,7 @@ import logging
 import os
 import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Sequence
 
@@ -108,7 +108,28 @@ def normalize_naukri_job(raw: dict[str, Any]) -> Job:
 
     # Date parsing
     footer = str(raw.get("footerPlaceholderLabel") or raw.get("Footer Placeholder Label") or "").strip()
-    posted_at = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    posted_at: str | None = None
+    f_low = footer.lower()
+    if any(k in f_low for k in ("just now", "today", "few hours ago", "0 day")):
+        posted_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    elif f_low:
+        m_days = re.search(r"(\d+)\+?\s*day", f_low)
+        if m_days:
+            days_ago = int(m_days.group(1))
+            posted_at = (datetime.now(timezone.utc) - timedelta(days=days_ago)).isoformat(timespec="seconds")
+    if not posted_at and raw.get("createdDate"):
+        cd = raw["createdDate"]
+        if isinstance(cd, (int, float)):
+            sec = cd / 1000.0 if cd > 1e12 else float(cd)
+            posted_at = datetime.fromtimestamp(sec, tz=timezone.utc).isoformat(timespec="seconds")
+        elif isinstance(cd, str) and cd.strip():
+            posted_at = cd.strip()
+    if not posted_at:
+        inferred = infer_naukri_posted_date(clean_id)
+        if inferred:
+            posted_at = inferred
+    if not posted_at:
+        posted_at = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     # Tags / skills
     tags = raw.get("tagsAndSkills") or raw.get("Tags and Skills") or []
@@ -561,6 +582,9 @@ def fetch_naukri_guest_browser(
                                 tag_count = tag_locs.count()
                                 tags = [tag_locs.nth(i).inner_text().strip() for i in range(tag_count)]
 
+                                post_loc = card.locator(".job-post-day, .fleft.post-date, span[class*='post-day']")
+                                post_day = post_loc.first.inner_text().strip() if post_loc.count() > 0 else ""
+
                                 clean_id = clean_naukri_id(job_url)
 
                                 raw_dict = {
@@ -572,6 +596,7 @@ def fetch_naukri_guest_browser(
                                     "salary": sal,
                                     "jobDescription": desc,
                                     "tagsAndSkills": tags,
+                                    "footerPlaceholderLabel": post_day,
                                     "url": job_url,
                                 }
                                 job_obj = normalize_naukri_job(raw_dict)

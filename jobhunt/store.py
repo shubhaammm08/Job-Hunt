@@ -4,7 +4,7 @@ from __future__ import annotations
 import csv
 import json
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .fetch import Job
@@ -50,6 +50,7 @@ class Store:
             else:
                 self.data.setdefault(j.job_id, {
                     "first_seen": now,
+                    "posted_at": (j.posted_at.isoformat(timespec="seconds") if isinstance(j.posted_at, datetime) else j.posted_at) if j.posted_at else None,
                     "company": j.company,
                     "title": j.title,
                     "location": j.location,
@@ -81,6 +82,28 @@ class Store:
         self.data[target_id]["applied_on"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         self.save()
         return True
+
+    def prune_stale_unapplied(self, max_age_hours: int = 24) -> int:
+        """Remove unapplied jobs older than max_age_hours while preserving all applied jobs."""
+        cutoff = datetime.now(timezone.utc) - timedelta(hours=max_age_hours)
+        stale_keys: list[str] = []
+        for jid, row in self.data.items():
+            if not isinstance(row, dict) or row.get("applied"):
+                continue
+            raw_ts = row.get("posted_at") or row.get("first_seen") or ""
+            try:
+                ts = datetime.fromisoformat(str(raw_ts).replace("Z", "+00:00"))
+                if ts.tzinfo is None:
+                    ts = ts.replace(tzinfo=timezone.utc)
+            except Exception:
+                ts = None
+            if ts is None or ts < cutoff:
+                stale_keys.append(jid)
+        for k in stale_keys:
+            del self.data[k]
+        if stale_keys:
+            self.save()
+        return len(stale_keys)
 
     def find_job(self, query: str) -> tuple[str, dict] | None:
         """Find a job by ID, prefix, company name, or title substring."""

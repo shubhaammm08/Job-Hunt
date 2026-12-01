@@ -51,18 +51,52 @@ jobs:
           
           # Inject static data into index.html so it renders with 100% full live data on phones
           python -c "
-          import json, os
+          import json, os, re
+          from datetime import datetime, timedelta, timezone
           try:
-              seen = json.load(open('_site/seen.json', encoding='utf-8-sig'))
+              state_seen = json.load(open('_site/seen.json', encoding='utf-8-sig'))
           except Exception:
-              seen = {}
-          if not seen or len(seen) < 50:
+              state_seen = {}
+          try:
+              main_seen = json.load(open('seen.json', encoding='utf-8-sig'))
+          except Exception:
+              main_seen = {}
+          seen = {**main_seen, **state_seen}
+          # Preserve newer timestamps from main_seen when state_seen lacks today's scan
+          for k, v in main_seen.items():
+              if isinstance(v, dict) and k not in state_seen:
+                  seen[k] = v
+
+          cutoff_24h = datetime.now(timezone.utc) - timedelta(hours=24)
+          def _infer_naukri_ts(jid):
+              digits = re.sub(r'\D', '', str(jid or '').split(':')[-1])
+              if len(digits) >= 6:
+                  try:
+                      return datetime(2000 + int(digits[4:6]), int(digits[2:4]), int(digits[0:2]), 23, 59, 59, tzinfo=timezone.utc)
+                  except ValueError:
+                      return None
+              return None
+
+          def _is_within_24h(jid, row):
+              if row.get('applied'):
+                  return True
+              raw_ts = str(row.get('posted_at') or row.get('first_seen') or '').strip()
+              if str(jid).startswith('naukri:') and (not row.get('posted_at') or len(raw_ts) == 10):
+                  inf = _infer_naukri_ts(jid)
+                  if inf is not None:
+                      return inf >= cutoff_24h
               try:
-                  main_seen = json.load(open('seen.json', encoding='utf-8-sig'))
-                  if len(main_seen) > len(seen):
-                      seen = main_seen
+                  if len(raw_ts) == 10 and re.match(r'^\d{4}-\d{2}-\d{2}$', raw_ts):
+                      raw_ts = raw_ts + 'T23:59:59+00:00'
+                  dt = datetime.fromisoformat(raw_ts.replace('Z', '+00:00'))
+                  if dt.tzinfo is None:
+                      dt = dt.replace(tzinfo=timezone.utc)
+                  return dt >= cutoff_24h
               except Exception:
-                  pass
+                  return False
+
+          seen = {k: v for k, v in seen.items() if isinstance(v, dict) and _is_within_24h(k, v)}
+          open('_site/seen.json', 'w', encoding='utf-8').write(json.dumps(seen, indent=2, ensure_ascii=False))
           try:
               profile = json.load(open('profile.json', encoding='utf-8-sig'))
           except Exception:
@@ -88,7 +122,7 @@ jobs:
                       pass
 
           jobs_list = [{'job_id': k, **v} for k, v in seen.items() if isinstance(v, dict)]
-          jobs_list.sort(key=lambda j: (j.get('score') or 0.0, j.get('first_seen') or ''), reverse=True)
+          jobs_list.sort(key=lambda j: (j.get('posted_at') or j.get('first_seen') or '', j.get('score') or 0.0), reverse=True)
           applied_count = sum(1 for j in jobs_list if j.get('applied'))
           unapplied_count = len(jobs_list) - applied_count
           recommended_unapplied = sum(1 for j in jobs_list if not j.get('applied') and (j.get('score') or 0.0) >= 6.0)

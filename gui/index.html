@@ -9460,6 +9460,12 @@
       const newlyFound = [];
       const todayStr = new Date().toISOString().slice(0, 10);
 
+      const cutoff24h = Date.now() - FRESH_WINDOW_MS;
+      const isRecent24h = (rawTs) => {
+        const ms = Date.parse(rawTs || '');
+        return Number.isFinite(ms) && ms >= cutoff24h;
+      };
+
       const addIfNew = (jobObj) => {
         const key = `${(jobObj.title || '').toLowerCase()}::${(jobObj.company || '').toLowerCase()}`;
         if (existingIds.has(jobObj.job_id) || existingTitleCo.has(key)) return;
@@ -9469,14 +9475,15 @@
       };
 
       if (platforms.includes('naukri') || platforms.includes('linkedin')) {
-        updateBinLoaderProgress(28, 'Pulling latest Naukri & LinkedIn jobs from cloud state...');
+        updateBinLoaderProgress(28, 'Pulling latest Naukri & LinkedIn jobs (last 24h) from cloud...');
         try {
           const cloudRes = await fetch('https://raw.githubusercontent.com/shubhaammm08/Job-Hunt/state/jobhunter/seen.json', { cache: 'no-store' });
           if (cloudRes.ok) {
             const seenObj = await cloudRes.json();
             if (seenObj && typeof seenObj === 'object') {
               Object.entries(seenObj).forEach(([jid, meta]) => {
-                if (!meta || typeof meta !== 'object') return;
+                if (!meta || typeof meta !== 'object' || meta.applied) return;
+                if (!isRecent24h(meta.posted_at || meta.first_seen)) return;
                 const plat = (meta.platform || (jid.includes(':') ? jid.split(':')[0] : '')).toLowerCase();
                 const isNaukri = plat.includes('naukri');
                 const isLinkedin = plat.includes('linkedin');
@@ -9491,8 +9498,9 @@
                     workplace: meta.workplace || 'onsite',
                     score: meta.score || 6.5,
                     fresh: true,
+                    posted_at: meta.posted_at || meta.first_seen || todayStr,
                     first_seen: meta.first_seen || todayStr,
-                    reason: meta.reason || 'Synced from latest cloud Naukri/LinkedIn run.'
+                    reason: meta.reason || 'Synced from latest 24h cloud Naukri/LinkedIn run.'
                   });
                 }
               });
@@ -10059,7 +10067,7 @@
       const root = document.documentElement;
       let userSet = false;
 
-      function currentW() {
+      function currentWidth() {
         return Math.round(feed.getBoundingClientRect().width);
       }
       function maxWidth() {

@@ -2,6 +2,7 @@ import os
 import json
 import re
 import shutil
+from datetime import datetime, timedelta, timezone
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -3692,9 +3693,25 @@ def main():
             with open(target_file, "w", encoding="utf-8") as f:
                 f.write(digest_html)
 
+    cutoff_24h = datetime.now(timezone.utc) - timedelta(hours=24)
+
+    def _within_24h(row):
+        if row.get("applied"):
+            return True
+        raw_ts = str(row.get("posted_at") or row.get("first_seen") or "").strip()
+        try:
+            if len(raw_ts) == 10 and re.match(r"^\d{4}-\d{2}-\d{2}$", raw_ts):
+                raw_ts = f"{raw_ts}T23:59:59+00:00"
+            dt = datetime.fromisoformat(raw_ts.replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt >= cutoff_24h
+        except Exception:
+            return False
+
     jobs_list = []
     for k, v in seen_data.items():
-        if isinstance(v, dict):
+        if isinstance(v, dict) and _within_24h(v):
             entry = {"job_id": k, **v}
             k_str = str(k).lower()
             if k_str.startswith("linkedin") or str(entry.get("platform", "")).lower() == "linkedin":
@@ -3709,7 +3726,7 @@ def main():
                     clean = re.sub(r"[^\w]", "", k_str.replace("naukri:", ""))
                     entry["url"] = f"https://www.naukri.com/job-listings-{clean}"
             jobs_list.append(entry)
-    jobs_list.sort(key=lambda j: (j.get("score") or 0.0, j.get("first_seen") or ""), reverse=True)
+    jobs_list.sort(key=lambda j: (j.get("posted_at") or j.get("first_seen") or "", j.get("score") or 0.0), reverse=True)
 
     applied_count = sum(1 for j in jobs_list if j.get("applied"))
     unapplied_count = len(jobs_list) - applied_count
