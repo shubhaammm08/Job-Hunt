@@ -517,8 +517,10 @@ def fetch_naukri_guest_browser(
                     url = f"https://www.naukri.com/{kw_slug}"
                     if pg_num > 1:
                         url += f"-{pg_num}"
+                    q_parts = ["jobAge=1"]
                     if exp_query:
-                        url += f"?{exp_query}"
+                        q_parts.append(exp_query)
+                    url += "?" + "&".join(q_parts)
 
                     try:
                         logger.info("Naukri guest fetch: %s", url)
@@ -679,6 +681,8 @@ def fetch_naukri_jobs(config: dict[str, Any]) -> list[Job]:
                 "pageNo": str(page),
                 "k": kw,
                 "src": "jobsearchDesk",
+                "jobAge": "1",
+                "sort": "date",
             }
             if exp_filter:
                 params["experience"] = exp_filter

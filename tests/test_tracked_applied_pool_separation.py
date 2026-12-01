@@ -140,20 +140,20 @@ def isolated_server(tmp_path, monkeypatch):
         srv.server_close()
 
 
-def test_static_templates_decouple_external_apply_from_toggle_applied():
-    """Clicking external Apply or Auto-Fill & Apply must not call toggleApplied."""
+def test_static_templates_auto_mark_applied_on_apply():
+    """Clicking external Apply or Auto-Fill & Apply must automatically call toggleApplied for unapplied jobs."""
     for html_path in [ROOT_DIR / "gui" / "index.html", ROOT_DIR / "index.html"]:
         content = html_path.read_text(encoding="utf-8")
         m_handle = re.search(r"function handleApplyClick\(.*?\n    \}", content, re.DOTALL)
         assert m_handle, f"handleApplyClick not found in {html_path}"
-        assert "toggleApplied" not in m_handle.group(0), (
-            f"handleApplyClick must not call toggleApplied in {html_path}"
+        assert "toggleApplied" in m_handle.group(0), (
+            f"handleApplyClick must call toggleApplied in {html_path}"
         )
 
         m_apply_cur = re.search(r"function applyCurrentJob\(.*?\n    \}", content, re.DOTALL)
         assert m_apply_cur, f"applyCurrentJob not found in {html_path}"
-        assert "toggleApplied" not in m_apply_cur.group(0), (
-            f"applyCurrentJob must not call toggleApplied in {html_path}"
+        assert "toggleApplied" in m_apply_cur.group(0), (
+            f"applyCurrentJob must call toggleApplied in {html_path}"
         )
 
 
@@ -268,17 +268,14 @@ def test_local_server_e2e_pool_separation_and_reload_persistence(isolated_server
         assert page.query_selector("[id='card-naukri:200002']") is None
         assert page.query_selector("[id='card-greenhouse:gamma:300003']") is not None
 
-        # Clicking external Apply link on linkedin:100001 must NOT mark it applied
+        # Verify newest-first ordering: linkedin:100001 (Nov 28) appears before greenhouse:gamma:300003 (Nov 27)
+        first_card_id = page.eval_on_selector(".job-card", "el => el.id")
+        assert first_card_id == "card-linkedin:100001"
+
+        # Clicking external Apply link on linkedin:100001 opens popup AND automatically marks it applied
         with context.expect_page() as popup_info:
             page.click("[id='card-linkedin:100001'] .btn-apply-link")
         popup_info.value.close()
-        page.wait_for_timeout(150)
-        assert page.inner_text("#metric-total").strip() == "2"
-        assert page.inner_text("#metric-applied").strip() == "1"
-        assert page.query_selector("[id='card-linkedin:100001']") is not None
-
-        # Clicking Mark Applied moves linkedin:100001 out of Tracked into Applied
-        page.click("[id='card-linkedin:100001'] .btn-applied")
         page.wait_for_timeout(250)
         assert page.inner_text("#metric-total").strip() == "1"
         assert page.inner_text("#metric-applied").strip() == "2"

@@ -10,7 +10,7 @@ on:
       - "studio_presentation.html"
       - ".github/workflows/deploy_dashboard.yml"
   workflow_run:
-    workflows: ["JobHunter Daily Autonomous Pipeline"]
+    workflows: ["JobHunter Daily Autonomous Pipeline", "JobHunt Live LinkedIn & Naukri Sync"]
     types: [completed]
   workflow_dispatch:
 

@@ -6117,8 +6117,9 @@
 
   <!-- Modal: Simple Platform Selector for Job Scan -->
   <div class="modal-backdrop" id="modal-scan-platforms" onclick="if(event.target===this)closeScanPlatformModal()">
-    <div class="modal-card" style="max-width:440px;max-height:calc(100dvh - 28px);display:flex;flex-direction:column;padding:16px 18px;overflow:hidden;" role="dialog" aria-modal="true"
-      aria-labelledby="scan-platform-title">
+    <div class="modal-card"
+      style="max-width:440px;max-height:calc(100dvh - 28px);display:flex;flex-direction:column;padding:16px 18px;overflow:hidden;"
+      role="dialog" aria-modal="true" aria-labelledby="scan-platform-title">
       <div class="modal-header" style="flex-shrink:0;margin-bottom:10px;padding-bottom:10px;">
         <div>
           <h2 id="scan-platform-title" style="font-size:16px;font-weight:800;color:var(--text-main);">Scan Fresh Jobs
@@ -6134,7 +6135,8 @@
           </svg>
         </button>
       </div>
-      <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;overflow-y:auto;min-height:0;flex:1 1 auto;">
+      <div
+        style="display:flex;flex-direction:column;gap:8px;font-size:13px;overflow-y:auto;min-height:0;flex:1 1 auto;">
         <label
           style="display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:8px;background:var(--bg-surface-subtle);border:1px solid var(--border-subtle);cursor:pointer;font-weight:700;color:var(--text-main);">
           <span>Select All Platforms</span>
@@ -6983,6 +6985,9 @@
       }, 700);
 
       window.open(targetUrl, '_blank', 'noopener,noreferrer');
+      if (!job.applied) {
+        toggleApplied(job.job_id, null);
+      }
       showToast(`Opening application on ${platformLabel}...`);
     }
 
@@ -7961,12 +7966,10 @@
 
         return true;
       }).sort((a, b) => {
-        const freshDelta = (isFreshJob(b) ? 1 : 0) - (isFreshJob(a) ? 1 : 0);
-        if (freshDelta) return freshDelta;
+        const seenDelta = (Date.parse(b.posted_at || b.first_seen || '') || 0) - (Date.parse(a.posted_at || a.first_seen || '') || 0);
+        if (seenDelta) return seenDelta;
         const scoreDelta = (parseFloat(b.score) || 0) - (parseFloat(a.score) || 0);
         if (scoreDelta) return scoreDelta;
-        const seenDelta = (Date.parse(b.first_seen || '') || 0) - (Date.parse(a.first_seen || '') || 0);
-        if (seenDelta) return seenDelta;
         return String(a.title || '').localeCompare(String(b.title || ''));
       });
 
@@ -8694,13 +8697,18 @@
     function handleApplyClick(jobId, url, event) {
       const job = (appData.jobs || []).find(j => j.job_id === jobId);
       if (job) {
+        if (!job.applied) {
+          setTimeout(() => toggleApplied(job.job_id, null), 0);
+        }
         const note = generateCoverNote(job);
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(note).then(() => {
-            showToast(`Opening application page... Tailored Cover Note for ${job.company || 'Role'} copied to clipboard.`);
+            showToast(`Opening application page... "${job.title || 'Role'}" moved to Applied & Cover Note copied.`);
           }).catch(() => {
-            showToast('Opening application page...');
+            showToast(`Opening application page... "${job.title || 'Role'}" moved to Applied.`);
           });
+        } else {
+          showToast(`Opening application page... "${job.title || 'Role'}" moved to Applied.`);
         }
       }
     }
@@ -8813,6 +8821,7 @@
       if (resultsList) {
         if (count > 0) {
           resultsList.innerHTML = newJobs.slice(0, 30).map(j => {
+            const safeId = escapeHtml(j.job_id || '');
             const safeTitle = escapeHtml(j.title || 'Role');
             const safeCompany = escapeHtml(j.company || 'Company');
             const safePlat = escapeHtml((j.platform || 'ats').toUpperCase());
@@ -8826,7 +8835,7 @@
                     <span class="tag tag-family" style="font-size:10px;padding:1px 6px;">${safePlat}</span>
                   </div>
                 </div>
-                <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="btn-apply-link" style="padding:5px 10px;font-size:11.5px;flex-shrink:0;">Apply</a>
+                <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="btn-apply-link" onclick="event.stopPropagation(); handleApplyClick('${safeId}', '${safeUrl}', event);" style="padding:5px 10px;font-size:11.5px;flex-shrink:0;">Apply</a>
               </div>`;
           }).join('');
         } else {

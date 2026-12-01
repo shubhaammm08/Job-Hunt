@@ -598,6 +598,8 @@ def fetch_linkedin_guest_jobs(config: dict[str, Any]) -> list[Job]:
             params = {
                 "keywords": kw,
                 "location": loc,
+                "f_TPR": "r86400",  # past 24 hours only
+                "sortBy": "DD",     # most recent / date descending
                 "start": 0,
             }
             if loc.lower() == "remote":

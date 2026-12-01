@@ -1,0 +1,143 @@
+name: "JobHunt Live LinkedIn & Naukri Sync"
+
+on:
+  schedule:
+    # Every 2 hours during daytime IST (08:00, 10:00, 12:00, 14:00, 16:00, 18:00, 20:00, 22:00 IST)
+    # Converted to UTC:
+    - cron: "30 2,4,6,8,10,12,14,16 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: jobhunt-engine-daily
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  live_sync:
+    name: "Scan Fresh LinkedIn & Naukri Jobs (Past 24h)"
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+
+    steps:
+      - name: "Checkout repository code"
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: "Set up Python 3.12"
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: "Install dependencies"
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          python -m playwright install chromium
+
+      - name: "Configure Profile Data"
+        env:
+          PROFILE_JSON: ${{ secrets.PROFILE_JSON }}
+        run: |
+          if [ -n "$PROFILE_JSON" ]; then
+            echo "$PROFILE_JSON" > profile.json
+          elif [ -f resume.pdf ]; then
+            python -m jobhunt profile --resume resume.pdf || cp profile.json.example profile.json
+          elif [ ! -f profile.json ]; then
+            cp profile.json.example profile.json
+          fi
+
+      - name: "Restore State from state/jobhunter branch"
+        run: |
+          mkdir -p out
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --heads origin state/jobhunter | grep -q state/jobhunter; then
+            git fetch origin state/jobhunter:refs/remotes/origin/state/jobhunter --depth=1
+            if git show origin/state/jobhunter:seen.json > seen.json.tmp && [ -s seen.json.tmp ]; then
+              mv seen.json.tmp seen.json
+            else
+              rm -f seen.json.tmp
+              echo "{}" > seen.json
+            fi
+            if git show origin/state/jobhunter:tracker.csv > out/tracker.csv.tmp 2>/dev/null && [ -s out/tracker.csv.tmp ]; then
+              mv out/tracker.csv.tmp out/tracker.csv
+            else
+              rm -f out/tracker.csv.tmp
+            fi
+          else
+            echo "{}" > seen.json
+          fi
+
+          PRE_COUNT=$(python -c "import json; print(len(json.load(open('seen.json', encoding='utf-8'))))" 2>/dev/null || echo "0")
+          echo "PRE_RUN_COUNT=$PRE_COUNT" >> "$GITHUB_ENV"
+
+      - name: "Run Live LinkedIn & Naukri Scan (24h Fresh)"
+        env:
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          SCREEN_MODEL: ${{ vars.SCREEN_MODEL || 'gemini-flash-lite-latest' }}
+          DRAFT_MODEL: ${{ vars.DRAFT_MODEL || 'gemini-flash-lite-latest' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          CMD="python -m jobhunt run --platforms naukri,linkedin --send"
+          if [ -n "${{ secrets.TELEGRAM_BOT_TOKEN }}" ]; then
+            CMD="$CMD --telegram"
+          fi
+          echo "Executing: $CMD"
+          eval $CMD
+
+      - name: "Commit & Push State to state/jobhunter"
+        if: success()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ ! -f seen.json ] || [ ! -s seen.json ]; then
+            echo "::error::seen.json missing or empty! Aborting push."
+            exit 1
+          fi
+
+          python -c "
+          import json, os, sys
+          data = json.load(open('seen.json', encoding='utf-8'))
+          assert isinstance(data, dict)
+          pre = int(os.environ.get('PRE_RUN_COUNT', 0))
+          post = len(data)
+          assert post >= pre, f'State shrinkage {post} < {pre}'
+          print(f'Verified seen.json: {post} records')
+          "
+
+          STATE_DIR="$(mktemp -d)"
+          cd "$STATE_DIR"
+          git init
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+
+          if git ls-remote --heads origin state/jobhunter | grep -q state/jobhunter; then
+            git fetch origin state/jobhunter --depth=1
+            git checkout -B state/jobhunter origin/state/jobhunter
+          else
+            git checkout --orphan state/jobhunter
+          fi
+
+          cp "$GITHUB_WORKSPACE/seen.json" ./seen.json
+          [ -f "$GITHUB_WORKSPACE/out/tracker.csv" ] && cp "$GITHUB_WORKSPACE/out/tracker.csv" ./tracker.csv
+
+          git add seen.json
+          [ -f tracker.csv ] && git add tracker.csv
+          if git diff --staged --quiet; then
+            echo "No new state changes."
+          else
+            git commit -m "Auto-update state/jobhunter (2h LinkedIn & Naukri Sync) [skip ci]"
+            git push origin state/jobhunter
+          fi
