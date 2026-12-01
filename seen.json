@@ -554,5 +554,559 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "greenhouse:airbnb:8386065": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-11-30T19:23:39-05:00",
+    "company": "Airbnb",
+    "title": "Software Engineer, Profile & Community, Web",
+    "location": "Remote, USA",
+    "url": "https://careers.airbnb.com/positions/8386065?gh_jid=8386065",
+    "score": 1.0,
+    "reason": "Location mismatch as the role requires being based in the USA.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:coinbase:8278991": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-11-30T11:32:01-05:00",
+    "company": "Coinbase",
+    "title": "Software Engineer-1, Money Movement",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991",
+    "score": 1.0,
+    "reason": "Location mismatch requiring USA residency, and higher seniority expectations.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:inmobi:6898755": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01T01:29:27-05:00",
+    "company": "InMobi",
+    "title": "Machine Learning Engineer II - Backend",
+    "location": "Bengaluru",
+    "url": "https://job-boards.greenhouse.io/inmobi/jobs/6898755",
+    "score": 3.0,
+    "reason": "Level II engineering role requires more than the candidate's 1 year of experience.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:inmobi:8073988": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01T01:29:27-05:00",
+    "company": "InMobi",
+    "title": "SDE II - AI",
+    "location": "Bangalore",
+    "url": "https://job-boards.greenhouse.io/inmobi/jobs/8073988",
+    "score": 3.0,
+    "reason": "SDE II position demands mid-to-senior level experience exceeding the junior candidate's background.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "SDE"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:obscloud-security-engineer-f-m-d": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "Tue, 01 Dec 2026 08:27:44 GMT",
+    "company": "Remote Employer",
+    "title": "Cloud Security Engineer (f/m/d)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/ecosio/jobs/cloud-security-engineer-f-m-d",
+    "score": 0.0,
+    "reason": "Wrong stack and role domain, focusing entirely on cloud security instead of AI/software.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "Security Engineer",
+      "Cloud Security Engineer"
+    ],
+    "fit_score": 0.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:e-engineer-profile-community-web": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "Tue, 01 Dec 2026 08:27:39 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer, Profile & Community, Web",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/airbnb/jobs/software-engineer-profile-community-web",
+    "score": 1.0,
+    "reason": "Seniority and location mismatch for a major US-based tech company role.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:-comjobsusa-software-engineer-ii": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "Tue, 01 Dec 2026 07:27:35 GMT",
+    "company": "Remote Employer",
+    "title": "(USA) Software Engineer II",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/walmart-com/jobs/usa-software-engineer-ii",
+    "score": 2.0,
+    "reason": "Software Engineer II requires US location and mid-level experience beyond the candidate's 1 year.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:plied-research-model-development": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "Tue, 01 Dec 2026 07:27:34 GMT",
+    "company": "Remote Employer",
+    "title": "Machine Learning Engineer III (Applied Research & Model Development)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/pathai/jobs/machine-learning-engineer-iii-applied-research-model-development",
+    "score": 2.0,
+    "reason": "Seniority mismatch for an MLE III role requiring extensive applied research experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:eliability-engineer-fully-remote": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "Tue, 01 Dec 2026 07:27:22 GMT",
+    "company": "Remote Employer",
+    "title": "Site Reliability Engineer - Fully Remote",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/partnerize/jobs/site-reliability-engineer-fully-remote",
+    "score": 2.0,
+    "reason": "Wrong stack and seniority, as the candidate is a junior AI/backend developer.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "Site Reliability Engineer",
+      "Reliability Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:iricusjobsqa-automation-engineer": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "Tue, 01 Dec 2026 07:27:11 GMT",
+    "company": "Remote Employer",
+    "title": "QA Automation Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/impiricus/jobs/qa-automation-engineer",
+    "score": 4.0,
+    "reason": "Role focuses on QA automation rather than software or AI engineering.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AUTOMATION",
+      "QA_TESTING"
+    ],
+    "matched_roles": [
+      "Automation Engineer",
+      "QA Automation Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496257870": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01",
+    "company": "Atlys",
+    "title": "Backend Engineer AI",
+    "location": "New Delhi, Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4496257870",
+    "score": 5.0,
+    "reason": "Relevant AI backend domain, but location is in New Delhi against candidate preferences.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496700462": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01",
+    "company": "TP",
+    "title": "Machine Learning Engineer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4496700462",
+    "score": 4.0,
+    "reason": "Machine learning role requiring experience level not met by a junior profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4494803235": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01",
+    "company": "Sofueled",
+    "title": "Fullstack Engineer",
+    "location": "Panaji, Goa, India",
+    "url": "https://www.linkedin.com/jobs/view/4494803235",
+    "score": 5.0,
+    "reason": "Fullstack role matches tech stack partially, but location in Goa is outside targets.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4494805261": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01",
+    "company": "YASH Technologies Middle East",
+    "title": "Full Stack Developer (Python & React) Job",
+    "location": "Bangalore Urban, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4494805261",
+    "score": 6.0,
+    "reason": "Python and React stack matches well, though location is Bangalore instead of Mumbai or Remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496592025": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01",
+    "company": "Harmony United Psychiatric Care",
+    "title": "Full Stack Developer (  Experience 3 Years)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4496592025",
+    "score": 3.0,
+    "reason": "Requires 3 years of experience, which exceeds the candidate's 1 year.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496593711": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01",
+    "company": "Flexiple",
+    "title": "Mobile Software Developer - Flutter",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4496593711",
+    "score": 6.0,
+    "reason": "Flutter mobile development stack matches the candidate's skills, though location is Bangalore.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4494807474": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01",
+    "company": "Befiqrr.com",
+    "title": "UI/UX Flutter Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4494807474",
+    "score": 6.0,
+    "reason": "Candidate has Flutter experience, but the role requires relocation to Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496548852": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01",
+    "company": "Wipro",
+    "title": "DATA ANALYST L3",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4496548852",
+    "score": 3.0,
+    "reason": "Junior candidate does not match L3 senior-level data analyst seniority expectations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "naukri:011226017341": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01T08:49:22+00:00",
+    "company": "YourIT.Team",
+    "title": "Agentic AI Engineer",
+    "location": "Remote",
+    "url": "https://www.naukri.com/job-listings-agentic-ai-engineer-yourit-team-chennai-0-to-1-years-011226017341",
+    "score": 9.0,
+    "reason": "Strong match for a fresh AI engineer aligning with candidate's Python and LLM background.",
+    "canonical_source": "naukri",
+    "sources": [
+      "naukri"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Agentic AI Engineer"
+    ],
+    "fit_score": 9.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "naukri:011226012036": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01T08:49:27+00:00",
+    "company": "Jags Consulting Services Chennai",
+    "title": "Software Engineer",
+    "location": "Chennai",
+    "url": "https://www.naukri.com/job-listings-software-engineer-jags-consulting-services-chennai-chennai-0-to-0-years-011226012036",
+    "score": 4.0,
+    "reason": "Role emphasizes Java stack while candidate's primary backend stack is Python and Node.js.",
+    "canonical_source": "naukri",
+    "sources": [
+      "naukri"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "naukri:271026018499": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01T08:49:29+00:00",
+    "company": "Renaissance Academy Of Wisdom",
+    "title": "Data Analyst",
+    "location": "Hybrid - Bengaluru",
+    "url": "https://www.naukri.com/job-listings-data-analyst-renaissance-academy-of-wisdom-bengaluru-0-to-3-years-271026018499",
+    "score": 5.0,
+    "reason": "Plausible entry-level data analyst fit, but location is Bengaluru instead of target Mumbai/Remote.",
+    "canonical_source": "naukri",
+    "sources": [
+      "naukri"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "naukri:011226021011": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01T08:50:01+00:00",
+    "company": "Smartronic Technologies",
+    "title": "Software Developer",
+    "location": "Chennai",
+    "url": "https://www.naukri.com/job-listings-software-developer-smartronic-technologies-chennai-0-to-1-years-011226021011",
+    "score": 5.0,
+    "reason": "Matches entry-level Python requirement, but requires relocation to Chennai.",
+    "canonical_source": "naukri",
+    "sources": [
+      "naukri"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "naukri:011226017631": {
+    "first_seen": "2026-12-01T08:51:18+00:00",
+    "posted_at": "2026-12-01T08:50:37+00:00",
+    "company": "Blackbuck",
+    "title": "Product Analyst",
+    "location": "Bengaluru",
+    "url": "https://www.naukri.com/job-listings-product-analyst-blackbuck-bengaluru-0-to-3-years-011226017631",
+    "score": 4.0,
+    "reason": "Product analyst role is adjacent, but candidate's primary profile targets AI and backend development.",
+    "canonical_source": "naukri",
+    "sources": [
+      "naukri"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Product Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }

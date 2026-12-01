@@ -3,6 +3,7 @@ import json
 import re
 import shutil
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -3702,7 +3703,10 @@ def main():
         try:
             if len(raw_ts) == 10 and re.match(r"^\d{4}-\d{2}-\d{2}$", raw_ts):
                 raw_ts = f"{raw_ts}T23:59:59+00:00"
-            dt = datetime.fromisoformat(raw_ts.replace("Z", "+00:00"))
+            try:
+                dt = datetime.fromisoformat(raw_ts.replace("Z", "+00:00"))
+            except ValueError:
+                dt = parsedate_to_datetime(raw_ts)
             if dt.tzinfo is None:
                 dt = dt.replace(tzinfo=timezone.utc)
             return dt >= cutoff_24h

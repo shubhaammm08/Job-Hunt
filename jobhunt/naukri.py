@@ -532,7 +532,7 @@ def fetch_naukri_guest_browser(
             context = browser.new_context(user_agent=DEFAULT_USER_AGENT)
             page = context.new_page()
 
-            for kw in keywords[:5]:
+            for kw in keywords[:8]:
                 kw_slug = re.sub(r"[^\w]+", "-", kw.strip().lower()).strip("-") + "-jobs"
                 for pg_num in range(1, max_pages + 1):
                     url = f"https://www.naukri.com/{kw_slug}"
@@ -696,7 +696,7 @@ def fetch_naukri_jobs(config: dict[str, Any]) -> list[Job]:
     all_jobs: list[Job] = []
     seen_ids: set[str] = set()
 
-    for kw in keywords[:5]:  # limit to top 5 queries per run to respect rate limits
+    for kw in keywords[:8]:  # cover expanded core skill queries while respecting rate limits
         for page in range(1, max_pages + 1):
             params = {
                 "noOfResults": str(limit_per_search),

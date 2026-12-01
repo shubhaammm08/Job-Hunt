@@ -1137,18 +1137,19 @@ class TestTier4RealWorldScenarios:
         desktop_page.evaluate("() => document.documentElement.setAttribute('data-theme', 'light')")
         desktop_page.wait_for_timeout(200)
 
-        # Step 2: Search for an active tracked company in the 24h feed
-        target_company = desktop_page.evaluate(
-            "() => ((window.INITIAL_DATA && window.INITIAL_DATA.jobs || []).find(j => !j.applied && j.company) || {}).company || ''"
+        # Step 2: Search for a scored active tracked job in the 24h feed
+        target_job = desktop_page.evaluate(
+            "() => (window.INITIAL_DATA && window.INITIAL_DATA.jobs || []).find(j => !j.applied && j.company && j.title && (parseFloat(j.score) || 0) >= 6.0) || null"
         )
-        assert target_company, "Expected at least one active tracked company"
+        assert target_job is not None, "Expected at least one scored active tracked job"
+        target_company = target_job["company"]
         search = desktop_page.query_selector("#search-input")
         assert search is not None
-        search.fill(target_company)
+        search.fill(target_job["title"])
         desktop_page.wait_for_timeout(300)
 
         # Step 3: Verify filtered card
-        first_card = desktop_page.query_selector(".job-card")
+        first_card = desktop_page.query_selector(f"[id='card-{target_job['job_id']}']") or desktop_page.query_selector(".job-card")
         assert first_card is not None
         assert target_company in first_card.inner_text()
 

@@ -517,6 +517,7 @@ filters:
     # --- AI, Machine Learning & Python track ---
     - '\b(ai|ml|machine\s+learning)\s+engineer\b'
     - '\b(ai|ml|machine\s+learning)\s+developer\b'
+    - '\b(genai|generative\s+ai|llm)\s+(engineer|developer)\b'
     - '\bpython\s+(developer|engineer)\b'
     - '\bprompt\s+engineer\b'
     - '\bai\s+specialist\b'
@@ -555,8 +556,9 @@ filters:
     - '\bflutter\b'
 
     # --- API & Backend track ---
-    - '\b(fastapi|flask|rest\s+apis?)\b'
+    - '\b(fastapi|flask|django|node\.?js|rest\s+apis?)\b'
     - '\bbackend\s+(developer|engineer)\b'
+    - '\bsoftware\s+developer\b'
 
     # --- Automation & Workflow track ---
     - '\b(automation|workflow\s+automation)\s+(engineer|developer)\b'
@@ -619,14 +621,18 @@ sources:
     enabled: true
     session_file: "session.json"
     headless: true
-    rate_limit_delay: 1.5
+    rate_limit_delay: 1.0
     max_pages_per_search: 1
-    limit_per_search: 10
+    limit_per_search: 25
     keywords:
       - "AI Engineer"
-      - "Data Analyst"
+      - "GenAI Engineer"
       - "Machine Learning Engineer"
       - "Python Developer"
+      - "Backend Developer"
+      - "Full Stack Developer"
+      - "Flutter Developer"
+      - "Data Analyst"
     locations:
       - "India"
       - "Remote"
@@ -634,15 +640,19 @@ sources:
   naukri:
     enabled: true
     session_file: "session_naukri.json"
-    run_in_ci: false # Local desktop runs only (safe skip in GitHub Actions)
+    run_in_ci: true # Guest Playwright scraper runs safely in CI + local desktop
     experience: "0-2" # Junior / Fresher focus (0-2 years)
-    max_pages_per_search: 1
-    limit_per_search: 20
+    max_pages_per_search: 2
+    limit_per_search: 25
     keywords:
       - "Python Developer"
-      - "Data Analyst"
       - "AI Engineer"
+      - "GenAI Engineer"
       - "Machine Learning"
+      - "Backend Developer"
+      - "Full Stack Developer"
+      - "Flutter Developer"
+      - "Data Analyst"
     locations:
       - "India"
       - "Bangalore"
