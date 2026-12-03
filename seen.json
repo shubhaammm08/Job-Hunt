@@ -6283,5 +6283,126 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "greenhouse:reddit:8415139": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "2026-12-02T19:45:26-05:00",
+    "company": "Reddit",
+    "title": "Full-Stack Software Engineer, Signals",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+    "score": 2.0,
+    "reason": "The role requires US location and seniority mismatch for a junior candidate.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:per-remote-in-uruguay-9726404794": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "Thu, 03 Dec 2026 02:33:27 GMT",
+    "company": "Remote Employer",
+    "title": "Python Developer - Remote in Uruguay",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/python-developer-remote-in-uruguay-9726404794",
+    "score": 3.0,
+    "reason": "Requires experienced Python engineers and specifies location in Uruguay.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ull-stack-senior-tfsports-remoto": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "Thu, 03 Dec 2026 02:28:53 GMT",
+    "company": "Remote Employer",
+    "title": "Engenheiro Full Stack Sênior | TFSports | Remoto",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/tfsports-com/jobs/engenheiro-full-stack-senior-tfsports-remoto",
+    "score": 1.0,
+    "reason": "Senior full-stack role requiring senior experience level and Portuguese.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:-test-sdet-us-recent-grad-remote": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "Wed, 02 Dec 2026 11:30:37 +0200",
+    "company": "Zact Inc.",
+    "title": "Software Development Engineer in Test (SDET) – US Recent Grad (Remote)",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/zact-inc-software-development-engineer-in-test-sdet-us-recent-grad-remote/",
+    "score": 3.0,
+    "reason": "Role requires US recent graduates.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "SOFTWARE",
+      "QA_TESTING"
+    ],
+    "matched_roles": [
+      "Software Development Engineer",
+      "SDET",
+      "Software Development Engineer in Test"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:act-inc-cloud-devsecops-engineer": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "Wed, 02 Dec 2026 11:00:48 +0200",
+    "company": "Zact Inc.",
+    "title": "Cloud DevSecOps Engineer",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/zact-inc-cloud-devsecops-engineer/",
+    "score": 3.0,
+    "reason": "Candidate lacks the core Cloud DevSecOps experience required for this engineering role.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "CLOUD_DEVOPS",
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "DevSecOps Engineer",
+      "DevSecOps Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
