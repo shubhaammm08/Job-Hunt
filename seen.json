@@ -6404,5 +6404,173 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4496953145": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Eldridge Morgan",
+    "title": "AI Engineer — L3",
+    "location": "Bhubaneswar, Odisha, India",
+    "url": "https://www.linkedin.com/jobs/view/4496953145",
+    "score": 7.0,
+    "reason": "Good match for an entry-level AI Engineer title aligning with candidate's profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4493499581": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "KeyValue",
+    "title": "Machine Learning Engineer",
+    "location": "Kochi, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4493499581",
+    "score": 6.0,
+    "reason": "Plausible fit, though candidate focuses more on applied LLM APIs than traditional ML.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497104838": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Meril",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497104838",
+    "score": 4.0,
+    "reason": "Requires specialized machine learning background beyond candidate's new-grad web and LLM project focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497109702": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497109702",
+    "score": 7.0,
+    "reason": "Good match for a Python developer role given candidate's FastAPI and backend experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497126185": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Capco",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497126185",
+    "score": 5.0,
+    "reason": "Plausible Python developer position, but lacks detailed experience requirements for a new grad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497118575": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Arise TechGlobal",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497118575",
+    "score": 3.0,
+    "reason": "Wrong role family as candidate targets AI and backend engineering rather than data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497120128": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497120128",
+    "score": 3.0,
+    "reason": "Wrong role family focusing on data analysis instead of the candidate's core engineering targets.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
