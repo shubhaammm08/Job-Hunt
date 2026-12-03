@@ -27,10 +27,10 @@ def test_applied_card_click_and_hub_interaction():
         assert page.eval_on_selector("#filter-status", "el => el.value") == "applied"
         assert page.eval_on_selector("#chip-applied", "el => el.classList.contains('active')") is True
 
-        # 3. Click back to All Jobs
+        # 3. Click back to All Jobs (LinkedIn & Naukri)
         page.click("#chip-all")
         page.wait_for_timeout(300)
-        assert page.eval_on_selector("#filter-status", "el => el.value") == "all"
+        assert page.eval_on_selector("#filter-status", "el => el.value") == "ln_all"
 
         # 4. Click Applied metric card
         page.click("#metric-card-applied")

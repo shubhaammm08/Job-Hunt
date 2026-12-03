@@ -44,13 +44,14 @@ jobs:
       - name: "Configure Profile Data"
         env:
           PROFILE_JSON: ${{ secrets.PROFILE_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ -n "$PROFILE_JSON" ]; then
             echo "$PROFILE_JSON" > profile.json
           elif [ -f resume.pdf ]; then
-            python -m jobhunt profile --resume resume.pdf || cp profile.json.example profile.json
+            python -m jobhunt profile --resume resume.pdf || cp profile.example.json profile.json
           elif [ ! -f profile.json ]; then
-            cp profile.json.example profile.json
+            cp profile.example.json profile.json
           fi
 
       - name: "Restore State from state/jobhunter branch"

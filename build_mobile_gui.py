@@ -3695,8 +3695,22 @@ def main():
                 f.write(digest_html)
 
     cutoff_24h = datetime.now(timezone.utc) - timedelta(hours=24)
+    cutoff_14d = datetime.now(timezone.utc) - timedelta(days=14)
 
-    def _within_24h(row):
+    def _is_ln_source(jid, row):
+        jid_l = str(jid or "").lower()
+        if jid_l.startswith("linkedin:") or jid_l.startswith("naukri:"):
+            return True
+        url_l = str(row.get("url") or "").lower()
+        if "linkedin.com" in url_l or "naukri.com" in url_l:
+            return True
+        plat_l = str(row.get("platform") or row.get("canonical_source") or "").lower()
+        if plat_l in ("linkedin", "naukri"):
+            return True
+        srcs = [str(s).lower() for s in (row.get("sources") or [])]
+        return "linkedin" in srcs or "naukri" in srcs
+
+    def _should_keep(jid, row):
         if row.get("applied"):
             return True
         raw_ts = str(row.get("posted_at") or row.get("first_seen") or "").strip()
@@ -3709,13 +3723,15 @@ def main():
                 dt = parsedate_to_datetime(raw_ts)
             if dt.tzinfo is None:
                 dt = dt.replace(tzinfo=timezone.utc)
-            return dt >= cutoff_24h
+            if dt >= cutoff_24h:
+                return True
+            return _is_ln_source(jid, row) and dt >= cutoff_14d
         except Exception:
             return False
 
     jobs_list = []
     for k, v in seen_data.items():
-        if isinstance(v, dict) and _within_24h(v):
+        if isinstance(v, dict) and _should_keep(k, v):
             entry = {"job_id": k, **v}
             k_str = str(k).lower()
             if k_str.startswith("linkedin") or str(entry.get("platform", "")).lower() == "linkedin":
@@ -3730,7 +3746,14 @@ def main():
                     clean = re.sub(r"[^\w]", "", k_str.replace("naukri:", ""))
                     entry["url"] = f"https://www.naukri.com/job-listings-{clean}"
             jobs_list.append(entry)
-    jobs_list.sort(key=lambda j: (j.get("posted_at") or j.get("first_seen") or "", j.get("score") or 0.0), reverse=True)
+    jobs_list.sort(
+        key=lambda j: (
+            1 if _is_ln_source(j.get("job_id"), j) else 0,
+            j.get("posted_at") or j.get("first_seen") or "",
+            j.get("score") or 0.0,
+        ),
+        reverse=True,
+    )
 
     applied_count = sum(1 for j in jobs_list if j.get("applied"))
     unapplied_count = len(jobs_list) - applied_count

@@ -259,16 +259,21 @@ def test_local_server_e2e_pool_separation_and_reload_persistence(isolated_server
         page.goto(f"{base_url}/", wait_until="networkidle")
         page.wait_for_selector(".job-card", timeout=5000)
 
-        # Even though INITIAL_DATA had greenhouse:gamma:300003 marked applied, live /api/data wins (2 unapplied, 1 applied)
-        assert page.inner_text("#metric-total").strip() == "2"
+        # Even though INITIAL_DATA had greenhouse:gamma:300003 marked applied, live /api/data wins:
+        # #metric-total counts unapplied LinkedIn & Naukri (1: linkedin:100001), while Unapplied includes Greenhouse too (2).
+        assert page.inner_text("#metric-total").strip() == "1"
         assert page.inner_text("#metric-applied").strip() == "1"
         assert page.inner_text("#metric-recommended").strip() == "1"
         assert page.inner_text("#metric-applied-rate").strip() == "33% applied"
-        assert "Showing 2 of 2 opportunities" in page.inner_text("#results-count")
+        assert "Showing 1 of 1 opportunities (LinkedIn & Naukri)" in page.inner_text("#results-count")
         assert page.query_selector("[id='card-naukri:200002']") is None
-        assert page.query_selector("[id='card-greenhouse:gamma:300003']") is not None
+        assert page.query_selector("[id='card-linkedin:100001']") is not None
 
-        # Verify newest-first ordering: linkedin:100001 (Nov 28) appears before greenhouse:gamma:300003 (Nov 27)
+        # Switching to Unapplied shows both unapplied jobs newest-first: linkedin:100001 (Nov 28) before greenhouse:gamma:300003 (Nov 27)
+        page.click("#chip-unapplied")
+        page.wait_for_timeout(150)
+        assert "Showing 2 of 2 opportunities (Unapplied Jobs)" in page.inner_text("#results-count")
+        assert page.query_selector("[id='card-greenhouse:gamma:300003']") is not None
         first_card_id = page.eval_on_selector(".job-card", "el => el.id")
         assert first_card_id == "card-linkedin:100001"
 
@@ -277,37 +282,37 @@ def test_local_server_e2e_pool_separation_and_reload_persistence(isolated_server
             page.click("[id='card-linkedin:100001'] .btn-apply-link")
         popup_info.value.close()
         page.wait_for_timeout(250)
-        assert page.inner_text("#metric-total").strip() == "1"
+        assert page.inner_text("#metric-total").strip() == "0"
         assert page.inner_text("#metric-applied").strip() == "2"
         assert page.inner_text("#metric-recommended").strip() == "0"
         assert page.inner_text("#metric-applied-rate").strip() == "67% applied"
-        assert "Showing 1 of 1 opportunities" in page.inner_text("#results-count")
+        assert "Showing 1 of 1 opportunities (Unapplied Jobs)" in page.inner_text("#results-count")
         assert page.query_selector("[id='card-linkedin:100001']") is None
 
-        # Reload persists (1 Tracked, 2 Applied)
+        # Reload persists (0 LI & Naukri, 1 Unapplied across all platforms, 2 Applied)
         page.reload(wait_until="networkidle")
-        page.wait_for_selector(".job-card", timeout=5000)
-        assert page.inner_text("#metric-total").strip() == "1"
+        page.wait_for_selector("#metric-total", timeout=5000)
+        assert page.inner_text("#metric-total").strip() == "0"
         assert page.inner_text("#metric-applied").strip() == "2"
         assert page.query_selector("[id='card-linkedin:100001']") is None
 
-        # Open Applied Hub, remove pre-existing naukri:200002, verify reload persists unmark!
+        # Open Applied Hub, remove both pre-existing & newly applied jobs, verify reload persists unmark!
         page.click("button:has-text('Applied Hub')")
         page.wait_for_selector("#modal-applied-tracker.open", timeout=3000)
         remove_btns = page.query_selector_all("#applied-tracker-list button:has-text('Remove')")
         assert len(remove_btns) == 2
-        # Unmark both from Applied Hub -> 0 applied, 3 tracked
+        # Unmark both from Applied Hub -> 0 applied, 2 LI & Naukri (3 total unapplied)
         for _ in range(2):
             page.click("#applied-tracker-list button:has-text('Remove')")
             page.wait_for_timeout(200)
 
-        assert page.inner_text("#metric-total").strip() == "3"
+        assert page.inner_text("#metric-total").strip() == "2"
         assert page.inner_text("#metric-applied").strip() == "0"
         assert page.inner_text("#metric-applied-rate").strip() == "0% applied"
 
         page.reload(wait_until="networkidle")
         page.wait_for_selector(".job-card", timeout=5000)
-        assert page.inner_text("#metric-total").strip() == "3"
+        assert page.inner_text("#metric-total").strip() == "2"
         assert page.inner_text("#metric-applied").strip() == "0"
         assert page.query_selector("[id='card-naukri:200002']") is not None
         assert page.query_selector("[id='card-linkedin:100001']") is not None
@@ -407,8 +412,10 @@ def test_transient_api_data_failure_does_not_poison_local_storage(isolated_serve
         # Subsequent reload: /api/data recovers (200) -> stale INITIAL_DATA must not resurrect greenhouse:gamma:300003
         page.reload(wait_until="networkidle")
         page.wait_for_selector(".job-card", timeout=5000)
-        assert page.inner_text("#metric-total").strip() == "2"
+        assert page.inner_text("#metric-total").strip() == "1"
         assert page.inner_text("#metric-applied").strip() == "1"
+        page.click("#chip-unapplied")
+        page.wait_for_timeout(150)
         assert page.query_selector("[id='card-greenhouse:gamma:300003']") is not None
         assert "greenhouse:gamma:300003" not in cloud_ids
 
@@ -475,7 +482,7 @@ def test_pull_cloud_sync_missing_applied_at_respects_unmarked_tombstone(isolated
         page.wait_for_selector("#modal-applied-tracker.open", timeout=3000)
         page.click("#applied-tracker-list button:has-text('Remove')")
         page.wait_for_timeout(200)
-        assert page.inner_text("#metric-total").strip() == "3"
+        assert page.inner_text("#metric-total").strip() == "2"
         assert page.inner_text("#metric-applied").strip() == "0"
 
         # Simulate stale cloud doc still listing naukri:200002 WITHOUT applied_at
@@ -484,7 +491,7 @@ def test_pull_cloud_sync_missing_applied_at_respects_unmarked_tombstone(isolated
         page.evaluate("() => pullCloudSync(true)")
         page.wait_for_timeout(250)
 
-        assert page.inner_text("#metric-total").strip() == "3"
+        assert page.inner_text("#metric-total").strip() == "2"
         assert page.inner_text("#metric-applied").strip() == "0"
         tombstones = page.evaluate("() => JSON.parse(localStorage.getItem('jobhunt_unmarked_jobs') || '{}')")
         assert "naukri:200002" in tombstones
@@ -585,7 +592,7 @@ def test_import_applied_sync_code_clears_unmarked_tombstones(isolated_server):
         tombstones = page.evaluate("() => JSON.parse(localStorage.getItem('jobhunt_unmarked_jobs') || '{}')")
         assert "naukri:200002" not in tombstones
         assert page.inner_text("#metric-applied").strip() == "1"
-        assert page.inner_text("#metric-total").strip() == "2"
+        assert page.inner_text("#metric-total").strip() == "1"
 
         patches_before_pull = cloud_state["patch_count"]
         page.evaluate("() => pullCloudSync(true)")
@@ -593,7 +600,7 @@ def test_import_applied_sync_code_clears_unmarked_tombstones(isolated_server):
 
         assert cloud_state["patch_count"] == patches_before_pull
         assert page.inner_text("#metric-applied").strip() == "1"
-        assert page.inner_text("#metric-total").strip() == "2"
+        assert page.inner_text("#metric-total").strip() == "1"
 
         browser.close()
 
@@ -731,9 +738,9 @@ def test_immediate_reload_after_keepalive_mark_and_unmark_does_not_deadlock(isol
         # Mark Applied (fires keepalive: true POST /api/toggle-applied) and IMMEDIATELY reload
         page.click("[id='card-linkedin:100001'] .btn-applied")
         page.reload(wait_until="networkidle", timeout=5000)
-        page.wait_for_selector(".job-card", timeout=5000)
+        page.wait_for_selector("#metric-total", timeout=5000)
 
-        assert page.inner_text("#metric-total").strip() == "1"
+        assert page.inner_text("#metric-total").strip() == "0"
         assert page.inner_text("#metric-applied").strip() == "2"
         assert page.query_selector("[id='card-linkedin:100001']") is None
         seen_after_mark = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))
@@ -746,7 +753,7 @@ def test_immediate_reload_after_keepalive_mark_and_unmark_does_not_deadlock(isol
         page.reload(wait_until="networkidle", timeout=5000)
         page.wait_for_selector(".job-card", timeout=5000)
 
-        assert page.inner_text("#metric-total").strip() == "2"
+        assert page.inner_text("#metric-total").strip() == "1"
         assert page.inner_text("#metric-applied").strip() == "1"
         assert page.query_selector("[id='card-linkedin:100001']") is not None
         seen_after_unmark = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))

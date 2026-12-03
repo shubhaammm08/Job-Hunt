@@ -1096,6 +1096,10 @@ class SourceRegistry:
             (name, ad) for name, ad in self.adapters.items()
             if name not in DISABLED_PAYWALLED_SOURCES and self._matches_platform_filter(name, ad, platforms)
         ]
+        # Prioritize LinkedIn and Naukri adapters first
+        active_adapters.sort(
+            key=lambda item: 0 if any(k in item[0].lower() for k in ("linkedin", "naukri")) else 1
+        )
         with ThreadPoolExecutor(max_workers=max_workers) as pool:
             futures = [pool.submit(_fetch_safe, name, ad) for name, ad in active_adapters]
             for f in as_completed(futures):

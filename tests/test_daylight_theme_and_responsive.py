@@ -299,14 +299,18 @@ class TestTier1FeatureCoverage:
         placeholder = search_input.get_attribute("placeholder") or ""
         assert "Search" in placeholder, f"Search input should have a helpful placeholder, got {placeholder}"
 
-        # Status ribbon check. The tracked count follows unapplied bundled data.
+        # Status ribbon check: ribbon tracks all unapplied bundled jobs while #metric-total tracks LI & Naukri.
         tracked = desktop_page.evaluate("() => (window.INITIAL_DATA?.jobs || []).filter(j => !j.applied).length")
+        ln_tracked = desktop_page.evaluate(
+            "() => (window.INITIAL_DATA?.jobs || []).filter(j => !j.applied && isLinkedInOrNaukri(j)).length"
+        )
         content = desktop_page.content()
         assert "Tracked Jobs" in content or f"{tracked} Tracked" in content or f"{tracked} opportunities" in content, (
             "Status ribbon must report tracked jobs"
         )
         assert desktop_page.inner_text("#ribbon-tracked").strip() == f"{tracked} Tracked"
-        assert desktop_page.inner_text("#metric-total").strip() == str(tracked)
+        assert desktop_page.inner_text("#metric-total").strip() == str(ln_tracked)
+        assert desktop_page.query_selector("#metric-fresh") is not None
 
     def test_f3_resizer_default_drag_persistence_and_reset(self, desktop_page: Page):
         """F3.2b: Divider opens 50/50, resizes live, persists, and resets on double-click."""
@@ -411,7 +415,8 @@ class TestTier1FeatureCoverage:
         assert capsules is not None, "Mobile filter capsules container must exist"
         assert capsules.is_visible(), "Mobile filter capsules must be visible"
         caps_text = capsules.inner_text()
-        assert "All Jobs" in caps_text, "Capsules must include 'All Jobs'"
+        assert "All (LI & Naukri)" in caps_text, "Capsules must include 'All (LI & Naukri)'"
+        assert "Fresh 24h" in caps_text, "Capsules must include 'Fresh 24h'"
         assert "High Fit" in caps_text, "Capsules must include 'High Fit (8+)'"
         assert "Recommended" in caps_text, "Capsules must include 'Recommended (10)'"
         assert "Applied" in caps_text, "Capsules must include 'Applied (1)'"
@@ -592,21 +597,41 @@ class TestFeedFreshnessAndThemeReveal:
     """Regression coverage for fresh-first ordering, applied filtering, and the theme reveal."""
 
     def test_feed_excludes_applied_jobs_from_tracked_pool(self, desktop_page: Page):
-        """Applied jobs are excluded from Tracked Jobs and only unapplied jobs are counted."""
+        """Applied jobs are excluded from Fresh/LI&Naukri/Tracked pools and counted accurately."""
         assert desktop_page.query_selector_all(".job-card.is-applied") == []
         assert desktop_page.query_selector("[id='card-linkedin:4480510917']") is None, (
             "Applied Capgemini job (linkedin:4480510917) must not appear in Tracked Jobs"
         )
-        unapplied_count = desktop_page.evaluate("() => (window.INITIAL_DATA?.jobs || []).filter(j => !j.applied).length")
+        ln_unapplied_count = desktop_page.evaluate(
+            "() => (window.INITIAL_DATA?.jobs || []).filter(j => !j.applied && isLinkedInOrNaukri(j)).length"
+        )
+        fresh_unapplied_count = desktop_page.evaluate(
+            "() => (window.INITIAL_DATA?.jobs || []).filter(j => !j.applied && isFreshJob(j)).length"
+        )
         applied_count = desktop_page.evaluate("() => (window.INITIAL_DATA?.jobs || []).filter(j => j.applied).length")
-        assert desktop_page.inner_text("#metric-total").strip() == str(unapplied_count)
+        assert desktop_page.inner_text("#metric-total").strip() == str(ln_unapplied_count)
+        assert desktop_page.inner_text("#metric-fresh").strip() == str(fresh_unapplied_count)
         assert desktop_page.inner_text("#metric-applied").strip() == str(applied_count)
         results = desktop_page.inner_text("#results-count")
-        assert f"Showing {unapplied_count} of {unapplied_count} opportunities" in results, (
-            f"Results line should count only unapplied jobs in Tracked view, got: {results}"
+        assert f"Showing {ln_unapplied_count} of {ln_unapplied_count} opportunities (LinkedIn & Naukri)" in results, (
+            f"Results line should count unapplied LinkedIn & Naukri jobs in All view, got: {results}"
         )
         assert "applied hidden" not in results, f"Legacy applied hidden text must not appear: {results}"
         assert desktop_page.query_selector("#chip-hide-applied") is None
+
+        # Switching to Unapplied shows all unapplied platforms with LinkedIn & Naukri ordered first when searching
+        desktop_page.click("#chip-unapplied")
+        desktop_page.wait_for_timeout(150)
+        desktop_page.fill("#search-input", "e")
+        desktop_page.wait_for_timeout(150)
+        search_platforms = desktop_page.evaluate("""() => {
+            const visible = state.visibleJobs || [];
+            return visible.map(j => isLinkedInOrNaukri(j) ? 'ln' : 'other');
+        }""")
+        first_other = search_platforms.index("other") if "other" in search_platforms else len(search_platforms)
+        assert "ln" not in search_platforms[first_other:], (
+            "Search results must prioritize LinkedIn & Naukri jobs before other platforms"
+        )
 
     def test_feed_orders_fresh_batch_before_older_jobs(self, desktop_page: Page):
         """Every fresh (NEW) card appears before the first older card."""

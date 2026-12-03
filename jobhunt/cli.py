@@ -200,6 +200,13 @@ def cmd_run(args) -> int:
     jobs = prefilter(jobs, filters)
     passed_filters = len(jobs)
     jobs = store.unseen(jobs)
+    # Prioritize LinkedIn and Naukri postings first during screening & capping
+    jobs.sort(
+        key=lambda j: (
+            0 if ((j.canonical_source or j.source or j.ats or "").lower() in ("linkedin", "naukri")) else 1,
+            str(j.posted_at or ""),
+        )
+    )
     print(f"  new since last run: {len(jobs)}")
     candidates = len(jobs)
     if args.limit and args.limit > 0:
