@@ -6860,5 +6860,415 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4495780304": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Shivaay Soft",
+    "title": "Junior AI/ML Engineer",
+    "location": "Surat, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4495780304",
+    "score": 8.0,
+    "reason": "Good match for a junior AI/ML role matching the candidate's target title and fresh grad profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497512539": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "CareersNest",
+    "title": "AI/ML Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497512539",
+    "score": 8.0,
+    "reason": "Strong fit for an AI/ML engineer position located in India matching new-grad experience level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497516128": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Strategy",
+    "title": "AI Engineer I",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "url": "https://www.linkedin.com/jobs/view/4497516128",
+    "score": 8.0,
+    "reason": "AI Engineer I title aligns well with the candidate's target roles and entry-level status.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4476844140": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Sutra.AI",
+    "title": "AI Engineer",
+    "location": "Greater Delhi Area",
+    "url": "https://www.linkedin.com/jobs/view/4476844140",
+    "score": 6.0,
+    "reason": "Plausible AI Engineer role, though located in a different region of India.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495797515": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "UST",
+    "title": "ML Engineer I",
+    "location": "Trivandrum, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4495797515",
+    "score": 8.0,
+    "reason": "ML Engineer I is a suitable entry-level position matching target titles and skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4490332501": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Capco",
+    "title": "AI Engineer",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4490332501",
+    "score": 6.0,
+    "reason": "AI Engineer role in Pune, but lack of explicit entry-level tagging presents minor seniority uncertainty.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497500365": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Generative AI, 2-4 yrs)",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497500365",
+    "score": 3.0,
+    "reason": "Requires 2-4 years of experience, exceeding the candidate's zero years of professional experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497522043": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Orange Technologies",
+    "title": "Backend Developer (Java)",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4497522043",
+    "score": 2.0,
+    "reason": "Wrong stack as the role requires Java, whereas the candidate specializes in Python and TypeScript.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4464500737": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "PAR Technology",
+    "title": "Software Engineer II",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4464500737",
+    "score": 3.0,
+    "reason": "Requires Software Engineer II seniority, which exceeds new-grad level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4490348872": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "PUMA Group",
+    "title": "Software Engineer II (Backend)",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4490348872",
+    "score": 3.0,
+    "reason": "Requires Software Engineer II level, mismatching new-grad experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497522193": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "CareersNest",
+    "title": "Java Full Stack Developer [Angular, SAP CAP and SAP UI5]",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497522193",
+    "score": 2.0,
+    "reason": "Wrong tech stack requiring Java, Angular, and SAP technologies.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498549356": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Flexiple",
+    "title": "Software Engineer (Full Stack)",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4498549356",
+    "score": 4.0,
+    "reason": "Full stack role but lacking specific seniority details; general experience mismatch.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497509587": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Caravel | BPM Technology Solutions",
+    "title": "Full Stack Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497509587",
+    "score": 4.0,
+    "reason": "General full stack developer role without matching senior-junior alignment.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497518145": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "CareersNest",
+    "title": "SAP Full Stack Developer (CAP, UI5, Java, Angular)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497518145",
+    "score": 2.0,
+    "reason": "Requires Java and SAP ecosystem, which candidate does not possess.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498505337": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Airtel Africa",
+    "title": "Junior Flutter Developer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4498505337",
+    "score": 7.0,
+    "reason": "Junior level Flutter role aligning well with candidate mobile experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498535254": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Flexiple",
+    "title": "Mobile Software Developer - Flutter",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498535254",
+    "score": 5.0,
+    "reason": "Flutter mobile developer role but lacks explicit junior leveling constraints.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498500194": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Truelancer Staffing",
+    "title": "Flutter & React Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4498500194",
+    "score": 6.0,
+    "reason": "Matches React and mobile project experience, but role leans heavily into frontend and Flutter development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "React Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
