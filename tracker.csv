@@ -1,4 +1,5 @@
 job_id,first_seen,company,title,location,canonical_source,sources,role_families,score,reason,applied,applied_on,url
+linkedin:4498288515,2026-12-04T06:53:27+00:00,VySystems,Java Fullstack Developer,"Pune District, Maharashtra, India",linkedin,['linkedin'],[],2.0,Wrong stack; the role requires Java full-stack development while the candidate specializes in Python and JavaScript.,False,,https://www.linkedin.com/jobs/view/4498288515
 linkedin:4497373751,2026-12-04T04:44:48+00:00,Vastika Inc,Machine Learning Engineer,"Mumbai, Maharashtra, India",linkedin,['linkedin'],['AI_CORE'],,,False,,https://www.linkedin.com/jobs/view/4497373751
 linkedin:4477359164,2026-12-04T04:44:48+00:00,DexCare,ML Engineer - II,"Bengaluru, Karnataka, India",linkedin,['linkedin'],['AI_CORE'],,,False,,https://www.linkedin.com/jobs/view/4477359164
 linkedin:4497375004,2026-12-04T04:44:48+00:00,Techno-Comp Computer Services Pvt. Ltd.,Interesting Job Opportunity: .Net Full Stack Developer - C#/AngularJS,"Gurugram, Haryana, India",linkedin,['linkedin'],['SOFTWARE'],,,False,,https://www.linkedin.com/jobs/view/4497375004

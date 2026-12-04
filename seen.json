@@ -6840,5 +6840,25 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4498288515": {
+    "first_seen": "2026-12-04T06:53:27+00:00",
+    "posted_at": "2026-12-04",
+    "company": "VySystems",
+    "title": "Java Fullstack Developer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498288515",
+    "score": 2.0,
+    "reason": "Wrong stack; the role requires Java full-stack development while the candidate specializes in Python and JavaScript.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
