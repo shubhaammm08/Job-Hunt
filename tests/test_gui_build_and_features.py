@@ -521,3 +521,26 @@ def test_fresh_first_applied_filter_and_circular_theme_reveal():
         assert "prefers-reduced-motion: reduce" in content, f"Reduced-motion fallback missing in {html_path}"
 
 
+def test_email_summary_and_digest_tab_disabled():
+    """Asserts the UI Mail/Digest tab is removed and SMTP email summary delivery is disabled."""
+    for html_path in [GUI_INDEX, ROOT_INDEX]:
+        with open(html_path, "r", encoding="utf-8") as f:
+            content = f.read()
+
+        assert 'id="rail-btn-digest"' not in content, f"Digest rail button still present in {html_path}"
+        assert 'id="tab-digest"' not in content, f"Digest tab panel still present in {html_path}"
+        assert 'id="digest-frame"' not in content, f"Digest iframe still present in {html_path}"
+
+    from jobhunt import mailer
+
+    with pytest.raises(RuntimeError, match="disabled"):
+        mailer.send("Subject", "<p>Body</p>")
+
+    cli_path = os.path.join(ROOT_DIR, "jobhunt", "cli.py")
+    with open(cli_path, "r", encoding="utf-8") as f:
+        cli_text = f.read()
+    assert "mailer.send" not in cli_text
+    assert 'sr.add_argument("--email"' not in cli_text
+
+
+

@@ -3673,26 +3673,6 @@ def main():
         })
 
     digest_html = ""
-    for dp in [
-        os.path.join(root, "out", "digest.html"),
-        os.path.join(root, "digest.html"),
-        os.path.join(root, "gui", "digest.html")
-    ]:
-        if os.path.exists(dp):
-            try:
-                with open(dp, "r", encoding="utf-8") as f:
-                    content = f.read().strip()
-                if content:
-                    digest_html = content
-                    break
-            except Exception:
-                pass
-
-    if digest_html:
-        digest_html = digest_html.replace("🎯", "")
-        for target_file in [os.path.join(root, "digest.html"), os.path.join(root, "gui", "digest.html")]:
-            with open(target_file, "w", encoding="utf-8") as f:
-                f.write(digest_html)
 
     cutoff_24h = datetime.now(timezone.utc) - timedelta(hours=24)
     cutoff_14d = datetime.now(timezone.utc) - timedelta(days=14)
@@ -3781,12 +3761,6 @@ def main():
     injected_data = f"<script>window.INITIAL_DATA = {json.dumps(payload, ensure_ascii=False)};</script>\n</head>"
     root_html_content = template.replace("</head>", injected_data, 1)
 
-    if digest_html:
-        escaped_srcdoc = digest_html.replace("&", "&amp;").replace('"', "&quot;")
-        root_html_content = root_html_content.replace(
-            '<iframe class="digest-frame" id="digest-frame" src="digest.html"></iframe>',
-            f'<iframe class="digest-frame" id="digest-frame" src="digest.html" srcdoc="{escaped_srcdoc}"></iframe>'
-        )
     root_index = os.path.join(root, "index.html")
     with open(root_index, "w", encoding="utf-8") as f:
         f.write(root_html_content)

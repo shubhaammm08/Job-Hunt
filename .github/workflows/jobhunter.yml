@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Dry run (generate digest & tracker without sending email)"
+        description: "Dry run (generate tracker without sending Telegram/WhatsApp alerts)"
         type: boolean
         required: false
         default: false
@@ -154,7 +154,7 @@ jobs:
           if [ "${{ inputs.dry_run }}" != "true" ]; then
             CMD="$CMD --send"
           else
-            echo "Dry run enabled: Email, WhatsApp, and Telegram delivery will be skipped."
+            echo "Dry run enabled: WhatsApp and Telegram delivery will be skipped."
           fi
           
           # Handle candidate limit input

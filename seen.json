@@ -5104,5 +5104,333 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4497373751": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Vastika Inc",
+    "title": "Machine Learning Engineer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497373751",
+    "score": 6.0,
+    "reason": "Machine Learning Engineer role in Mumbai matching candidate's stack and local preference, though experience level is unspecified.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4477359164": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-04",
+    "company": "DexCare",
+    "title": "ML Engineer - II",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4477359164",
+    "score": 3.0,
+    "reason": "Mid-to-senior ML Engineer - II role requiring more than the candidate's 1 year of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498288515": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-04",
+    "company": "VySystems",
+    "title": "Java Fullstack Developer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498288515",
+    "score": 2.0,
+    "reason": "Java Fullstack Developer role requiring Java stack, whereas candidate specializes in Python, TypeScript, and Node.js.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497375004": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Techno-Comp Computer Services Pvt. Ltd.",
+    "title": "Interesting Job Opportunity: .Net Full Stack Developer - C#/AngularJS",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4497375004",
+    "score": 2.0,
+    "reason": "The role requires .NET and AngularJS, neither of which are part of the candidate's core stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "naukri:041226000090": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-04T05:17:02+00:00",
+    "company": "Leaz Edutech",
+    "title": "Data Analyst",
+    "location": "Bengaluru",
+    "url": "https://www.naukri.com/job-listings-data-analyst-leaz-edutech-bengaluru-0-to-3-years-041226000090",
+    "score": 7.0,
+    "reason": "Data Analyst role matching the 0-3 years experience band and Power BI skills, located in Bengaluru.",
+    "canonical_source": "naukri",
+    "sources": [
+      "naukri"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "naukri:041226010471": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-04T05:18:15+00:00",
+    "company": "Creative Hands HR",
+    "title": "Data Analytic | Fresher | Business Analytics",
+    "location": "Hyderabad, Chennai, Bengaluru",
+    "url": "https://www.naukri.com/job-listings-data-analytic-fresher-business-analytics-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-041226010471",
+    "score": 5.0,
+    "reason": "Entry-level analytics role open to freshers, though specific technical requirements are not yet active.",
+    "canonical_source": "naukri",
+    "sources": [
+      "naukri"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:coinbase:8431792": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-03T13:25:05-05:00",
+    "company": "Coinbase",
+    "title": "Software Engineer",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
+    "score": 2.0,
+    "reason": "Remote USA location restriction makes this role unsuitable for a candidate based in Mumbai.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:instacart:8443378": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-03T14:04:18-05:00",
+    "company": "Instacart",
+    "title": "Software Engineer II - Core Experience, Growth",
+    "location": "(Canada - Remote (ON, AB, BC, or NS Only))",
+    "url": "https://instacart.careers/job/?gh_jid=8443378",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:reddit:8147559": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-03T15:17:33-05:00",
+    "company": "Reddit",
+    "title": "Front End Software Engineer, Consumer Engineering",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8147559",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:coinbase:8139750": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-03T17:16:54-05:00",
+    "company": "Coinbase",
+    "title": "Software Engineer, Wallets, Liquidity and Bridging Team",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:rubrik:8405589": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "2026-12-03T23:52:35-05:00",
+    "company": "Rubrik",
+    "title": "Software Engineer - Enterprise Apps",
+    "location": "Bangalore",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ppcompaniespipejobsdata-engineer": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:46:08 GMT",
+    "company": "Remote Employer",
+    "title": "Data Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/pipe/jobs/data-engineer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:rmymeds-llcjobssoftware-engineer": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:46:08 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/cmm-covermymeds-llc/jobs/software-engineer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:bssoftware-engineer-backend-java": {
+    "first_seen": "2026-12-04T05:19:18+00:00",
+    "posted_at": "Fri, 04 Dec 2026 05:10:36 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer Backend (Java)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/softdesign/jobs/software-engineer-backend-java",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }

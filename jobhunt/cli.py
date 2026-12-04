@@ -17,7 +17,7 @@ from typing import Any
 import yaml
 
 from . import digest as digest_mod
-from . import llm, mailer
+from . import llm
 from .fetch import fetch_all
 from .mock import fetch_all_mock
 from .prefilter import prefilter
@@ -271,14 +271,7 @@ def cmd_run(args) -> int:
     print(f"  wrote {path}")
 
     sent = False
-    if getattr(args, "email", False):
-        try:
-            mailer.send(subject, doc)
-            sent = True
-        except Exception as e:  # bad app password, blocked port, offline
-            print(f"  ! email failed ({type(e).__name__}: {e}) — digest still on disk")
-    else:
-        print("  email alerts disabled: notifications 100% routed to Telegram Command Center")
+    print("  email summary disabled: notifications 100% routed to Dashboard & Telegram")
 
     # WhatsApp digest / high-match dispatch
     wa_sent = False
@@ -577,7 +570,6 @@ def main(argv=None) -> int:
                          "alias for 'llm', kept for older docs)")
     sr.add_argument("--no-draft", action="store_true", help="skip the expensive stage")
     sr.add_argument("--send", action="store_true", help="dispatch alerts to Telegram Command Center")
-    sr.add_argument("--email", action="store_true", help="send digest over SMTP email")
     sr.add_argument("--whatsapp", action="store_true", help="send digest/high-match alerts to WhatsApp")
     sr.add_argument("--telegram", action="store_true", help="send digest/high-match alerts to Telegram")
     sr.add_argument("--limit", type=int, help="cap jobs sent to the LLM (cost guard)")

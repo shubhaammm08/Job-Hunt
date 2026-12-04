@@ -1067,15 +1067,6 @@
       width: 100%;
     }
 
-    .digest-frame {
-      width: 100%;
-      height: 85vh;
-      min-height: 750px;
-      border: none;
-      border-radius: 12px;
-      background: var(--bg-canvas);
-    }
-
     .profile-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
@@ -4395,8 +4386,8 @@
 
   <!-- Mobile Horizontal Filter Capsules -->
   <div class="mobile-filter-capsules" role="region" aria-label="Quick mobile filter capsules">
-    <button class="filter-capsule active" id="mobile-capsule-all" onclick="setQuickChip('all')">All (LI &amp; Naukri) (<span
-        id="capsule-count-all">0</span>)</button>
+    <button class="filter-capsule active" id="mobile-capsule-all" onclick="setQuickChip('all')">All (LI &amp; Naukri)
+      (<span id="capsule-count-all">0</span>)</button>
     <button class="filter-capsule" id="mobile-capsule-fresh" onclick="setQuickChip('fresh')">Fresh 24h (<span
         id="capsule-count-fresh">0</span>)</button>
     <button class="filter-capsule" id="mobile-capsule-high" onclick="setQuickChip('high')">High Fit (8+)</button>
@@ -4513,13 +4504,6 @@
           </svg>
           <span class="rail-badge" id="rail-badge-jobs"><span id="tab-count-jobs">78</span></span>
         </button>
-        <button class="rail-item" id="rail-btn-digest" onclick="switchNav('digest')" title="Daily Digest">
-          <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <rect width="20" height="16" x="2" y="4" rx="2" />
-            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-          </svg>
-        </button>
         <button class="rail-item" id="rail-btn-sources" onclick="switchNav('sources')" title="Sources (87)">
           <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -4618,14 +4602,14 @@
         </div>
         <!-- Command Center Telemetry HUD (5 Columns: Fresh 24h + All LinkedIn & Naukri + Recs + Applied + Sources) -->
         <div class="metrics-grid">
-          <div class="metric-card clickable" id="metric-fresh-card" onclick="setQuickChip('fresh')" title="Filter: Fresh Jobs arrived in last 24h"
-            role="button" tabindex="0">
+          <div class="metric-card clickable" id="metric-fresh-card" onclick="setQuickChip('fresh')"
+            title="Filter: Fresh Jobs arrived in last 24h" role="button" tabindex="0">
             <span class="metric-label">Fresh 24h</span>
             <span class="metric-val" id="metric-fresh" style="color: var(--accent-amber, #d97706);">0</span>
             <span class="metric-sub">Last 24 hours</span>
           </div>
-          <div class="metric-card clickable" id="metric-all-card" onclick="setQuickChip('all')" title="Filter: All LinkedIn &amp; Naukri Jobs"
-            role="button" tabindex="0">
+          <div class="metric-card clickable" id="metric-all-card" onclick="setQuickChip('all')"
+            title="Filter: All LinkedIn &amp; Naukri Jobs" role="button" tabindex="0">
             <span class="metric-label">LI &amp; Naukri</span>
             <span class="metric-val" id="metric-total">0</span>
             <span class="metric-sub">LinkedIn &amp; Naukri</span>
@@ -4988,14 +4972,9 @@
           </div>
         </section>
 
-        <!-- Authentic Deck Tab Container (for Digest, Sources, Analysis, and Profile tabs on desktop) -->
+        <!-- Authentic Deck Tab Container (for Sources, Analysis, and Profile tabs on desktop) -->
         <div id="deck-tab-container" style="display:none;">
-          <!-- Tab 1: Daily Digest -->
-          <div id="tab-digest" class="deck-tab-panel" style="display:none;">
-            <iframe class="digest-frame" id="digest-frame" src="digest.html"></iframe>
-          </div>
-
-          <!-- Tab 2: Sources Feed -->
+          <!-- Tab 1: Sources Feed -->
           <div id="tab-sources" class="deck-tab-panel" style="display:none;">
             <div class="source-banner" style="margin-bottom:16px;">
               <div class="source-banner-header">
@@ -5268,15 +5247,15 @@
                       <circle cx="12" cy="12" r="10" />
                       <polyline points="12 6 12 12 16 14" />
                     </svg>
-                    <span><strong>Daily Digest:</strong> 09:00 IST (Daily)</span>
+                    <span><strong>Daily Job Sync:</strong> 09:00 IST (Daily)</span>
                   </div>
                   <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
-                      <rect width="20" height="16" x="2" y="4" rx="2" />
-                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                      <path d="M22 2 11 13" />
+                      <path d="m22 2-7 20-4-9-9-4Z" />
                     </svg>
-                    <span><strong>Notification Dispatch:</strong> Every 4 Hours (02:17, 06:17, 10:17, 14:17, 18:17,
+                    <span><strong>Telegram Dispatch:</strong> Every 4 Hours (02:17, 06:17, 10:17, 14:17, 18:17,
                       22:17 IST)</span>
                   </div>
                   <div style="display:flex;align-items:center;gap:8px;">
@@ -6438,15 +6417,15 @@
                 <circle cx="12" cy="12" r="10" />
                 <polyline points="12 6 12 12 16 14" />
               </svg>
-              <span><strong>Daily Digest:</strong> 09:00 IST (Daily)</span>
+              <span><strong>Daily Job Sync:</strong> 09:00 IST (Daily)</span>
             </div>
             <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
-                <rect width="20" height="16" x="2" y="4" rx="2" />
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                <path d="M22 2 11 13" />
+                <path d="m22 2-7 20-4-9-9-4Z" />
               </svg>
-              <span><strong>Notification Dispatch:</strong> Every 4 Hours (02:17, 06:17, 10:17, 14:17, 18:17, 22:17
+              <span><strong>Telegram Dispatch:</strong> Every 4 Hours (02:17, 06:17, 10:17, 14:17, 18:17, 22:17
                 IST)</span>
             </div>
             <div style="display:flex;align-items:center;gap:8px;">
@@ -7053,14 +7032,14 @@
     }
 
     function switchNav(tab) {
+      if (tab === 'digest') tab = 'tracker';
       state.currentNav = tab;
       document.querySelectorAll('.rail-item').forEach(el => el.classList.remove('active'));
       const activeBtn = document.getElementById(
         tab === 'tracker' ? 'rail-btn-opps' :
-          (tab === 'digest' ? 'rail-btn-digest' :
-            (tab === 'sources' ? 'rail-btn-sources' :
-              (tab === 'analysis' ? 'rail-btn-analysis' :
-                (tab === 'profile' ? 'rail-btn-settings' : 'rail-btn-opps'))))
+          (tab === 'sources' ? 'rail-btn-sources' :
+            (tab === 'analysis' ? 'rail-btn-analysis' :
+              (tab === 'profile' ? 'rail-btn-settings' : 'rail-btn-opps')))
       );
       if (activeBtn) activeBtn.classList.add('active');
 
@@ -7101,9 +7080,7 @@
             targetPanel.style.display = 'block';
             targetPanel.classList.add('active');
           }
-          if (tab === 'digest') {
-            renderDigest();
-          } else if (tab === 'sources') {
+          if (tab === 'sources') {
             renderSources();
           } else if (tab === 'analysis') {
             const allJobs = appData.jobs || [];
@@ -7880,7 +7857,6 @@
       renderJobs();
       renderSources();
       renderProfile();
-      renderDigest();
     }
 
     function renderStats() {
@@ -10031,24 +10007,6 @@
 
       // Av       ocalStorage choice wins, otherwise profile.json's def            applyAvatar(preferredAvatar());
       updateProfileSettingsState();
-    }
-
-    function renderDigest() {
-      const iframe = document.getElementById('digest-frame');
-      if (!iframe) return;
-      if (appData.digest_html) {
-        iframe.srcdoc = appData.digest_html;
-      } else {
-        fetch('digest.html')
-          .then(res => res.ok ? res.text() : null)
-          .then(html => {
-            if (html) {
-              appData.digest_html = html;
-              iframe.srcdoc = html;
-            }
-          })
-          .catch(() => { });
-      }
     }
 
     function escapeHtml(str) {
