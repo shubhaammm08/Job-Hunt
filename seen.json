@@ -6572,5 +6572,273 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4497373751": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Vastika Inc",
+    "title": "Machine Learning Engineer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497373751",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4477359164": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "2026-12-04",
+    "company": "DexCare",
+    "title": "ML Engineer - II",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4477359164",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497375004": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Techno-Comp Computer Services Pvt. Ltd.",
+    "title": "Interesting Job Opportunity: .Net Full Stack Developer - C#/AngularJS",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4497375004",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:coinbase:8431792": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "2026-12-03T13:25:05-05:00",
+    "company": "Coinbase",
+    "title": "Software Engineer",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:instacart:8443378": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "2026-12-03T14:04:18-05:00",
+    "company": "Instacart",
+    "title": "Software Engineer II - Core Experience, Growth",
+    "location": "(Canada - Remote (ON, AB, BC, or NS Only))",
+    "url": "https://instacart.careers/job/?gh_jid=8443378",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:h-incjobscloud-security-engineer": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 03:53:08 GMT",
+    "company": "Remote Employer",
+    "title": "Cloud Security Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/gifthealth-inc/jobs/cloud-security-engineer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "Security Engineer",
+      "Cloud Security Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ta-engineer-eu-remote-6261186008": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:25:05 GMT",
+    "company": "Remote Employer",
+    "title": "Azure Data Engineer — EU Remote",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/irium-portugal/jobs/azure-data-engineer-eu-remote-6261186008",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:obsapplied-ai-engineer-300088176": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:29:02 GMT",
+    "company": "Remote Employer",
+    "title": "Applied AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-300088176",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Applied AI Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:smercolajobsfull-stack-developer": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:29:53 GMT",
+    "company": "Remote Employer",
+    "title": "Full Stack Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/mercola/jobs/full-stack-developer",
+    "score": 4.0,
+    "reason": "Vague remote full-stack role with no seniority or tech stack details provided.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:k-companiesjobssoftware-engineer": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:31:03 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/vantage-risk-companies/jobs/software-engineer",
+    "score": 4.0,
+    "reason": "Generic software engineer posting lacking explicit tech stack and experience level requirements.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:t-engineer-in-test-ii-7785213284": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:31:45 GMT",
+    "company": "Remote Employer",
+    "title": "Software Development Engineer in Test II",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-ii-7785213284",
+    "score": 3.0,
+    "reason": "Level II QA/Test engineering role mismatch for a junior generalist developer.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE",
+      "QA_TESTING"
+    ],
+    "matched_roles": [
+      "Software Development Engineer",
+      "Software Development Engineer in Test"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
