@@ -543,4 +543,31 @@ def test_email_summary_and_digest_tab_disabled():
     assert 'sr.add_argument("--email"' not in cli_text
 
 
+def test_cross_browser_css_normalization_and_container_queries():
+    """Asserts cross-browser select/scrollbar/viewport normalization and container queries exist in both bundles."""
+    for html_path in [GUI_INDEX, ROOT_INDEX]:
+        with open(html_path, "r", encoding="utf-8") as f:
+            content = f.read()
+
+        for css_token in [
+            "text-size-adjust: 100%",
+            "scrollbar-gutter: stable",
+            "-moz-appearance: none",
+            "appearance: none",
+            "height: 100dvh",
+            "@container masterfeed",
+            "@container triagedeck",
+        ]:
+            assert css_token in content, f"Missing cross-browser/fluid token {css_token!r} in {html_path}"
+
+        assert "rurn &&" not in content, f"Typo 'rurn &&' present in {html_path}"
+
+    rules_path = os.path.join(ROOT_DIR, "firestore.rules")
+    with open(rules_path, "r", encoding="utf-8") as f:
+        rules_text = f.read()
+    for field in ["'theme'", "'feed_width_ratio'", "'ui_updated_at'", "'avatar'"]:
+        assert field in rules_text, f"Missing Firestore schema field {field} in firestore.rules"
+
+
+
 

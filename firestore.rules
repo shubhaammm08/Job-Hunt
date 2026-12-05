@@ -18,10 +18,18 @@ service cloud.firestore {
     //       title, company, url, score, platform).
     //   - applied_ids: list (required, max 5000 items)
     //       List of applied job ID strings for quick membership tests.
+    //   - avatar: string (optional, length <= 64)
+    //       Optional avatar identifier or short string.
     //   - updated_at: string or timestamp (optional, string length <= 100)
     //       ISO 8601 date string or Firestore timestamp of last synchronization.
     //   - version: int or float (optional, >= 0)
     //       Schema or client version number.
+    //   - theme: string (optional, strictly 'light' or 'dark')
+    //       UI theme preference.
+    //   - feed_width_ratio: int or float (optional, 0.15 to 0.85 inclusive)
+    //       Desktop feed panel width ratio.
+    //   - ui_updated_at: string or timestamp (optional, non-empty string length <= 100)
+    //       ISO 8601 date string or Firestore timestamp of last UI preference sync.
     //
     // Root & Other Collections:
     //   - Deny all reads and writes by default to prevent unauthorized access.
@@ -74,19 +82,41 @@ service cloud.firestore {
       return val is string && val.size() <= 64;
     }
 
+    // Validate theme enum ('light' or 'dark')
+    function isValidTheme(val) {
+      return val is string && (val == 'light' || val == 'dark');
+    }
+
+    // Validate feed_width_ratio numeric type and inclusive range [0.15, 0.85]
+    function isValidFeedWidthRatio(val) {
+      return (val is int || val is float) && val >= 0.15 && val <= 0.85;
+    }
+
     // ===============================================================
     // Domain Validator (Validator Function Pattern)
     // Used in BOTH create and update operations to eliminate Update Bypass
     // ===============================================================
 
     function isValidSyncDoc(data) {
-      return hasOnlyAllowedFields(data, ['applied_jobs', 'applied_ids', 'avatar', 'updated_at', 'version']) &&
+      return hasOnlyAllowedFields(data, [
+               'applied_jobs',
+               'applied_ids',
+               'avatar',
+               'updated_at',
+               'version',
+               'theme',
+               'feed_width_ratio',
+               'ui_updated_at'
+             ]) &&
              hasRequiredFields(data, ['applied_jobs', 'applied_ids']) &&
              isValidAppliedJobs(data.applied_jobs) &&
              isValidAppliedIds(data.applied_ids) &&
              (!('avatar' in data) || isValidAvatarField(data.avatar)) &&
              (!('updated_at' in data) || isValidUpdatedAt(data.updated_at)) &&
-             (!('version' in data) || isValidVersion(data.version));
+             (!('version' in data) || isValidVersion(data.version)) &&
+             (!('theme' in data) || isValidTheme(data.theme)) &&
+             (!('feed_width_ratio' in data) || isValidFeedWidthRatio(data.feed_width_ratio)) &&
+             (!('ui_updated_at' in data) || isValidUpdatedAt(data.ui_updated_at));
     }
 
     // ===============================================================

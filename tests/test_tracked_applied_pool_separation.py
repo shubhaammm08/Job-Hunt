@@ -968,3 +968,62 @@ def test_post_valid_routes_and_server_type_annotations(isolated_server, monkeypa
         server_mod.reset_linkedin_status()
 
     assert len(started_threads) == 3
+
+
+def test_cloud_sync_syncs_ui_preferences_across_browsers(isolated_server):
+    """pullCloudSync restores theme, avatar, and feed_width_ratio; toggleTheme/resizer pushes them to Firestore."""
+    base_url, _ = isolated_server
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(viewport={"width": 1440, "height": 900})
+        page = context.new_page()
+
+        cloud_doc = {
+            "applied_ids": ["naukri:200002"],
+            "theme": "dark",
+            "avatar": "vibrent_5",
+            "feed_width_ratio": 0.4,
+            "ui_updated_at": "2026-12-05T10:00:00.000Z",
+        }
+        last_patch = {}
+
+        def handle_firestore(route):
+            req = route.request
+            if req.method == "PATCH":
+                last_patch.clear()
+                last_patch.update(json.loads(req.post_data or "{}"))
+                route.fulfill(status=200, content_type="application/json", body=json.dumps({"fields": {}}))
+            else:
+                doc = {
+                    "fields": {
+                        "applied_ids": {"arrayValue": {"values": [{"stringValue": jid} for jid in cloud_doc["applied_ids"]]}},
+                        "applied_jobs": {"mapValue": {"fields": {}}},
+                        "theme": {"stringValue": cloud_doc["theme"]},
+                        "avatar": {"stringValue": cloud_doc["avatar"]},
+                        "feed_width_ratio": {"doubleValue": cloud_doc["feed_width_ratio"]},
+                        "ui_updated_at": {"stringValue": cloud_doc["ui_updated_at"]},
+                    }
+                }
+                route.fulfill(status=200, content_type="application/json", body=json.dumps(doc))
+
+        page.route("https://firestore.googleapis.com/**", handle_firestore)
+        page.goto(f"{base_url}/", wait_until="networkidle")
+        page.wait_for_selector(".job-card", timeout=5000)
+        page.wait_for_timeout(200)
+
+        assert page.evaluate("() => document.documentElement.getAttribute('data-theme')") == "dark"
+        assert page.evaluate("() => localStorage.getItem('jobhunt_avatar')") == "vibrent_5"
+        ratio = float(page.evaluate("() => localStorage.getItem('jobhunt_feed_ratio')"))
+        assert abs(ratio - 0.4) < 0.01
+
+        # Toggle theme back to light -> triggers cloud PATCH with theme='light'
+        page.click("#theme-toggle-btn")
+        page.wait_for_timeout(250)
+        fields = last_patch.get("fields", {})
+        assert fields.get("theme", {}).get("stringValue") == "light"
+        assert fields.get("avatar", {}).get("stringValue") == "vibrent_5"
+        assert "feed_width_ratio" in fields
+
+        browser.close()
+

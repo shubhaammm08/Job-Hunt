@@ -1293,3 +1293,29 @@ class TestTier4RealWorldScenarios:
         assert nav is not None and nav.is_visible()
         details = desktop_page.query_selector(".triage-deck, .details-panel, #details-panel, #triage-deck")
         assert details is not None and details.is_visible()
+
+    def test_s6_fluid_multi_viewport_zero_horizontal_overflow(self, playwright_instance: Browser):
+        """Scenario 6: Fluid Multi-Viewport Adaptation (360px phone through 1920px wide desktop)."""
+        for width, height in [(360, 800), (390, 844), (768, 1024), (1024, 768), (1280, 800), (1440, 900), (1920, 1080)]:
+            context = playwright_instance.new_context(viewport={"width": width, "height": height})
+            page = context.new_page()
+            try:
+                page.goto(ROOT_INDEX.resolve().as_uri(), wait_until="domcontentloaded")
+                page.wait_for_selector(".job-card", timeout=5000)
+                metrics = page.evaluate("""() => ({
+                    docScrollW: document.documentElement.scrollWidth,
+                    docClientW: document.documentElement.clientWidth,
+                    shelfBox: document.querySelector('.action-shelf')?.getBoundingClientRect() || null,
+                    feedBox: document.querySelector('.master-feed')?.getBoundingClientRect() || null
+                })""")
+                assert metrics["docScrollW"] <= metrics["docClientW"] + 2, (
+                    f"Horizontal overflow at {width}x{height}: scrollWidth={metrics['docScrollW']} > clientWidth={metrics['docClientW']}"
+                )
+                if width >= 1024:
+                    assert metrics["shelfBox"] is not None
+                    assert metrics["shelfBox"]["right"] <= width + 2, (
+                        f"Action shelf clipped past right edge at {width}x{height}: {metrics['shelfBox']}"
+                    )
+            finally:
+                context.close()
+

@@ -18,8 +18,15 @@
       try {
         var saved = localStorage.getItem('jobhunt_theme') || 'light';
         document.documentElement.setAttribute('data-theme', saved);
+        var avail = Math.max(280, window.innerWidth - 72 - 6);
+        var maxFeed = Math.max(280, avail - Math.min(420, Math.round(avail * 0.45)));
         var fw = parseInt(localStorage.getItem('jobhunt_feed_width') || '', 10);
-        var maxFeed = Math.max(280, window.innerWidth - 72 - 6 - 420);
+        if (!(fw >= 280 && fw <= maxFeed)) {
+          var fr = parseFloat(localStorage.getItem('jobhunt_feed_ratio') || '');
+          if (fr >= 0.15 && fr <= 0.85) {
+            fw = Math.round(avail * fr);
+          }
+        }
         if (fw >= 280 && fw <= maxFeed) {
           document.documentElement.style.setProperty('--feed-width', fw + 'px');
         }
@@ -164,15 +171,64 @@
       -webkit-tap-highlight-color: transparent;
     }
 
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      font-synthesis-weight: none;
+    }
+
     html,
     body {
       background: var(--bg-canvas);
       color: var(--text-main);
       font-family: var(--font);
       min-height: 100vh;
+      min-height: 100dvh;
       line-height: 1.5;
       overflow-x: hidden;
       width: 100%;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font-family: inherit;
+    }
+
+    /* Unified Scrollbars across Chrome, Edge, Firefox, and Safari */
+    .feed-list,
+    .deck-scrollable,
+    .modal-card,
+    #bin-loader-results {
+      scrollbar-width: thin;
+      scrollbar-color: var(--border-hover, #CBD5E1) transparent;
+      scrollbar-gutter: stable;
+    }
+
+    .feed-list::-webkit-scrollbar,
+    .deck-scrollable::-webkit-scrollbar,
+    .modal-card::-webkit-scrollbar,
+    #bin-loader-results::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    .feed-list::-webkit-scrollbar-track,
+    .deck-scrollable::-webkit-scrollbar-track,
+    .modal-card::-webkit-scrollbar-track,
+    #bin-loader-results::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .feed-list::-webkit-scrollbar-thumb,
+    .deck-scrollable::-webkit-scrollbar-thumb,
+    .modal-card::-webkit-scrollbar-thumb,
+    #bin-loader-results::-webkit-scrollbar-thumb {
+      background: var(--border-hover, #CBD5E1);
+      border-radius: 999px;
     }
 
     .icon {
@@ -319,8 +375,10 @@
       display: flex;
       width: 100%;
       height: 100vh;
+      height: 100dvh;
       background: var(--bg-canvas);
       position: relative;
+      overflow: hidden;
     }
 
     /* PANE 1: Left Navigation Rail (72px fixed) */
@@ -458,7 +516,7 @@
       align-items: center;
     }
 
-    /* PANE 2: Middle Master Role Feed (340px fixed) */
+    /* PANE 2: Middle Master Role Feed (Fluid & Resizable) */
     .master-feed {
       width: var(--feed-width, 340px);
       min-width: var(--feed-width, 340px);
@@ -472,6 +530,9 @@
       z-index: 30;
       position: relative;
       overflow-y: auto;
+      overflow-x: hidden;
+      container-type: inline-size;
+      container-name: masterfeed;
     }
 
     /* Draggable divider between the job feed and the details deck */
@@ -702,24 +763,42 @@
 
     .filter-selects {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
       gap: 6px;
     }
 
     .select-filter {
-      background: var(--bg-card);
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-color: var(--bg-card);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 8px center;
+      background-size: 12px 12px;
       border: 1px solid var(--border-subtle);
       color: var(--text-secondary);
-      font-size: 10.5px;
-      padding: 3px 6px;
+      font-size: 11px;
+      font-weight: 500;
+      line-height: 1.3;
+      padding: 5px 24px 5px 8px;
       border-radius: 6px;
       outline: none;
       cursor: pointer;
       width: 100%;
+      min-width: 0;
+      min-height: 30px;
+      text-overflow: ellipsis;
+    }
+
+    .select-filter:-moz-focusring {
+      color: transparent;
+      text-shadow: 0 0 0 var(--text-secondary);
     }
 
     .select-filter:focus {
       border-color: var(--indigo-500);
+      box-shadow: 0 0 0 2px var(--indigo-bg);
     }
 
     .results-count-bar {
@@ -1018,12 +1097,30 @@
     }
 
     /* Command Center Telemetry HUD (Pane 2 Feed Header) */
-    /* Compact telemetry strip: 5 across (Fresh 24h, All LI/Naukri, Recs, Applied, Sources). */
+    /* Compact telemetry strip: 5 across on wide feed, auto-wraps smoothly when narrow. */
     .feed-header .metrics-grid {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 4px;
       margin: 5px 0;
+    }
+
+    @container masterfeed (max-width: 470px) {
+      .feed-header .metrics-grid {
+        grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+      }
+
+      .feed-header .search-row {
+        flex-wrap: wrap;
+      }
+
+      .feed-header .feed-search-box {
+        flex: 1 1 180px;
+      }
+
+      .feed-header .btn-scan-pipeline {
+        flex: 1 1 auto;
+      }
     }
 
     .feed-header .metric-card {
@@ -1280,9 +1377,11 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
       margin-top: 5px;
       padding-top: 4px;
-      border-top: 1px solid rgba(255, 255, 255, 0.04);
+      border-top: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.04));
       font-size: 10.5px;
       color: var(--text-muted);
     }
@@ -1290,6 +1389,7 @@
     .action-group {
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 6px;
     }
 
@@ -1361,38 +1461,50 @@
       flex-direction: column;
       overflow: hidden;
       position: relative;
+      container-type: inline-size;
+      container-name: triagedeck;
     }
 
     .deck-scrollable {
       flex: 1;
       overflow-y: auto;
-      padding: 20px 24px 28px 24px;
+      padding: clamp(14px, 2.2vw, 24px) clamp(14px, 2.5vw, 28px) 28px clamp(14px, 2.5vw, 28px);
       display: flex;
       flex-direction: column;
       gap: 14px;
+    }
+
+    @container triagedeck (min-width: 960px) {
+      .deck-scrollable > * {
+        width: 100%;
+        max-width: 1120px;
+        margin-inline: auto;
+      }
     }
 
     .deck-hero {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 20px;
+      flex-wrap: wrap;
+      gap: 16px;
       padding-bottom: 20px;
       border-bottom: 1px solid var(--border-subtle);
     }
 
     .hero-left {
-      flex: 1;
+      flex: 1 1 260px;
       min-width: 0;
     }
 
     .hero-title {
-      font-size: 26px;
+      font-size: clamp(20px, 2.2vw, 26px);
       font-weight: 800;
       letter-spacing: -0.4px;
       color: var(--text-primary);
       line-height: 1.25;
       margin-bottom: 6px;
+      overflow-wrap: anywhere;
     }
 
     .hero-company {
@@ -1616,7 +1728,18 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 4px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @container triagedeck (max-width: 540px) {
+      .telemetry-connector {
+        display: none;
+      }
+
+      .telemetry-step {
+        flex: 1 1 40%;
+      }
     }
 
     .telemetry-step {
@@ -1738,9 +1861,8 @@
 
     .kit-chips-grid {
       display: grid;
-      /* minmax(0, 1fr) stops long filenames from forcing columns wider
-         than the details pane and pushing the outreach chip off-screen. */
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      /* Auto-adapts cleanly from 3 cols -> 2 cols -> 1 col for any pane width. */
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
       gap: 12px;
       margin-bottom: 16px;
     }
@@ -1867,13 +1989,16 @@
       bottom: 0;
       left: 0;
       right: 0;
-      padding: 14px 36px;
+      padding: clamp(10px, 1.4vw, 14px) clamp(14px, 2.8vw, 36px);
       background: var(--bg-shelf, #F1F5F9);
+      -webkit-backdrop-filter: blur(16px);
       backdrop-filter: blur(16px);
       border-top: 1px solid var(--border-subtle, #E2E8F0);
       display: flex;
       align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 12px;
       z-index: 25;
     }
 
@@ -1881,7 +2006,14 @@
     .shelf-right {
       display: flex;
       align-items: center;
-      gap: 10px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-action-ghost,
+    .btn-action-secondary,
+    .btn-action-primary {
+      white-space: nowrap;
     }
 
     .btn-action-ghost {
@@ -2156,11 +2288,12 @@
       border: 1px solid var(--border-subtle);
       border-radius: 12px;
       width: 100%;
-      max-width: 600px;
+      max-width: min(600px, 94vw);
       max-height: 90vh;
+      max-height: 90dvh;
       overflow-y: auto;
       box-shadow: 0 20px 48px rgba(15, 23, 42, 0.16), 0 1px 3px rgba(15, 23, 42, 0.05);
-      padding: 24px;
+      padding: clamp(16px, 2.5vw, 24px);
       position: relative;
     }
 
@@ -2650,10 +2783,6 @@
       }
     }
 
-    opacity: 1;
-    }
-    }
-
     .bin-anim-container {
       width: 180px;
       height: 120px;
@@ -3110,6 +3239,7 @@
         overflow-y: auto;
         height: auto;
         min-height: 100vh;
+        min-height: 100dvh;
       }
 
       .command-center-app {
@@ -3117,6 +3247,7 @@
         flex-direction: column;
         height: auto;
         min-height: 100vh;
+        min-height: 100dvh;
         overflow: visible;
         padding-bottom: calc(76px + env(safe-area-inset-bottom, 12px));
       }
@@ -3730,7 +3861,7 @@
       }
 
       .select-filter {
-        padding: 10px 12px;
+        padding: 10px 28px 10px 12px;
         font-size: 14px;
         min-height: 44px;
       }
@@ -3768,16 +3899,7 @@
       }
     }
 
-    /* When the details pane narrows, give the outreach chip a full row. */
-    @media (min-width: 1024px) and (max-width: 1399px) {
-      .kit-chips-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .kit-chip:last-child {
-        grid-column: 1 / -1;
-      }
-    }
+    /* .kit-chips-grid auto-adapts across every pane width via repeat(auto-fit, ...). */
 
     /* Force Desktop Override Class (For studio_presentation.html iframe) */
     html.force-desktop,
@@ -6620,6 +6742,14 @@
       return document.documentElement.getAttribute('data-theme') || 'light';
     }
 
+    function stampUiPrefsUpdated() {
+      const ts = new Date().toISOString();
+      try {
+        localStorage.setItem('jobhunt_ui_updated_at', ts);
+      } catch (e) { }
+      return ts;
+    }
+
     function setTheme(theme) {
       if (theme !== 'dark' && theme !== 'light') theme = 'light';
       document.documentElement.setAttribute('data-theme', theme);
@@ -6665,6 +6795,8 @@
       const next = current === 'dark' ? 'light' : 'dark';
       const apply = () => {
         setTheme(next);
+        stampUiPrefsUpdated();
+        try { pushCloudSync(true); } catch (e) { }
         showToast(`Switched to ${next === 'dark' ? 'Dark' : 'Alabaster Daylight'} theme`);
       };
 
@@ -8588,6 +8720,43 @@
         const localIds = Object.keys(storedMeta);
         const hasUnsyncedLocal = localIds.some(id => !cloudIds.includes(id));
 
+        // Sync UI visual preferences (theme, avatar, feed split ratio) across browsers
+        const cloudTheme = fields.theme && fields.theme.stringValue;
+        const cloudAvatar = fields.avatar && fields.avatar.stringValue;
+        const cloudRatioRaw = fields.feed_width_ratio && (fields.feed_width_ratio.doubleValue ?? fields.feed_width_ratio.integerValue);
+        const cloudRatio = (cloudRatioRaw !== undefined && cloudRatioRaw !== null) ? parseFloat(cloudRatioRaw) : NaN;
+        const cloudUiStr = (fields.ui_updated_at && (fields.ui_updated_at.stringValue || fields.ui_updated_at.timestampValue)) || '';
+        const cloudUiMs = Date.parse(cloudUiStr) || 0;
+        let localUiMs = 0;
+        try {
+          localUiMs = Date.parse(localStorage.getItem('jobhunt_ui_updated_at') || '') || 0;
+        } catch (e) { }
+
+        const hasCloudUiPrefs = Boolean(
+          (cloudTheme === 'light' || cloudTheme === 'dark') ||
+          cloudAvatar ||
+          (Number.isFinite(cloudRatio) && cloudRatio >= 0.15 && cloudRatio <= 0.85)
+        );
+        if (hasCloudUiPrefs && (!localUiMs || (cloudUiMs && cloudUiMs > localUiMs))) {
+          if (cloudTheme === 'light' || cloudTheme === 'dark') {
+            setTheme(cloudTheme);
+          }
+          if (cloudAvatar === 'initials') {
+            if (typeof resetAvatar === 'function') resetAvatar(true);
+          } else if (cloudAvatar && typeof isValidAvatar === 'function' && isValidAvatar(cloudAvatar)) {
+            if (typeof selectAvatar === 'function') selectAvatar(cloudAvatar, true);
+          }
+          if (Number.isFinite(cloudRatio) && cloudRatio >= 0.15 && cloudRatio <= 0.85) {
+            try { localStorage.setItem('jobhunt_feed_ratio', String(cloudRatio)); } catch (e) { }
+            if (typeof window._applyFeedWidthRatio === 'function') {
+              window._applyFeedWidthRatio(cloudRatio);
+            }
+          }
+          if (cloudUiStr) {
+            try { localStorage.setItem('jobhunt_ui_updated_at', cloudUiStr); } catch (e) { }
+          }
+        }
+
         if (changed) {
           localStorage.setItem('jobhunt_applied_jobs', JSON.stringify(storedMeta));
           localStorage.setItem('jobhunt_applied', JSON.stringify(legacyList));
@@ -8677,18 +8846,32 @@
           }
         };
 
-        const payload = {
-          fields: {
-            applied_jobs: {
-              mapValue: {
-                fields: firestoreAppliedJobs
-              }
-            },
-            applied_ids: firestoreAppliedIds,
-            updated_at: { stringValue: new Date().toISOString() },
-            version: { integerValue: "1" }
-          }
+        const payloadFields = {
+          applied_jobs: {
+            mapValue: {
+              fields: firestoreAppliedJobs
+            }
+          },
+          applied_ids: firestoreAppliedIds,
+          updated_at: { stringValue: new Date().toISOString() },
+          version: { integerValue: "1" },
+          theme: { stringValue: getTheme() }
         };
+
+        try {
+          const avVal = localStorage.getItem(AVATAR_STORAGE_KEY);
+          if (avVal === 'initials' || (avVal && isValidAvatar(avVal))) {
+            payloadFields.avatar = { stringValue: String(avVal) };
+          }
+          const ratioVal = parseFloat(localStorage.getItem('jobhunt_feed_ratio') || '');
+          if (Number.isFinite(ratioVal) && ratioVal >= 0.15 && ratioVal <= 0.85) {
+            payloadFields.feed_width_ratio = { doubleValue: ratioVal };
+          }
+          const uiTs = localStorage.getItem('jobhunt_ui_updated_at') || new Date().toISOString();
+          payloadFields.ui_updated_at = { stringValue: uiTs };
+        } catch (e) { }
+
+        const payload = { fields: payloadFields };
 
         const bodyStr = JSON.stringify(payload);
         const fetchOpts = {
@@ -10001,11 +10184,12 @@
       const targetTracks = p.target_roles || p.target_titles || [];
       if (targetTracks.length) {
         rolesContainers.forEach(rolesContainer => {
-          rolesContainer.innerHTML = targetTracks.map(t => `<span class="tag tag-famil    {escapeHtml(t)}</span>`).join('');
+          rolesContainer.innerHTML = targetTracks.map(t => `<span class="tag tag-family">${escapeHtml(t)}</span>`).join('');
         });
       }
 
-      // Av       ocalStorage choice wins, otherwise profile.json's def            applyAvatar(preferredAvatar());
+      // localStorage choice wins, otherwise profile.json's default avatar applies.
+      applyAvatar(preferredAvatar());
       updateProfileSettingsState();
     }
 
@@ -10083,18 +10267,23 @@
       const root = document.documentElement;
       let userSet = false;
 
+      function availWidth() {
+        return Math.max(FEED_MIN, window.innerWidth - NAV_W - HANDLE_W);
+      }
       function currentWidth() {
         return Math.round(feed.getBoundingClientRect().width);
       }
       function maxWidth() {
-        return Math.max(FEED_MIN, window.innerWidth - NAV_W - HANDLE_W - DECK_MIN);
+        const a = availWidth();
+        const minDeck = Math.min(DECK_MIN, Math.round(a * 0.45));
+        return Math.max(FEED_MIN, a - minDeck);
       }
       function clamp(w) {
         return Math.round(Math.min(maxWidth(), Math.max(FEED_MIN, w)));
       }
       function defaultWidth() {
         // 50/50 of the workspace left after the 72px rail and 6px grip.
-        return clamp((window.innerWidth - NAV_W - HANDLE_W) / 2);
+        return clamp(availWidth() / 2);
       }
       function applyWidth(w, persist) {
         const width = clamp(w);
@@ -10103,17 +10292,37 @@
         resizer.setAttribute('aria-valuemax', String(Math.round(maxWidth())));
         if (persist) {
           userSet = true;
-          try { localStorage.setItem('jobhunt_feed_width', String(width)); } catch (e) { }
+          const ratio = Math.min(0.85, Math.max(0.15, width / availWidth()));
+          try {
+            localStorage.setItem('jobhunt_feed_width', String(width));
+            localStorage.setItem('jobhunt_feed_ratio', ratio.toFixed(4));
+            stampUiPrefsUpdated();
+            pushCloudSync(true);
+          } catch (e) { }
         }
         return width;
       }
+
+      window._applyFeedWidthRatio = function (ratio) {
+        if (!Number.isFinite(ratio) || ratio < 0.15 || ratio > 0.85) return;
+        userSet = true;
+        const w = clamp(Math.round(availWidth() * ratio));
+        root.style.setProperty('--feed-width', w + 'px');
+        resizer.setAttribute('aria-valuenow', String(w));
+        resizer.setAttribute('aria-valuemax', String(Math.round(maxWidth())));
+        try { localStorage.setItem('jobhunt_feed_width', String(w)); } catch (e) { }
+      };
 
       // The head script restores the width before first paint; sync ARIA here.
       let saved = defaultWidth();
       try {
         const raw = parseInt(localStorage.getItem('jobhunt_feed_width') || '', 10);
+        const ratio = parseFloat(localStorage.getItem('jobhunt_feed_ratio') || '');
         if (raw >= FEED_MIN && raw <= maxWidth()) {
           saved = raw;
+          userSet = true;
+        } else if (Number.isFinite(ratio) && ratio >= 0.15 && ratio <= 0.85) {
+          saved = clamp(Math.round(availWidth() * ratio));
           userSet = true;
         }
       } catch (e) { }
@@ -10171,7 +10380,18 @@
       });
 
       resizer.addEventListener('dblclick', () => applyWidth(defaultWidth(), true));
-      window.addEventListener('resize', () => applyWidth(userSet ? currentWidth() : defaultWidth(), false));
+      window.addEventListener('resize', () => {
+        let nextW = defaultWidth();
+        if (userSet) {
+          try {
+            const r = parseFloat(localStorage.getItem('jobhunt_feed_ratio') || '');
+            nextW = (Number.isFinite(r) && r >= 0.15 && r <= 0.85) ? Math.round(availWidth() * r) : currentWidth();
+          } catch (e) {
+            nextW = currentWidth();
+          }
+        }
+        applyWidth(nextW, false);
+      });
     }
 
     /* ---------------------------------------------------------------
@@ -10314,7 +10534,7 @@
     }
     function avatarStyleOf(name) {
       const match = /^([a-z0-9]+)_\d+$/.exec(name || '');
-      rurn && AVATAR_STYLES.some(s => s.id === match[1]) ? match[1] : '';
+      return match && AVATAR_STYLES.some(s => s.id === match[1]) ? match[1] : '';
     }
     function storedAvatar() {
       try {
@@ -10327,7 +10547,9 @@
     function preferredAvatar() {
       const stored = storedAvatar();
       if (stored !== null) return stored;
-      const profileAvatar = (appData && appData.profile) ? appData.profile.avatar : ((window.INITIAL_DATA && window.INITIAL_DATA.profile) ? window.INITIAL_DATA.profile.avatar : '');
+      const profileAvatar = (appData && appData.profile && appData.profile.avatar)
+        || (window.INITIAL_DATA && window.INITIAL_DATA.profile && window.INITIAL_DATA.profile.avatar)
+        || '';
       return isValidAvatar(profileAvatar) ? profileAvatar : '';
     }
     function updateAvatarNote() {
@@ -10411,6 +10633,7 @@
       try { localStorage.setItem(AVATAR_STORAGE_KEY, name); } catch (e) { }
       applyAvatar(name);
       if (!fromCloud) {
+        stampUiPrefsUpdated();
         try { pushCloudSync(true); } catch (e) { }
       }
     }
@@ -10418,6 +10641,7 @@
       try { localStorage.setItem(AVATAR_STORAGE_KEY, 'initials'); } catch (e) { }
       applyAvatar('');
       if (!fromCloud) {
+        stampUiPrefsUpdated();
         try { pushCloudSync(true); } catch (e) { }
       }
     }

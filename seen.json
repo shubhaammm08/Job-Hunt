@@ -5432,5 +5432,2630 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4497723334": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497723334",
+    "score": 7.0,
+    "reason": "Good match for a junior Python developer with strong backend and AI project experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498853953": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-05",
+    "company": "VySystems",
+    "title": "Java Fullstack Developer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498853953",
+    "score": 1.0,
+    "reason": "Wrong stack; the role requires Java full-stack experience which the candidate lacks.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497709335": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Spreetail",
+    "title": "Software Engineer-II",
+    "location": "Greater Delhi Area",
+    "url": "https://www.linkedin.com/jobs/view/4497709335",
+    "score": 4.0,
+    "reason": "Seniority mismatch as Software Engineer-II typically requires more than one year of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498887217": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Last Minutes Deal",
+    "title": "Flutter Internship",
+    "location": "Greater Bengaluru Area",
+    "url": "https://www.linkedin.com/jobs/view/4498887217",
+    "score": 4.0,
+    "reason": "Candidate is a junior engineer looking for a full-time role, not an internship.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497728564": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497728564",
+    "score": 5.0,
+    "reason": "Plausible data analytics background, but located in Bengaluru instead of candidate's target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498874644": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-05",
+    "company": "WisePro Arabia",
+    "title": "Data Analyst - iMal & T24",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498874644",
+    "score": 2.0,
+    "reason": "Requires specific banking domain tools iMal and T24 which the candidate does not possess.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497717958": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497717958",
+    "score": 6.0,
+    "reason": "Data analyst role in Pune matches candidate's skills and location preference, but lacks deep analytics focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497729136": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497729136",
+    "score": 3.0,
+    "reason": "Cloud data development role in Chennai, which does not match candidate's preferred locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:databricks:8829029002": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-04T04:21:30-05:00",
+    "company": "Databricks",
+    "title": "Software Engineer (Infrastructure)",
+    "location": "Bengaluru, India",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE",
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "Software Engineer",
+      "SRE"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:coinbase:8031260": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-04T06:47:05-05:00",
+    "company": "Coinbase",
+    "title": "Machine Learning Engineer, CX Intelligence",
+    "location": "Remote - Brazil",
+    "url": "https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:instacart:8435070": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "2026-12-04T12:29:04-05:00",
+    "company": "Instacart",
+    "title": "Software Engineer II, - Ads",
+    "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+    "url": "https://instacart.careers/job/?gh_jid=8435070",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:tack-developer-far-site-brussels": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "Sat, 05 Dec 2026 08:21:14 GMT",
+    "company": "Remote Employer",
+    "title": "Fullstack Developer - Far Site - Brussels",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/seidor/jobs/fullstack-developer-far-site-brussels",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ram-software-engineer-3941492518": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "Sat, 05 Dec 2026 08:38:35 GMT",
+    "company": "Remote Employer",
+    "title": "2027 Summer Internship Program - Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/caresource/jobs/2027-summer-internship-program-software-engineer-3941492518",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:eshandshakejobssoftware-engineer": {
+    "first_seen": "2026-12-05T08:51:14+00:00",
+    "posted_at": "Sat, 05 Dec 2026 08:46:57 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/handshake/jobs/software-engineer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "ashby:elevenlabs:3abf96ca-2937-4290-9d23-5208aece08b2": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "ElevenLabs",
+    "title": "Full-Stack Engineer - Ads Engine",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
+    "score": 5.0,
+    "reason": "ElevenLabs is a top-tier AI company, but the full-stack role likely requires more senior software engineering experience.",
+    "canonical_source": "ashby",
+    "sources": [
+      "ashby"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "ashby:elevenlabs:108c99e6-ba2b-44a0-b830-7d535e14a152": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "ElevenLabs",
+    "title": "Full-Stack Engineer - ElevenAPI",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152",
+    "score": 5.0,
+    "reason": "A junior full-stack profile aligns with the tech stack, but ElevenLabs typically hires highly experienced engineers.",
+    "canonical_source": "ashby",
+    "sources": [
+      "ashby"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "ashby:elevenlabs:34dbe44c-9815-40b2-81f4-91c607fd84b2": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "ElevenLabs",
+    "title": "Full-Stack Engineer - ElevenCreative Enterprise",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/34dbe44c-9815-40b2-81f4-91c607fd84b2",
+    "score": 5.0,
+    "reason": "Enterprise full-stack engineering at ElevenLabs requires robust production experience beyond a junior level.",
+    "canonical_source": "ashby",
+    "sources": [
+      "ashby"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "ashby:elevenlabs:10e6475e-67ef-4621-8718-7b087c354651": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "ElevenLabs",
+    "title": "Full-Stack Engineer - Productions",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/10e6475e-67ef-4621-8718-7b087c354651",
+    "score": 5.0,
+    "reason": "Strong alignment with AI and full-stack interests, but seniority expectations at ElevenLabs are high.",
+    "canonical_source": "ashby",
+    "sources": [
+      "ashby"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "ashby:elevenlabs:1b90a2b2-1352-458d-b2b7-3900f6e02df5": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "ElevenLabs",
+    "title": "Mobile Engineer - ElevenMusic",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/1b90a2b2-1352-458d-b2b7-3900f6e02df5",
+    "score": 4.0,
+    "reason": "Candidate has some Flutter experience, but specialized mobile engineering at ElevenLabs demands deeper expertise.",
+    "canonical_source": "ashby",
+    "sources": [
+      "ashby"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Mobile Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "ashby:elevenlabs:0547cf3a-856f-4db2-8307-73db634c4096": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "ElevenLabs",
+    "title": "Full-Stack Engineer - ElevenMusic",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
+    "score": 5.0,
+    "reason": "Matches the candidate's full-stack background, though company seniority bar presents a significant hurdle.",
+    "canonical_source": "ashby",
+    "sources": [
+      "ashby"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "remotive:global:2091165": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "Fluence International, Inc.",
+    "title": "Full-Stack Developer",
+    "location": "Worldwide",
+    "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+    "score": 7.0,
+    "reason": "The stack and LLM/automation requirements align well with the candidate's skills and junior-to-mid profile.",
+    "canonical_source": "remotive",
+    "sources": [
+      "remotive"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:airbnb:8396777": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "Airbnb",
+    "title": "Data Engineer Tech Foundations",
+    "location": "US - Remote",
+    "url": "https://careers.airbnb.com/positions/8396777?gh_jid=8396777",
+    "score": 4.0,
+    "reason": "The role is for a Data Engineer focused on core datasets, whereas the candidate is a junior AI and software engineer.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:obsfull-stack-developer-ao-14278": {
+    "first_seen": "2026-11-22T11:55:43+00:00",
+    "company": "Remote Employer",
+    "title": "Full Stack Developer (AO-14278)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/access-offshoring-philippines-inc/jobs/full-stack-developer-ao-14278",
+    "score": 0.0,
+    "reason": "Location restriction limits applications exclusively to candidates currently based in the Philippines.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 0.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ineer-remote-contract-9180236709": {
+    "first_seen": "2026-11-23T13:33:04+00:00",
+    "company": "Remote Employer",
+    "title": "🌍 GPU Programming Software Engineer, Remote- Contract",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/xperteez-technology/jobs/gpu-programming-software-engineer-remote-contract-9180236709",
+    "score": 1.0,
+    "reason": "Requires deep C++ and GPU programming like CUDA, which is outside the candidate's stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:uxjobsadvanced-software-engineer": {
+    "first_seen": "2026-11-23T13:33:04+00:00",
+    "company": "Remote Employer",
+    "title": "Advanced Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/veryux/jobs/advanced-software-engineer",
+    "score": 3.0,
+    "reason": "Seniority mismatch; candidate is a junior engineer with 1 year of experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:inee-internship-track-full-stack": {
+    "first_seen": "2026-11-23T13:33:04+00:00",
+    "company": "Web Engineer Trainee (Internship Track",
+    "title": "Full Stack)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/kraftpixel-digital-solutions-private-limited/jobs/web-engineer-trainee-internship-track-full-stack",
+    "score": 7.0,
+    "reason": "Good match for a full-stack internship track matching the candidate's background.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:airbnb:8274152": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Airbnb",
+    "title": "Software Engineer, Payments",
+    "location": "Remote, USA",
+    "url": "https://careers.airbnb.com/positions/8274152?gh_jid=8274152",
+    "score": 2.0,
+    "reason": "The role requires US remote work eligibility which the candidate does not have.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:t-dashboard-developer-8255820469": {
+    "first_seen": "2026-11-24T14:11:22+00:00",
+    "company": "Remote Employer",
+    "title": "Data Analyst (Dashboard Developer)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/guidehouse/jobs/data-analyst-dashboard-developer-8255820469",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:sbusiness-intelligence-analyst-i": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Business Intelligence Analyst I",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/kfc-global-careers/jobs/business-intelligence-analyst-i",
+    "score": 5.0,
+    "reason": "Plausible entry-level BI role, but lacks specific details and location eligibility may be restricted.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Business Intelligence Analyst"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ingjobsaws-cloud-devops-engineer": {
+    "first_seen": "2026-11-24T14:11:22+00:00",
+    "company": "Remote Employer",
+    "title": "AWS Cloud DevOps Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/tecdata-engineering/jobs/aws-cloud-devops-engineer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "DevOps Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:gineer-m-w-d-full-remote-moglich": {
+    "first_seen": "2026-11-24T14:11:22+00:00",
+    "company": "Remote Employer",
+    "title": "DevOps / Platform Engineer (m/w/d) – (full remote möglich)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/zollsoft-gmbh/jobs/devops-platform-engineer-m-w-d-full-remote-moglich",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "Platform Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:are-engineer-full-stack-back-end": {
+    "first_seen": "2026-11-24T14:11:22+00:00",
+    "company": "Remote Employer",
+    "title": "Summer Internship | Software Engineer Full Stack | Back-End",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/lifeway-christian-resources/jobs/summer-internship-software-engineer-full-stack-back-end",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:coding-tasks-contract-5812118603": {
+    "first_seen": "2026-11-21T05:31:11+00:00",
+    "company": "Remote Employer",
+    "title": "Software Engineer, AI Coding Tasks (Contract)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/askable/jobs/software-engineer-ai-coding-tasks-contract-5812118603",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:roupjobsfull-stack-web-developer": {
+    "first_seen": "2026-11-23T06:44:06+00:00",
+    "company": "Remote Employer",
+    "title": "Full-Stack Web Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/luza-group/jobs/full-stack-web-developer",
+    "score": 3.0,
+    "reason": "Job description is extremely vague and lacks necessary details regarding specific tech stack and experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "jobicy:api:156583": {
+    "first_seen": "2026-11-23T09:44:23+00:00",
+    "company": "Supabase",
+    "title": "Cloud Platform Engineer",
+    "location": "Anywhere",
+    "url": "https://jobicy.com/jobs/156583-cloud-platform-engineer",
+    "score": 3.0,
+    "reason": "This is a senior Cloud Platform role requiring deep AWS/GCP operations, whereas the candidate is a junior engineer.",
+    "canonical_source": "jobicy",
+    "sources": [
+      "jobicy"
+    ],
+    "role_families": [
+      "PLATFORM",
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "Platform Engineer",
+      "Cloud Platform Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:al-incjobsai-engineer-4470507330": {
+    "first_seen": "2026-11-23T09:44:23+00:00",
+    "company": "Remote Employer",
+    "title": "AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/caci-international-inc/jobs/ai-engineer-4470507330",
+    "score": 2.0,
+    "reason": "The role requires a secret security clearance which the candidate does not have.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:bric-data-engineer-freelance-kan": {
+    "first_seen": "2026-11-23T09:44:23+00:00",
+    "company": "Remote Employer",
+    "title": "Microsoft Fabric Data Engineer (Freelance kan)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/engiflex/jobs/microsoft-fabric-data-engineer-freelance-kan",
+    "score": 3.0,
+    "reason": "The job description is in French and focuses on Microsoft Fabric data engineering, which is outside the candidate's stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:niesmenlo-aijobsbackend-engineer": {
+    "first_seen": "2026-11-23T09:44:23+00:00",
+    "company": "Remote Employer",
+    "title": "Backend Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/menlo-ai/jobs/backend-engineer",
+    "score": 5.0,
+    "reason": "While backend matches the candidate's interests, the seniority expectation for open-source AI assistants is too high.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:racloudjobssre-security-engineer": {
+    "first_seen": "2026-11-23T09:44:23+00:00",
+    "company": "Remote Employer",
+    "title": "SRE - Security Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/infracloud/jobs/sre-security-engineer",
+    "score": 2.0,
+    "reason": "This is an SRE and Security Engineering role managing massive Kubernetes clusters, which is a senior-level mismatch.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "CLOUD_DEVOPS",
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "SRE",
+      "Security Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:gagejobsdata-engineer-7824687803": {
+    "first_seen": "2026-11-23T09:44:23+00:00",
+    "company": "Remote Employer",
+    "title": "Data Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/webengage/jobs/data-engineer-7824687803",
+    "score": 4.0,
+    "reason": "Enterprise Data Engineer roles typically require more than one year of experience and specialized big data tooling.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ytics-systems-engineer-mid-level": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Orchestration & Analytics Systems Engineer – Mid-Level",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/leidos/jobs/orchestration-analytics-systems-engineer-mid-level",
+    "score": 3.0,
+    "reason": "The role is a mid-level systems engineering position requiring specific clearance or defense context.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "OTHER_TECH"
+    ],
+    "matched_roles": [
+      "Systems Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:jobssoftware-engineer-7607894274": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/leidos/jobs/software-engineer-7607894274",
+    "score": 3.0,
+    "reason": "The job specifies a UK mobile worker requirement which mismatches the candidate location.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:private-limitedjobsetl-developer": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "ETL Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/edgeq-technologies-private-limited/jobs/etl-developer",
+    "score": 3.0,
+    "reason": "The role requires 3 to 9 years of experience and Java/Spring Boot which the candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ull-stack-developer-ai-113216089": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Full Stack Developer (AI)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/edgeq-technologies-private-limited/jobs/full-stack-developer-ai-113216089",
+    "score": 2.0,
+    "reason": "The position specifies United States location restrictions.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:private-limitedjobsdata-engineer": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Data Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/edgeq-technologies-private-limited/jobs/data-engineer",
+    "score": 3.0,
+    "reason": "The job is tied to Seattle, United States location requirements.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:vate-limitedjobssystems-engineer": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Systems Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/edgeq-technologies-private-limited/jobs/systems-engineer",
+    "score": 2.0,
+    "reason": "The role requires 2-7 years experience and is restricted to the United States.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "OTHER_TECH"
+    ],
+    "matched_roles": [
+      "Systems Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:jobsfull-stack-software-engineer": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Full Stack Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/edgeq-technologies-private-limited/jobs/full-stack-software-engineer",
+    "score": 3.0,
+    "reason": "Requires US-based candidates only, which the candidate does not meet.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:te-limitedjobsanalytics-engineer": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Analytics Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/edgeq-technologies-private-limited/jobs/analytics-engineer",
+    "score": 2.0,
+    "reason": "Requires 3-8 years of experience, exceeding the candidate's 1 year.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Analytics Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:iajobscloud-engineer-full-remote": {
+    "first_seen": "2026-11-24T05:37:05+00:00",
+    "company": "Remote Employer",
+    "title": "Cloud Engineer | Full Remote",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/claranet-italia/jobs/cloud-engineer-full-remote",
+    "score": 2.0,
+    "reason": "Job description is entirely in Italian and lacks clear stack requirements.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM",
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "Cloud Engineer",
+      "Cloud Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:t-fincrime-focus-contract-remote": {
+    "first_seen": "2026-11-25T04:51:15+00:00",
+    "company": "Remote Employer",
+    "title": "Data Analyst (FinCrime Focus - Contract) Remote",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/capitex/jobs/data-analyst-fincrime-focus-contract-remote",
+    "score": 3.0,
+    "reason": "Requires an experienced data analyst with specialized financial crime domain expertise, which the junior candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:iesjobsmachine-learning-engineer": {
+    "first_seen": "2026-11-25T04:51:15+00:00",
+    "company": "Remote Employer",
+    "title": "Machine Learning Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/bright-vision-technologies/jobs/machine-learning-engineer",
+    "score": 4.0,
+    "reason": "Role expects an experienced machine learning engineer for consulting, while candidate is at the junior level.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:jobslaunchdarkly-gtm-ai-engineer": {
+    "first_seen": "2026-11-26T13:02:51+00:00",
+    "company": "LaunchDarkly",
+    "title": "GTM AI Engineer",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/launchdarkly-gtm-ai-engineer/",
+    "score": 4.0,
+    "reason": "This is a senior AI engineering role requiring extensive production experience beyond a junior's level.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:are-engineer-l5-machine-learning": {
+    "first_seen": "2026-11-26T13:02:51+00:00",
+    "company": "Remote Employer",
+    "title": "AI Software Engineer (L5) - Machine Learning",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/netflix/jobs/ai-software-engineer-l5-machine-learning",
+    "score": 2.0,
+    "reason": "L5 is a senior/lead level role, which is too senior for a junior candidate with 1 year experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "AI Software Engineer",
+      "Software Engineer",
+      "AI Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:-ai-engineer-travel-intelligence": {
+    "first_seen": "2026-11-27T13:00:09+00:00",
+    "company": "Hopper",
+    "title": "Forward Deployed AI Engineer, Travel Intelligence",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/hopper-forward-deployed-ai-engineer-travel-intelligence/",
+    "score": 3.0,
+    "reason": "Requires advanced client-facing AI deployment and senior stakeholder management beyond junior candidate capabilities.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "DEPLOYMENT"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Forward Deployed AI Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ack-developer-ai-api-integration": {
+    "first_seen": "2026-11-27T13:00:09+00:00",
+    "company": "Remote Employer",
+    "title": "Junior Full-Stack Developer (AI & API Integration)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/junior-full-stack-developer-ai-api-integration",
+    "score": 8.0,
+    "reason": "Good match for a junior developer with Python and full-stack API integration skills.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:sfull-stack-developer-9862885424": {
+    "first_seen": "2026-11-27T13:00:09+00:00",
+    "company": "Remote Employer",
+    "title": "Full-stack Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/adomik/jobs/full-stack-developer-9862885424",
+    "score": 4.0,
+    "reason": "Job description lacks specific stack details or seniority indicators for a proper evaluation.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:-m-w-d-ai-hub-fur-10-unternehmen": {
+    "first_seen": "2026-11-27T13:00:09+00:00",
+    "company": "Remote Employer",
+    "title": "AI Platform Engineer (m/w/d) | AI Hub für 10+ Unternehmen",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/chapters-group-ag/jobs/ai-platform-engineer-m-w-d-ai-hub-fur-10-unternehmen",
+    "score": 4.0,
+    "reason": "Platform engineering role requiring German language proficiency and enterprise infrastructure experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "AI Platform Engineer",
+      "Platform Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:it-karriereambitionen-5059053994": {
+    "first_seen": "2026-11-27T13:00:09+00:00",
+    "company": "Remote Employer",
+    "title": "Cloud Engineer (m/w/d) mit Karriereambitionen!",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/auralis-group-gmbh/jobs/cloud-engineer-m-w-d-mit-karriereambitionen-5059053994",
+    "score": 2.0,
+    "reason": "Cloud engineer role requiring German language and infrastructure focus rather than candidate's core AI/backend stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM",
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "Cloud Engineer",
+      "Cloud Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:slaunchdarklyjobsgtm-ai-engineer": {
+    "first_seen": "2026-11-27T13:00:09+00:00",
+    "company": "Remote Employer",
+    "title": "GTM AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/launchdarkly/jobs/gtm-ai-engineer",
+    "score": 4.0,
+    "reason": "GTM AI Engineer title implies senior go-to-market experience which a junior candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:urenergyjobsfullstack-consultant": {
+    "first_seen": "2026-11-27T13:00:09+00:00",
+    "company": "Remote Employer",
+    "title": "Fullstack Consultant",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/fourenergy/jobs/fullstack-consultant",
+    "score": 3.0,
+    "reason": "Consultant-level position requiring advisory experience beyond junior developer level.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:th-incjobsm365-platform-engineer": {
+    "first_seen": "2026-11-27T13:00:09+00:00",
+    "company": "Remote Employer",
+    "title": "M365 Platform Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/accendra-health-inc/jobs/m365-platform-engineer",
+    "score": 2.0,
+    "reason": "Wrong domain and seniority, focuses on M365 platform administration rather than software engineering.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "Platform Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ux-kernel-live-patching-engineer": {
+    "first_seen": "2026-11-28T12:12:57+00:00",
+    "company": "Remote Employer",
+    "title": "Linux Kernel Live Patching Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/sardina-systems/jobs/linux-kernel-live-patching-engineer",
+    "score": 1.0,
+    "reason": "Linux kernel live patching requires deep systems programming experience which the candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:nieslimblejobsai-ml-engineer-iii": {
+    "first_seen": "2026-11-28T12:12:57+00:00",
+    "company": "Remote Employer",
+    "title": "AI/ML Engineer III",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/limble/jobs/ai-ml-engineer-iii",
+    "score": 3.0,
+    "reason": "Level III indicates a senior role requiring more years of experience than the junior candidate has.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:igence-machine-learning-engineer": {
+    "first_seen": "2026-11-28T12:12:57+00:00",
+    "company": "Remote Employer",
+    "title": "Expert Artificial Intelligence/Machine Learning Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/description-ciklum/jobs/expert-artificial-intelligence-machine-learning-engineer",
+    "score": 2.0,
+    "reason": "Expert level AI engineer role is far too senior for a junior candidate.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:fullstack-kotlin-react-iii-gplan": {
+    "first_seen": "2026-11-28T12:12:57+00:00",
+    "company": "Remote Employer",
+    "title": "Pessoa Desenvolvedora Fullstack Kotlin/React III - (GPlan)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/grupo-boticario/jobs/pessoa-desenvolvedora-fullstack-kotlin-react-iii-gplan",
+    "score": 3.0,
+    "reason": "Level III seniority mismatch and requires Kotlin experience which the candidate does not list.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:jobssoftware-engineer-7292178543": {
+    "first_seen": "2026-11-28T12:12:57+00:00",
+    "company": "Remote Employer",
+    "title": "Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-7292178543",
+    "score": 4.0,
+    "reason": "Vague software engineer posting with unclear seniority requirements and stack details.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ce-engineer-iii-immediate-joiner": {
+    "first_seen": "2026-11-28T12:12:57+00:00",
+    "company": "Remote Employer",
+    "title": "GCP Cloud Practice Engineer III - Immediate joiner",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rackspace-us-inc/jobs/gcp-cloud-practice-engineer-iii-immediate-joiner",
+    "score": 2.0,
+    "reason": "Level III GCP cloud practice engineer requires senior cloud infrastructure expertise.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ompanieshbx-groupjobsai-engineer": {
+    "first_seen": "2026-11-28T12:12:57+00:00",
+    "company": "Remote Employer",
+    "title": "AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/hbx-group/jobs/ai-engineer",
+    "score": 5.0,
+    "reason": "AI Engineer title matches, but seniority expectations are unspecified and likely too high.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:pavagojobsfinancial-data-analyst": {
+    "first_seen": "2026-11-28T12:12:57+00:00",
+    "company": "Remote Employer",
+    "title": "Financial & Data Analyst",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/pavago/jobs/financial-data-analyst",
+    "score": 2.0,
+    "reason": "Financial and data analyst role focusing on finance domain, which is outside core engineering targets.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:vercel:6273062004": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Vercel",
+    "title": "Security Software Engineer, Detection & Response",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
+    "score": 2.0,
+    "reason": "Wrong domain and geography; requires US/UK/Canada location and security engineering experience.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:aijobsfull-stack-developer-italy": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Full-Stack Developer (Italy)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-italy",
+    "score": 3.0,
+    "reason": "Requires Italian language fluency which the candidate does not have.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ck-developer-ai-trainer-portugal": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Full-Stack Developer - AI Trainer (Portugal)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-portugal",
+    "score": 3.0,
+    "reason": "Requires Portugal location and local language/residency context.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:machine-learning-engineer-intern": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Machine Learning Engineer (Intern)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/ciphersense-ai/jobs/machine-learning-engineer-intern",
+    "score": 8.0,
+    "reason": "Good match for a junior candidate with matching ML skills and entry-level experience requirements.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:adiological-health-ai-specialist": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Radiological Health AI Specialist",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rise-data-labs/jobs/radiological-health-ai-specialist",
+    "score": 2.0,
+    "reason": "Specialized radiological domain requirements not met by the candidate's profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:aniesinetumjobsbackend-developer": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Backend Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/inetum/jobs/backend-developer",
+    "score": 3.0,
+    "reason": "Job description is entirely in Spanish, indicating a Spanish-speaking regional requirement.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ython-developer-remote-in-brazil": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Python Developer - Remote in Brazil",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/python-developer-remote-in-brazil",
+    "score": 2.0,
+    "reason": "Restricted to candidates based in Brazil.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ical-leader-java-react-o-angular": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Remote Employer",
+    "title": "Technical Leader (Java & React o Angular)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/flux-it/jobs/technical-leader-java-react-o-angular",
+    "score": 2.0,
+    "reason": "Requires senior technical leadership experience and Java, which the candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:anufacturing-automation-engineer": {
+    "first_seen": "2026-11-30T14:17:33+00:00",
+    "company": "Avery Dennison",
+    "title": "Manufacturing Automation Engineer",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/avery-dennison-manufacturing-automation-engineer/",
+    "score": 3.0,
+    "reason": "Manufacturing automation focuses on industrial hardware and PLCs, whereas candidate specializes in software workflow automation.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "AUTOMATION"
+    ],
+    "matched_roles": [
+      "Automation Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ata-conversion-software-engineer": {
+    "first_seen": "2026-12-01T21:54:05+00:00",
+    "posted_at": "Tue, 01 Dec 2026 21:27:35 GMT",
+    "company": "Remote Employer",
+    "title": "SAP Data Conversion - Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/ford/jobs/sap-data-conversion-software-engineer",
+    "score": 2.0,
+    "reason": "Wrong stack; requires extensive enterprise SAP BODS and S/4HANA migration experience which the candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:keting-technologyjobsai-engineer": {
+    "first_seen": "2026-12-01T21:54:05+00:00",
+    "posted_at": "Tue, 01 Dec 2026 21:27:25 GMT",
+    "company": "Remote Employer",
+    "title": "Ai Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/itcan-digital-marketing-technology/jobs/ai-engineer",
+    "score": 6.0,
+    "reason": "Plausible AI agent role matching candidate skills, but lacks specific seniority or experience requirements detail.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ejobsteacher-m-w-d-data-engineer": {
+    "first_seen": "2026-12-01T21:54:05+00:00",
+    "posted_at": "Tue, 01 Dec 2026 21:27:16 GMT",
+    "company": "Remote Employer",
+    "title": "Teacher (m/w/d) Data Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/digital-career-institute/jobs/teacher-m-w-d-data-engineer",
+    "score": 1.0,
+    "reason": "Wrong role; this is a teaching/educator position rather than a software or AI engineering role.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:are-development-engineer-sap-btp": {
+    "first_seen": "2026-12-01T21:54:05+00:00",
+    "posted_at": "Tue, 01 Dec 2026 21:14:17 GMT",
+    "company": "Remote Employer",
+    "title": "Software Development Engineer - SAP BTP",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/avalara/jobs/software-development-engineer-sap-btp",
+    "score": 2.0,
+    "reason": "Wrong tech stack, focused entirely on SAP enterprise integrations rather than general software or AI development.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Development Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:per-remote-in-uruguay-9726404794": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "Thu, 03 Dec 2026 02:33:27 GMT",
+    "company": "Remote Employer",
+    "title": "Python Developer - Remote in Uruguay",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/anyone-ai/jobs/python-developer-remote-in-uruguay-9726404794",
+    "score": 3.0,
+    "reason": "Requires experienced Python engineers and specifies location in Uruguay.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ull-stack-senior-tfsports-remoto": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "Thu, 03 Dec 2026 02:28:53 GMT",
+    "company": "Remote Employer",
+    "title": "Engenheiro Full Stack Sênior | TFSports | Remoto",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/tfsports-com/jobs/engenheiro-full-stack-senior-tfsports-remoto",
+    "score": 1.0,
+    "reason": "Senior full-stack role requiring senior experience level and Portuguese.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:-test-sdet-us-recent-grad-remote": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "Wed, 02 Dec 2026 11:30:37 +0200",
+    "company": "Zact Inc.",
+    "title": "Software Development Engineer in Test (SDET) – US Recent Grad (Remote)",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/zact-inc-software-development-engineer-in-test-sdet-us-recent-grad-remote/",
+    "score": 3.0,
+    "reason": "Role requires US recent graduates.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "SOFTWARE",
+      "QA_TESTING"
+    ],
+    "matched_roles": [
+      "Software Development Engineer",
+      "SDET",
+      "Software Development Engineer in Test"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:act-inc-cloud-devsecops-engineer": {
+    "first_seen": "2026-12-03T02:59:13+00:00",
+    "posted_at": "Wed, 02 Dec 2026 11:00:48 +0200",
+    "company": "Zact Inc.",
+    "title": "Cloud DevSecOps Engineer",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/zact-inc-cloud-devsecops-engineer/",
+    "score": 3.0,
+    "reason": "Candidate lacks the core Cloud DevSecOps experience required for this engineering role.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "CLOUD_DEVOPS",
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "DevSecOps Engineer",
+      "DevSecOps Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4493499581": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "KeyValue",
+    "title": "Machine Learning Engineer",
+    "location": "Kochi, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4493499581",
+    "score": 6.0,
+    "reason": "Plausible fit, though candidate focuses more on applied LLM APIs than traditional ML.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497109702": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497109702",
+    "score": 7.0,
+    "reason": "Good match for a Python developer role given candidate's FastAPI and backend experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497126185": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Capco",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497126185",
+    "score": 5.0,
+    "reason": "Plausible Python developer position, but lacks detailed experience requirements for a new grad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497118575": {
+    "first_seen": "2026-12-03T07:56:54+00:00",
+    "posted_at": "2026-12-03",
+    "company": "Arise TechGlobal",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497118575",
+    "score": 3.0,
+    "reason": "Wrong role family as candidate targets AI and backend engineering rather than data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:h-incjobscloud-security-engineer": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 03:53:08 GMT",
+    "company": "Remote Employer",
+    "title": "Cloud Security Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/gifthealth-inc/jobs/cloud-security-engineer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "Security Engineer",
+      "Cloud Security Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ta-engineer-eu-remote-6261186008": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:25:05 GMT",
+    "company": "Remote Employer",
+    "title": "Azure Data Engineer — EU Remote",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/irium-portugal/jobs/azure-data-engineer-eu-remote-6261186008",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:obsapplied-ai-engineer-300088176": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:29:02 GMT",
+    "company": "Remote Employer",
+    "title": "Applied AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-300088176",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Applied AI Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:smercolajobsfull-stack-developer": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:29:53 GMT",
+    "company": "Remote Employer",
+    "title": "Full Stack Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/mercola/jobs/full-stack-developer",
+    "score": 4.0,
+    "reason": "Vague remote full-stack role with no seniority or tech stack details provided.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:k-companiesjobssoftware-engineer": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:31:03 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/vantage-risk-companies/jobs/software-engineer",
+    "score": 4.0,
+    "reason": "Generic software engineer posting lacking explicit tech stack and experience level requirements.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:t-engineer-in-test-ii-7785213284": {
+    "first_seen": "2026-12-04T04:44:48+00:00",
+    "posted_at": "Fri, 04 Dec 2026 04:31:45 GMT",
+    "company": "Remote Employer",
+    "title": "Software Development Engineer in Test II",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-ii-7785213284",
+    "score": 3.0,
+    "reason": "Level II QA/Test engineering role mismatch for a junior generalist developer.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE",
+      "QA_TESTING"
+    ],
+    "matched_roles": [
+      "Software Development Engineer",
+      "Software Development Engineer in Test"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495780304": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Shivaay Soft",
+    "title": "Junior AI/ML Engineer",
+    "location": "Surat, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4495780304",
+    "score": 8.0,
+    "reason": "Good match for a junior AI/ML role matching the candidate's target title and fresh grad profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497512539": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "CareersNest",
+    "title": "AI/ML Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497512539",
+    "score": 8.0,
+    "reason": "Strong fit for an AI/ML engineer position located in India matching new-grad experience level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497516128": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Strategy",
+    "title": "AI Engineer I",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "url": "https://www.linkedin.com/jobs/view/4497516128",
+    "score": 8.0,
+    "reason": "AI Engineer I title aligns well with the candidate's target roles and entry-level status.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4476844140": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Sutra.AI",
+    "title": "AI Engineer",
+    "location": "Greater Delhi Area",
+    "url": "https://www.linkedin.com/jobs/view/4476844140",
+    "score": 6.0,
+    "reason": "Plausible AI Engineer role, though located in a different region of India.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495797515": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "UST",
+    "title": "ML Engineer I",
+    "location": "Trivandrum, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4495797515",
+    "score": 8.0,
+    "reason": "ML Engineer I is a suitable entry-level position matching target titles and skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4490332501": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Capco",
+    "title": "AI Engineer",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4490332501",
+    "score": 6.0,
+    "reason": "AI Engineer role in Pune, but lack of explicit entry-level tagging presents minor seniority uncertainty.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497500365": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Generative AI, 2-4 yrs)",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497500365",
+    "score": 3.0,
+    "reason": "Requires 2-4 years of experience, exceeding the candidate's zero years of professional experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497522043": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Orange Technologies",
+    "title": "Backend Developer (Java)",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4497522043",
+    "score": 2.0,
+    "reason": "Wrong stack as the role requires Java, whereas the candidate specializes in Python and TypeScript.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4464500737": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "PAR Technology",
+    "title": "Software Engineer II",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4464500737",
+    "score": 3.0,
+    "reason": "Requires Software Engineer II seniority, which exceeds new-grad level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4490348872": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "PUMA Group",
+    "title": "Software Engineer II (Backend)",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4490348872",
+    "score": 3.0,
+    "reason": "Requires Software Engineer II level, mismatching new-grad experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497522193": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "CareersNest",
+    "title": "Java Full Stack Developer [Angular, SAP CAP and SAP UI5]",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497522193",
+    "score": 2.0,
+    "reason": "Wrong tech stack requiring Java, Angular, and SAP technologies.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498549356": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Flexiple",
+    "title": "Software Engineer (Full Stack)",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4498549356",
+    "score": 4.0,
+    "reason": "Full stack role but lacking specific seniority details; general experience mismatch.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497509587": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Caravel | BPM Technology Solutions",
+    "title": "Full Stack Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497509587",
+    "score": 4.0,
+    "reason": "General full stack developer role without matching senior-junior alignment.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497518145": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "CareersNest",
+    "title": "SAP Full Stack Developer (CAP, UI5, Java, Angular)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497518145",
+    "score": 2.0,
+    "reason": "Requires Java and SAP ecosystem, which candidate does not possess.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498505337": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Airtel Africa",
+    "title": "Junior Flutter Developer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4498505337",
+    "score": 7.0,
+    "reason": "Junior level Flutter role aligning well with candidate mobile experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498535254": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Flexiple",
+    "title": "Mobile Software Developer - Flutter",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498535254",
+    "score": 5.0,
+    "reason": "Flutter mobile developer role but lacks explicit junior leveling constraints.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498500194": {
+    "first_seen": "2026-12-04T17:13:20+00:00",
+    "posted_at": "2026-12-04",
+    "company": "Truelancer Staffing",
+    "title": "Flutter & React Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4498500194",
+    "score": 6.0,
+    "reason": "Matches React and mobile project experience, but role leans heavily into frontend and Flutter development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "React Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
