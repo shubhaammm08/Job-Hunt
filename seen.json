@@ -7270,5 +7270,242 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4497723980": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Sii Poland",
+    "title": "AI/ML Engineer (f/m/x)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497723980",
+    "score": 6.0,
+    "reason": "Matches the candidate's AI/ML target title, but lacks explicit details on requirements.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497723334": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497723334",
+    "score": 7.0,
+    "reason": "Good match for a Python developer role aligning with the candidate's backend skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4490745382": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "BNP Paribas",
+    "title": "Python Data Engineer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4490745382",
+    "score": 5.0,
+    "reason": "Plausible data engineering role in Mumbai, though candidate's primary focus is AI and backend.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498853953": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "VySystems",
+    "title": "Java Fullstack Developer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498853953",
+    "score": 1.0,
+    "reason": "Wrong tech stack as the candidate does not have Java experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497709335": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Spreetail",
+    "title": "Software Engineer-II",
+    "location": "Greater Delhi Area",
+    "url": "https://www.linkedin.com/jobs/view/4497709335",
+    "score": 4.0,
+    "reason": "Software Engineer-II implies a mid-to-senior level above the candidate's junior experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497728564": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497728564",
+    "score": 4.0,
+    "reason": "Data analyst role is a slight mismatch for an engineer targeting AI and backend roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498890582": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "WisePro Arabia",
+    "title": "Data Analyst - iMal & T24",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498890582",
+    "score": 2.0,
+    "reason": "Requires niche banking domain knowledge like iMal and T24 which the candidate lacks.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498874644": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "WisePro Arabia",
+    "title": "Data Analyst - iMal & T24",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498874644",
+    "score": 2.0,
+    "reason": "Requires niche banking domain knowledge like iMal and T24 which the candidate lacks.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497717958": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497717958",
+    "score": 3.0,
+    "reason": "The role is a Data Analyst, which does not align with the candidate's target AI and backend engineering titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497729136": {
+    "first_seen": "2026-12-05T10:58:11+00:00",
+    "posted_at": "2026-12-05",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497729136",
+    "score": 3.0,
+    "reason": "The role focuses on cloud data analytics rather than the candidate's core AI and Python backend stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
