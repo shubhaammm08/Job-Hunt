@@ -8272,5 +8272,316 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4473851846": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Infosys",
+    "title": "AI ML Engineer",
+    "location": "Bengaluru East, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4473851846",
+    "score": 6.0,
+    "reason": "General AI ML Engineer role at Infosys, plausible for a new-grad but lacks specific requirement details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497783856": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "QbytX",
+    "title": "Applied AI Engineer (Vision & Edge AI)",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497783856",
+    "score": 4.0,
+    "reason": "Requires specific Vision and Edge AI expertise which is outside the candidate's core stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Applied AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498959814": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Potpie AI",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498959814",
+    "score": 5.0,
+    "reason": "ML Engineer role at an AI startup, but seniority expectations are unclear for a fresh graduate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495926306": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Martvalley IT Services ( AI Experts )",
+    "title": "AI/ML Developer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4495926306",
+    "score": 5.0,
+    "reason": "AI/ML Developer role is a plausible match, though location and exact experience requirements are vague.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497772821": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Zeno HR",
+    "title": "AI/ML Engineer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4497772821",
+    "score": 5.0,
+    "reason": "Broad AI/ML Engineer posting via agency in India, acceptable fit for a new grad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4464195721": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "PAR Technology",
+    "title": "Software Engineer II",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4464195721",
+    "score": 3.0,
+    "reason": "Software Engineer II indicates mid-level seniority, which is too senior for a new graduate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496199838": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Cspar Enterprises Private Limited",
+    "title": "Python Django Developer",
+    "location": "Bhopal, Madhya Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4496199838",
+    "score": 7.0,
+    "reason": "Good match for Python and Django skills, suitable for an entry-level backend developer.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4483134141": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Prime Video & Amazon MGM Studios",
+    "title": "Software Development Engineer, Prime Video Experience Tech",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4483134141",
+    "score": 2.0,
+    "reason": "Amazon SDE roles typically require rigorous algorithmic interviews and experience surpassing a new graduate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Development Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497794063": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "HYrEzy Tech Solutions",
+    "title": "Backend Engineer - SDE II - Bangalore (Hybrid)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497794063",
+    "score": 3.0,
+    "reason": "SDE II seniority mismatch for a new-grad candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "SDE",
+      "Backend Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4463044174": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Bridgestone Americas",
+    "title": "Java Backend Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4463044174",
+    "score": 2.0,
+    "reason": "Requires Java stack, which is missing from candidate's profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498977150": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Flexiple",
+    "title": "Mobile Software Developer - Flutter",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498977150",
+    "score": 2.0,
+    "reason": "Requires Flutter development experience, which candidate lacks.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4474505841": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Solventum",
+    "title": "Data Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4474505841",
+    "score": 4.0,
+    "reason": "General Data Engineer role without specified experience or AI focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496187878": {
+    "first_seen": "2026-12-06T20:46:15+00:00",
+    "posted_at": "2026-12-06",
+    "company": "SRRSolutions",
+    "title": "Full Stack Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4496187878",
+    "score": 5.0,
+    "reason": "Plausible full stack role, but lacks seniority and specific stack details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
