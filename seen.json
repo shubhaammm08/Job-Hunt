@@ -8008,5 +8008,269 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4498943292": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "HONHR",
+    "title": "AI Engineer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4498943292",
+    "score": 8.0,
+    "reason": "Direct match for AI Engineer title and aligns with candidate's core generative AI skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498962381": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "DHL",
+    "title": "Software Engineer ( AI)",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4498962381",
+    "score": 6.0,
+    "reason": "Software engineer role with an AI focus, matching junior experience and python background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497779701": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Accenture services Pvt Ltd",
+    "title": "AI / ML Engineer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4497779701",
+    "score": 6.0,
+    "reason": "AI/ML Engineer role matching target title, though big consulting postings often require more experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497790063": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497790063",
+    "score": 7.0,
+    "reason": "Python Developer position matching candidate's primary language and junior backend skillset.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498944750": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Cisco",
+    "title": "Software Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498944750",
+    "score": 5.0,
+    "reason": "Generic enterprise software engineer role without explicit junior or AI alignment.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498926636": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "HONHR",
+    "title": "Full Stack Developer in Chennai, Mumbai, Bangalore, Delhi, Kolkata",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4498926636",
+    "score": 7.0,
+    "reason": "Full Stack Developer role matches candidate's stack including React, Node.js, and Python.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497777725": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4497777725",
+    "score": 3.0,
+    "reason": "Data Analyst role is outside the candidate's primary AI engineering and backend development focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498944120": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "HONHR",
+    "title": "Data Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4498944120",
+    "score": 3.0,
+    "reason": "Data Analyst title does not align with the candidate's engineering and generative AI background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498923757": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "HONHR",
+    "title": "Data Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4498923757",
+    "score": 2.0,
+    "reason": "Wrong role family; the candidate is an AI and backend engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497796004": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4497796004",
+    "score": 2.0,
+    "reason": "Wrong role family; candidate targets AI and backend development, not data analytics.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497776579": {
+    "first_seen": "2026-12-06T10:38:53+00:00",
+    "posted_at": "2026-12-06",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4497776579",
+    "score": 2.0,
+    "reason": "Wrong role; the candidate specializes in AI and backend engineering, not cloud data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
