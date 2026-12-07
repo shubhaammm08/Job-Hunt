@@ -8583,5 +8583,198 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4498996655": {
+    "first_seen": "2026-12-07T11:49:46+00:00",
+    "posted_at": "2026-12-07",
+    "company": "HONHR",
+    "title": "Python Developer in Delhi, Kolkata, Mumbai, Bangalore, Chennai",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4498996655",
+    "score": 7.0,
+    "reason": "Good match for a new-grad Python developer role in Mumbai matching candidate location and target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499202540": {
+    "first_seen": "2026-12-07T11:49:46+00:00",
+    "posted_at": "2026-12-07",
+    "company": "HONHR",
+    "title": "Python Developer in Delhi, Kolkata, Mumbai, Bangalore, Chennai",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499202540",
+    "score": 5.0,
+    "reason": "Location mismatch for Bengaluru, but otherwise an entry-level Python role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496456554": {
+    "first_seen": "2026-12-07T11:49:46+00:00",
+    "posted_at": "2026-12-07",
+    "company": "HARMAN India",
+    "title": "Software Engineer - Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4496456554",
+    "score": 5.0,
+    "reason": "Location mismatch as it requires Bengaluru, although Python stack fits the new-grad profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer",
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498407095": {
+    "first_seen": "2026-12-07T11:49:46+00:00",
+    "posted_at": "2026-12-07",
+    "company": "MaxIQ",
+    "title": "Backend Engineer (Python)",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498407095",
+    "score": 8.0,
+    "reason": "Strong match for a backend Python engineer located in Maharashtra close to Mumbai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498412857": {
+    "first_seen": "2026-12-07T11:49:46+00:00",
+    "posted_at": "2026-12-07",
+    "company": "People Staffing Solutions",
+    "title": "Python Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4498412857",
+    "score": 5.0,
+    "reason": "Hyderabad location is incorrect, but Python background fits.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499236016": {
+    "first_seen": "2026-12-07T11:49:46+00:00",
+    "posted_at": "2026-12-07",
+    "company": "Teamware Solutions",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499236016",
+    "score": 5.0,
+    "reason": "Bengaluru location mismatch for a candidate based in Mumbai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499217519": {
+    "first_seen": "2026-12-07T11:49:46+00:00",
+    "posted_at": "2026-12-07",
+    "company": "Truelancer Staffing",
+    "title": "Flutter & React Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4499217519",
+    "score": 4.0,
+    "reason": "Role focuses heavily on Flutter and React rather than primary target AI and Python roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "React Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496442767": {
+    "first_seen": "2026-12-07T11:49:46+00:00",
+    "posted_at": "2026-12-07",
+    "company": "Qurinom Solutions",
+    "title": "Flutter Mobile Application Developer (Location - Ecil , Hyderabad)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4496442767",
+    "score": 4.0,
+    "reason": "Dedicated mobile app role in Hyderabad, misaligned with target AI and Python titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Application Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
