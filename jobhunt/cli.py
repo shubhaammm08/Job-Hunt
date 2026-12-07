@@ -351,6 +351,36 @@ def cmd_stats(args) -> int:
     return 0
 
 
+def cmd_health(args) -> int:
+    """Run daily health checks, apply safe mechanical fixes if requested, and notify."""
+    from . import health as health_mod
+
+    report = health_mod.run_health_check(
+        root=ROOT,
+        fix=bool(getattr(args, "fix", False)),
+        cloud=bool(getattr(args, "cloud", False)),
+    )
+    out_file = getattr(args, "out", None) or "out/health_report.json"
+    out_path = health_mod.write_report(report, out_file)
+
+    if getattr(args, "json", False):
+        print(json.dumps(report, indent=2))
+    else:
+        print(f"Health Status: {report['status']} (report: {out_path})")
+        for chk in report.get("checks") or []:
+            print(f"  [{chk['status']}] {chk['name']}: {chk['detail']}")
+        for fx in report.get("fixes") or []:
+            print(f"  [FIXED] {fx}")
+
+    if getattr(args, "notify", False) or getattr(args, "notify_on_issue", False):
+        try:
+            health_mod.notify_telegram(report, only_on_issue=bool(getattr(args, "notify_on_issue", False)))
+        except Exception as exc:
+            print(f"  ! Telegram health alert failed: {exc}")
+
+    return 1 if report.get("status") == "FAILED" else 0
+
+
 def cmd_sources(args) -> int:
     cfg = _cfg(args.config)
     from .sources import REGISTRY
@@ -582,6 +612,15 @@ def main(argv=None) -> int:
 
     ss = sub.add_parser("stats", help="tracker summary + CSV export")
     ss.set_defaults(func=cmd_stats)
+
+    shl = sub.add_parser("health", help="run daily health probes and safe auto-fixes")
+    shl.add_argument("--fix", action="store_true", help="restart hung local daemons and rebuild stale bundle")
+    shl.add_argument("--notify", action="store_true", help="always send Telegram health summary")
+    shl.add_argument("--notify-on-issue", action="store_true", help="send Telegram alert only if unhealthy or fixed")
+    shl.add_argument("--cloud", action="store_true", help="skip local PC daemon checks (for GitHub Actions)")
+    shl.add_argument("--json", action="store_true", help="print full JSON health report")
+    shl.add_argument("--out", default="out/health_report.json", help="output JSON path")
+    shl.set_defaults(func=cmd_health)
 
     ssrc = sub.add_parser("sources", help="inspect source registry and health report")
     ssrc.add_argument("--out", default="out/source_health.json")
