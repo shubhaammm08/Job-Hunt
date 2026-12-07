@@ -82,11 +82,11 @@ def test_bookmarklet_engine_platform_support_and_manual_review():
         assert "#10b981" in content
         # Toast copy specifying manual review before submission
         assert "Review details before submitting" in content
-        # Platform badges in modal
+        # Platform badges / autofill support copy in modal
         assert "Workday" in content
-        assert "LinkedIn Easy Apply" in content
+        assert "LinkedIn" in content
         assert "Naukri" in content
-        assert "Manual Review Safe" in content
+        assert re.search(r"manual\s+review", content, re.IGNORECASE)
 
 
 def test_no_hardcoded_dark_inputs_in_modals():

@@ -39,7 +39,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          python -m playwright install chromium
+          python -m playwright install --with-deps chromium
 
       - name: "Configure Profile Data"
         env:
@@ -82,7 +82,7 @@ jobs:
 
       - name: "Run Live LinkedIn & Naukri Scan (24h Fresh)"
         env:
-          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'failover' }}
           SCREEN_MODEL: ${{ vars.SCREEN_MODEL || 'gemini-flash-lite-latest' }}
           DRAFT_MODEL: ${{ vars.DRAFT_MODEL || 'gemini-flash-lite-latest' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

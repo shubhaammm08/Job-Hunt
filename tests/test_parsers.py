@@ -23,7 +23,8 @@ from jobhunt.prefilter import prefilter
 
 CONFIG = yaml.safe_load((Path(__file__).resolve().parent.parent / "config.yaml")
                         .read_text(encoding="utf-8"))
-FILTERS = CONFIG["filters"]
+# Mock fixtures span 1-3 days old (plus 280d stale fixture), so use a 14-day mock window.
+FILTERS = {**(CONFIG["filters"] or {}), "max_age_days": 14}
 
 
 # ------------------------------------------------------------- strip_html ---

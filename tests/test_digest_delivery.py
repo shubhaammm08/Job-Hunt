@@ -140,6 +140,7 @@ def test_cmd_run_integration_with_select_shortlist(tmp_path, monkeypatch):
     cfg["digest_file"] = str(test_digest)
     cfg["tracker_csv"] = str(tmp_path / "tracker.csv")
     cfg["source_health_file"] = str(tmp_path / "source_health.json")
+    cfg["filters"]["max_age_days"] = 14  # mock fixtures include 1-2 day postings vs 280d stale
     cfg["score_threshold"] = 0.0  # let keyword screened jobs qualify
     cfg["max_per_digest"] = 0     # all qualifying
 
