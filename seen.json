@@ -9397,5 +9397,29 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4498672326": {
+    "first_seen": "2026-12-08T02:24:45+00:00",
+    "posted_at": "2026-12-08",
+    "company": "Droisys",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498672326",
+    "score": 6.0,
+    "reason": "Plausible fit for a Python backend role, but lacks explicit experience requirements to confirm seniority.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
