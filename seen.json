@@ -9831,5 +9831,317 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4496866621": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "2026-12-08",
+    "company": "Crosslynx US LLC",
+    "title": "AI/ML Engineer – LLM & Generative AI Applications",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4496866621",
+    "score": 6.0,
+    "reason": "Good stack match in Generative AI, but location is Noida while candidate is based in Mumbai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499828282": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "2026-12-08",
+    "company": "ThreatXIntel",
+    "title": "Machine Learning Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4499828282",
+    "score": 5.0,
+    "reason": "Junior candidate matches machine learning skills, but the location is in Chennai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498692505": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "2026-12-08",
+    "company": "Convin",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498692505",
+    "score": 5.0,
+    "reason": "Plausible ML role for a junior, but requires relocation to Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499830282": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "2026-12-08",
+    "company": "ThreatXIntel",
+    "title": "ML Engineer (Retail Media DS)",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4499830282",
+    "score": 4.0,
+    "reason": "Wrong location in Chennai and lacks specific retail media domain background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4377782284": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "2026-12-08",
+    "company": "ACV Auctions",
+    "title": "Machine Learning Engineer III, Monk",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4377782284",
+    "score": 2.0,
+    "reason": "Seniority mismatch, level III role requires significantly more than one year of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4489785647": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "2026-12-08",
+    "company": "Uber",
+    "title": "Software Engineer II - Machine Learning Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4489785647",
+    "score": 2.0,
+    "reason": "Level II software engineer role at Uber demands mid-to-senior experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer",
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4390111205": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "2026-12-08",
+    "company": "Hitachi Digital Services",
+    "title": "AI/ML Engineer(s)-61060",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4390111205",
+    "score": 5.0,
+    "reason": "Matches AI/ML profile, but requires being in Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4494796305": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "2026-12-08",
+    "company": "BrizSolution Technology Private Limited",
+    "title": "Python Developer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4494796305",
+    "score": 6.0,
+    "reason": "Stack matches python development well, but located in Noida instead of Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:e-engineer-servicing-engineering": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "Tue, 08 Dec 2026 04:00:15 +0200",
+    "company": "ONE",
+    "title": "Software Engineer, Servicing Engineering",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/one-software-engineer-servicing-engineering/",
+    "score": null,
+    "reason": null,
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:-engineer-ii-cloud-dublin-hybrid": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "Tue, 08 Dec 2026 12:27:21 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer II, Cloud (Dublin, Hybrid)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/crowdstrike/jobs/software-engineer-ii-cloud-dublin-hybrid",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ligence-analyst-remote-available": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "Tue, 08 Dec 2026 12:27:22 GMT",
+    "company": "Remote Employer",
+    "title": "Workday HCM Business Intelligence Analyst (Remote Available)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/vanderbilt-university-medical-center/jobs/workday-hcm-business-intelligence-analyst-remote-available",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Business Intelligence Analyst"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:a-s-ajobsdesarrollador-fullstack": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "Tue, 08 Dec 2026 14:16:23 GMT",
+    "company": "Remote Employer",
+    "title": "Desarrollador FullStack",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/viamatica-s-a/jobs/desarrollador-fullstack",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:svmrayjobsbackend-engineer-m-f-d": {
+    "first_seen": "2026-12-08T14:52:59+00:00",
+    "posted_at": "Tue, 08 Dec 2026 14:17:37 GMT",
+    "company": "Remote Employer",
+    "title": "Backend Engineer (M/F/D)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/vmray/jobs/backend-engineer-m-f-d",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
