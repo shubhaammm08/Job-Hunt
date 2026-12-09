@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="color-scheme" content="light dark">
@@ -1475,7 +1476,7 @@
     }
 
     @container triagedeck (min-width: 960px) {
-      .deck-scrollable > * {
+      .deck-scrollable>* {
         width: 100%;
         max-width: 1120px;
         margin-inline: auto;
@@ -3225,7 +3226,14 @@
     .mobile-accordion,
     .mobile-docs-row,
     .mobile-bottom-dock,
-    .mobile-more-menu {
+    .mobile-bottom-nav,
+    .mobile-more-menu,
+    .mobile-detail-backdrop,
+    .mobile-filter-sheet-backdrop,
+    .mobile-filter-btn,
+    .mobile-search-clear,
+    .mobile-feed-load-more,
+    .mobile-subview-host {
       display: none;
     }
 
@@ -3242,6 +3250,10 @@
         min-height: 100dvh;
       }
 
+      body.mobile-sheet-open {
+        overflow: hidden;
+      }
+
       .command-center-app {
         display: flex;
         flex-direction: column;
@@ -3249,7 +3261,7 @@
         min-height: 100vh;
         min-height: 100dvh;
         overflow: visible;
-        padding-bottom: calc(76px + env(safe-area-inset-bottom, 12px));
+        padding-bottom: calc(74px + env(safe-area-inset-bottom, 12px));
       }
 
       .nav-rail {
@@ -3276,32 +3288,49 @@
       .feed-list {
         overflow: visible;
         height: auto;
+        padding: 10px 12px 14px 12px;
+        gap: 10px;
       }
 
-      /* Density pass: the phone layout already has capsules, an active card
-         and an accordion. Keep the search field but drop the duplicated
-         desktop telemetry/filter stack so the first job is above the fold. */
+      /* Feed-first mobile header: compact search + Filter Sheet trigger + results line */
       .feed-header {
         padding: 8px 12px !important;
-        gap: 0 !important;
+        gap: 6px !important;
       }
 
       .feed-header .status-ribbon,
       .feed-header .metrics-grid,
       .feed-header .chips-scroll,
-      .feed-header .results-count-bar {
+      .feed-header .filter-selects,
+      .feed-header .btn-scan-pipeline,
+      .feed-header .btn-applied-export {
         display: none !important;
       }
 
-      .feed-header .filter-selects {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 4px;
-        margin-top: 6px;
+      .feed-header .results-count-bar {
+        display: flex !important;
+        padding: 0 2px;
+        font-size: 11px;
+        gap: 8px;
+      }
+
+      .feed-header #results-count {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        min-width: 0;
+        flex: 1;
+      }
+
+      .feed-header #cloud-sync-status {
+        flex-shrink: 0;
+        white-space: nowrap;
       }
 
       .feed-header .feed-search-box {
         height: 44px;
         min-width: 0;
+        padding: 0 10px;
       }
 
       /* Keep iOS Safari from auto-zooming when the search field is focused. */
@@ -3314,31 +3343,99 @@
         display: none;
       }
 
+      .mobile-search-clear {
+        display: none;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        border: none;
+        background: var(--bg-surface-subtle);
+        color: var(--text-muted);
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+
+      .mobile-search-clear.visible {
+        display: inline-flex;
+      }
+
+      .mobile-filter-btn {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        height: 44px;
+        min-height: 44px;
+        padding: 0 12px;
+        border-radius: 8px;
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-main);
+        font-size: 12.5px;
+        font-weight: 600;
+        cursor: pointer;
+        flex-shrink: 0;
+        box-shadow: var(--shadow-card);
+        white-space: nowrap;
+      }
+
+      .mobile-filter-btn.has-filters {
+        background: var(--indigo-bg);
+        border-color: var(--indigo-border);
+        color: var(--accent-indigo);
+      }
+
+      .mobile-filter-badge {
+        display: none;
+        min-width: 18px;
+        height: 18px;
+        padding: 0 5px;
+        border-radius: 999px;
+        background: var(--accent-indigo);
+        color: #FFFFFF;
+        font-family: var(--font-mono);
+        font-size: 10.5px;
+        font-weight: 700;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .mobile-filter-btn.has-filters .mobile-filter-badge {
+        display: inline-flex;
+      }
+
       /* Mobile Sticky Top Bar */
       .mobile-top-bar {
         display: flex !important;
         position: sticky;
         top: 0;
         z-index: 100;
-        background: rgba(11, 12, 14, 0.92);
+        background: rgba(13, 14, 17, 0.94);
         backdrop-filter: blur(16px);
         -webkit-backdrop-filter: blur(16px);
         border-bottom: 1px solid var(--border-subtle);
-        padding: max(8px, env(safe-area-inset-top, 8px)) 14px 8px 14px;
+        padding: max(8px, env(safe-area-inset-top, 8px)) 12px 8px 12px;
         align-items: center;
         justify-content: space-between;
+        gap: 8px;
       }
 
       .mobile-brand {
         display: flex;
         align-items: center;
-        gap: 10px;
+        gap: 8px;
+        min-width: 0;
+        flex: 1;
       }
 
       .brand-glyph-sm {
-        width: 44px;
-        height: 44px;
-        flex: 0 0 44px;
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        min-height: 40px;
+        flex: 0 0 40px;
         border-radius: 50%;
         cursor: pointer;
         background: var(--accent-indigo, #4F46E5);
@@ -3358,10 +3455,13 @@
       }
 
       .mobile-brand-title {
-        font-size: 15px;
+        font-size: clamp(13px, 3.6vw, 15px);
         font-weight: 800;
-        color: #F8FAFC;
+        color: var(--text-primary);
         letter-spacing: -0.2px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
       }
 
       .mobile-live-dot {
@@ -3370,14 +3470,14 @@
         border-radius: 50%;
         background: #10B981;
         box-shadow: 0 0 6px #10B981;
-        margin-left: 2px;
+        margin-left: 1px;
         flex-shrink: 0;
       }
 
       .mobile-top-actions {
         display: flex;
         align-items: center;
-        gap: 8px;
+        gap: 6px;
         flex-shrink: 0;
       }
 
@@ -3385,30 +3485,34 @@
         width: 44px;
         height: 44px;
         min-width: 44px;
+        min-height: 44px;
         padding: 0;
         justify-content: center;
+        border-radius: 10px;
+      }
+
+      #mobile-scan-btn .mobile-scan-label {
+        display: none;
       }
 
       .btn-scan-pipeline {
         min-height: 44px;
       }
 
-      /* Compact overflow menu: only exposed on narrow phones where the
-         six desktop-width icon actions no longer fit beside the brand. */
-      .mobile-more-btn {
-        display: none;
+      #mobile-more-btn {
+        display: inline-flex !important;
       }
 
       .mobile-more-menu {
         position: absolute;
-        top: calc(100% - 4px);
+        top: calc(100% + 4px);
         right: 10px;
         z-index: 120;
-        min-width: 190px;
+        min-width: 215px;
         padding: 6px;
         background: var(--bg-card);
         border: 1px solid var(--border-subtle);
-        border-radius: 10px;
+        border-radius: 12px;
         box-shadow: 0 12px 30px rgba(15, 23, 42, 0.22);
       }
 
@@ -3421,13 +3525,17 @@
         min-height: 44px;
         padding: 10px 12px;
         border: none;
-        border-radius: 6px;
+        border-radius: 8px;
         background: transparent;
         color: var(--text-main);
-        font-size: 12.5px;
+        font-size: 13px;
         font-weight: 600;
         text-align: left;
         cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
       }
 
       .mobile-more-menu button:hover,
@@ -3440,12 +3548,12 @@
       .mobile-filter-capsules {
         display: flex !important;
         gap: 6px;
-        padding: 10px 14px;
+        padding: 8px 12px;
         overflow-x: auto;
         scrollbar-width: none;
         -webkit-overflow-scrolling: touch;
         border-bottom: 1px solid var(--border-subtle);
-        background: rgba(14, 16, 21, 0.8);
+        background: var(--bg-feed);
       }
 
       .mobile-filter-capsules::-webkit-scrollbar {
@@ -3456,7 +3564,7 @@
         background: var(--bg-card);
         border: 1px solid var(--border-subtle);
         color: var(--text-secondary);
-        padding: 8px 14px;
+        padding: 8px 13px;
         border-radius: 999px;
         font-size: 12.5px;
         font-weight: 600;
@@ -3467,32 +3575,347 @@
         align-items: center;
         gap: 4px;
         flex-shrink: 0;
+        box-shadow: var(--shadow-card);
       }
 
       .filter-capsule.active {
         background: var(--indigo-bg);
-        color: #FFFFFF;
-        border-color: var(--indigo-500);
-        box-shadow: 0 0 10px rgba(99, 102, 241, 0.35);
+        color: var(--accent-indigo);
+        border-color: var(--indigo-border);
+        font-weight: 700;
       }
 
-      /* Active Job Card Stack (100% width) */
+      /* Mobile Job Card Improvements: 2-line readable titles, crisp hierarchy, compact 1-row actions */
+      .job-card {
+        padding: 12px;
+        border-radius: 12px;
+      }
+
+      .job-title {
+        font-size: 14.5px;
+        line-height: 1.35;
+        white-space: normal;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      .job-meta-line {
+        font-size: 12px;
+        margin-top: 2px;
+      }
+
+      .job-tags {
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 8px 0 4px 0;
+      }
+
+      /* Hide truncated 1-line rationale in list cards; full rationale opens in Detail Sheet */
+      .job-card .job-reason {
+        display: none;
+      }
+
+      .job-actions {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 8px;
+        padding-top: 8px;
+        gap: 6px;
+      }
+
+      .job-date {
+        display: none;
+      }
+
+      .action-group {
+        display: flex;
+        width: 100%;
+        gap: 6px;
+        flex-wrap: nowrap;
+      }
+
+      .btn-kit {
+        min-height: 44px;
+        padding: 8px 12px;
+        font-size: 12.5px;
+        border-radius: 8px;
+        justify-content: center;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .btn-applied {
+        flex: 1;
+        min-height: 44px;
+        padding: 8px 10px;
+        font-size: 12.5px;
+        border-radius: 8px;
+        justify-content: center;
+        white-space: nowrap;
+      }
+
+      .btn-apply-link {
+        flex: 1;
+        min-height: 44px;
+        padding: 8px 12px;
+        font-size: 12.5px;
+        font-weight: 700;
+        border-radius: 8px;
+        justify-content: center;
+        white-space: nowrap;
+        background: var(--accent-indigo);
+        border-color: transparent;
+        color: #FFFFFF;
+      }
+
+      .btn-apply-link:hover {
+        background: var(--indigo-600);
+        color: #FFFFFF;
+      }
+
+      .mobile-feed-load-more {
+        display: flex;
+        gap: 8px;
+        padding: 4px 0 8px 0;
+      }
+
+      .mobile-load-more-btn {
+        flex: 1;
+        min-height: 44px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        border: 1px solid var(--border-subtle);
+        background: var(--bg-card);
+        color: var(--text-main);
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: var(--shadow-card);
+      }
+
+      .mobile-load-more-btn.secondary {
+        flex: 0 0 auto;
+        color: var(--accent-indigo);
+        border-color: var(--indigo-border);
+        background: var(--indigo-bg);
+      }
+
+      /* Mobile Subview Host (Applied / Sources / Stats Tabs) */
+      .mobile-subview-host {
+        display: none;
+        padding: 12px;
+      }
+
+      .mobile-subview-host.active {
+        display: block;
+      }
+
+      .mobile-subview-host .sources-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-subview-host .chips-scroll {
+        padding-bottom: 6px;
+      }
+
+      .mobile-subview-host .filter-chip {
+        min-height: 44px;
+        padding: 8px 12px;
+        font-size: 12px;
+        border-radius: 999px;
+      }
+
+      .mobile-applied-header-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 12px;
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        border-radius: 12px;
+        margin-bottom: 10px;
+      }
+
+      .mobile-applied-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      /* Mobile Persistent Bottom Navigation Bar */
+      .mobile-bottom-nav {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 110;
+        background: rgba(13, 14, 17, 0.95);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-top: 1px solid var(--border-subtle);
+        padding: 4px 6px max(6px, env(safe-area-inset-bottom, 6px)) 6px;
+        gap: 4px;
+      }
+
+      .mobile-nav-btn {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        min-height: 48px;
+        padding: 4px 2px;
+        border: none;
+        border-radius: 10px;
+        background: transparent;
+        color: var(--text-muted);
+        font-size: 10.5px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: color 0.15s ease, background-color 0.15s ease;
+      }
+
+      .mobile-nav-btn.active {
+        color: var(--accent-indigo);
+        background: var(--indigo-bg);
+      }
+
+      .mobile-nav-badge {
+        position: absolute;
+        top: 2px;
+        right: calc(50% - 26px);
+        min-width: 16px;
+        height: 15px;
+        padding: 0 4px;
+        border-radius: 999px;
+        background: var(--bg-surface-subtle);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-secondary);
+        font-family: var(--font-mono);
+        font-size: 9px;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .mobile-nav-btn.active .mobile-nav-badge {
+        background: var(--accent-indigo);
+        border-color: var(--accent-indigo);
+        color: #FFFFFF;
+      }
+
+      /* Slide-Up Mobile Job Detail Sheet */
+      .mobile-detail-backdrop {
+        display: flex !important;
+        position: fixed;
+        inset: 0;
+        z-index: 1500;
+        background: rgba(15, 23, 42, 0.48);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        align-items: flex-end;
+        justify-content: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.22s ease;
+      }
+
+      .mobile-detail-backdrop.open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .mobile-detail-sheet {
+        width: 100%;
+        max-width: 640px;
+        max-height: 92dvh;
+        background: var(--bg-card);
+        border-top: 1px solid var(--border-subtle);
+        border-radius: 20px 20px 0 0;
+        box-shadow: 0 -16px 48px rgba(15, 23, 42, 0.24);
+        display: flex;
+        flex-direction: column;
+        transform: translateY(100%);
+        transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+        overflow: hidden;
+      }
+
+      .mobile-detail-backdrop.open .mobile-detail-sheet {
+        transform: translateY(0);
+      }
+
+      .sheet-handle-bar {
+        display: flex;
+        justify-content: center;
+        padding: 8px 0 2px 0;
+        flex-shrink: 0;
+      }
+
+      .sheet-handle-pill {
+        width: 38px;
+        height: 4px;
+        border-radius: 999px;
+        background: var(--border-hover);
+      }
+
+      .sheet-top-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 4px 14px 10px 14px;
+        border-bottom: 1px solid var(--border-subtle);
+        flex-shrink: 0;
+      }
+
+      .sheet-position-label {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      .mobile-detail-body {
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: 12px 14px 16px 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .mobile-detail-body > * {
+        flex-shrink: 0;
+      }
+
+      /* Active Job Card Stack inside Detail Sheet */
       .mobile-active-card {
         display: flex !important;
         flex-direction: column;
-        margin: 10px 14px 8px 14px;
-        padding: 12px;
-        background: #14171F;
+        margin: 0;
+        padding: 14px;
+        background: var(--bg-surface-subtle);
         border: 1px solid var(--border-subtle);
         border-left: 3px solid var(--accent-indigo, #4F46E5);
         border-radius: 12px;
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 4px 16px rgba(0, 0, 0, 0.5);
+        box-shadow: var(--shadow-card);
       }
 
       .mobile-card-top {
         display: flex;
         justify-content: space-between;
         align-items: center;
+        gap: 8px;
         margin-bottom: 8px;
       }
 
@@ -3500,29 +3923,32 @@
         display: flex;
         align-items: center;
         gap: 8px;
+        min-width: 0;
       }
 
       .company-glyph {
-        width: 28px;
-        height: 28px;
-        border-radius: 6px;
-        background: rgba(255, 255, 255, 0.08);
-        color: #818CF8;
+        width: 32px;
+        height: 32px;
+        border-radius: 8px;
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        color: var(--accent-indigo);
         font-weight: 800;
         font-size: 13px;
         display: flex;
         align-items: center;
         justify-content: center;
+        flex-shrink: 0;
       }
 
       .mobile-company-name {
         font-size: 13.5px;
         font-weight: 700;
-        color: #FFFFFF;
+        color: var(--text-primary);
       }
 
       .mobile-location {
-        font-size: 11px;
+        font-size: 11.5px;
         color: var(--text-muted);
       }
 
@@ -3536,12 +3962,14 @@
         box-shadow: none;
         padding: 4px 9px;
         border-radius: 6px;
+        white-space: nowrap;
+        flex-shrink: 0;
       }
 
       .mobile-card-title {
         font-size: 18px;
         font-weight: 800;
-        color: #F8FAFC;
+        color: var(--text-primary);
         margin-bottom: 10px;
         line-height: 1.3;
       }
@@ -3552,13 +3980,13 @@
         gap: 5px;
       }
 
-      /* Collapsible AI Match Breakdown Accordion */
+      /* Collapsible AI Match Breakdown Accordion inside Detail Sheet */
       .mobile-accordion {
         display: block !important;
-        margin: 0 14px 12px 14px;
-        background: #101216;
+        margin: 0;
+        background: var(--bg-surface-subtle);
         border: 1px solid var(--border-subtle);
-        border-radius: 10px;
+        border-radius: 12px;
         overflow: hidden;
       }
 
@@ -3592,8 +4020,8 @@
         font-family: var(--font-mono);
         font-size: 9.5px;
         font-weight: 700;
-        background: rgba(16, 185, 129, 0.15);
-        color: #34D399;
+        background: var(--emerald-bg);
+        color: var(--positive-text);
         padding: 2px 6px;
         border-radius: 4px;
       }
@@ -3610,7 +4038,7 @@
       .accordion-content {
         display: none;
         padding: 0 14px 14px 14px;
-        border-top: 1px solid rgba(255, 255, 255, 0.04);
+        border-top: 1px solid var(--border-subtle);
       }
 
       .mobile-accordion.accordion-open .accordion-content {
@@ -3618,65 +4046,76 @@
       }
 
       .accordion-summary {
-        font-size: 12.5px;
+        font-size: 13px;
         color: var(--text-secondary);
         line-height: 1.55;
         margin: 10px 0 14px 0;
       }
 
-      /* Horizontally Scrolling Document Hub Chips */
+      /* Document Hub Grid inside Detail Sheet */
       .mobile-docs-row {
-        display: flex !important;
-        gap: 8px;
-        padding: 0 14px 14px 14px;
-        overflow-x: auto;
-        scrollbar-width: none;
-      }
-
-      .mobile-docs-row::-webkit-scrollbar {
-        display: none;
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+        padding: 0;
+        overflow: visible;
       }
 
       .mobile-doc-chip {
-        background: #14171F;
+        background: var(--bg-surface-subtle);
         border: 1px solid var(--border-subtle);
-        border-radius: 8px;
-        padding: 8px 12px;
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        font-size: 11.5px;
+        border-radius: 10px;
+        padding: 8px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 5px;
+        font-size: 11px;
         font-weight: 600;
         color: var(--text-main);
-        white-space: nowrap;
+        white-space: normal;
+        line-height: 1.25;
         cursor: pointer;
-        min-height: 44px;
+        min-height: 54px;
+        min-width: 0;
+      }
+
+      .mobile-doc-chip .icon {
+        width: 15px;
+        height: 15px;
         flex-shrink: 0;
       }
 
-      /* Sticky Bottom Action Dock */
+      .mobile-doc-chip span {
+        overflow-wrap: anywhere;
+      }
+
+      .mobile-outreach-box {
+        background: var(--bg-surface-subtle);
+        border: 1px solid var(--border-subtle);
+        border-radius: 12px;
+        padding: 12px;
+      }
+
+      /* Sticky Action Dock inside Detail Sheet */
       .mobile-bottom-dock {
         display: flex !important;
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        z-index: 100;
-        background: rgba(11, 12, 14, 0.95);
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
+        position: static;
+        flex-shrink: 0;
+        background: var(--bg-card);
         border-top: 1px solid var(--border-subtle);
         padding: 10px 14px max(10px, env(safe-area-inset-bottom, 10px)) 14px;
-        gap: 10px;
+        gap: 8px;
         align-items: center;
       }
 
       .btn-dock-icon {
-        width: 48px;
-        height: 48px;
+        width: 46px;
+        height: 46px;
         min-height: 44px;
         border-radius: 10px;
-        background: #14171F;
+        background: var(--bg-surface-subtle);
         border: 1px solid var(--border-subtle);
         color: var(--text-main);
         display: flex;
@@ -3686,11 +4125,17 @@
         flex-shrink: 0;
       }
 
+      .btn-dock-icon.saved {
+        background: var(--indigo-bg);
+        border-color: var(--indigo-border);
+        color: var(--accent-indigo);
+      }
+
       .btn-dock-apply {
         flex: 1;
-        height: 48px;
+        height: 46px;
         min-height: 44px;
-        border-radius: 8px;
+        border-radius: 10px;
         background: var(--accent-indigo, #4F46E5);
         border: 1px solid rgba(255, 255, 255, 0.15);
         box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
@@ -3717,141 +4162,76 @@
         font-family: var(--font-mono);
       }
 
-      /* Compact horizontal filters and 44px touch targets for every mobile
-         and tablet width, including landscape phones wider than 600px. */
-      .feed-header .filter-selects {
+      /* Mobile Filter Bottom Sheet */
+      .mobile-filter-sheet-backdrop {
+        display: flex !important;
+        position: fixed;
+        inset: 0;
+        z-index: 1600;
+        background: rgba(15, 23, 42, 0.48);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        align-items: flex-end;
+        justify-content: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s ease;
+      }
+
+      .mobile-filter-sheet-backdrop.open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .mobile-filter-sheet {
+        width: 100%;
+        max-width: 560px;
+        max-height: 86dvh;
+        background: var(--bg-card);
+        border-top: 1px solid var(--border-subtle);
+        border-radius: 20px 20px 0 0;
+        box-shadow: 0 -16px 40px rgba(15, 23, 42, 0.22);
         display: flex;
-        overflow-x: auto;
-        gap: 6px;
-        margin-top: 6px;
-        scrollbar-width: none;
+        flex-direction: column;
+        transform: translateY(100%);
+        transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+        overflow: hidden;
       }
 
-      .feed-header .filter-selects::-webkit-scrollbar {
-        display: none;
+      .mobile-filter-sheet-backdrop.open .mobile-filter-sheet {
+        transform: translateY(0);
       }
 
-      .feed-header .select-filter {
-        flex: 0 0 auto;
-        width: auto;
-        min-width: 132px;
-        min-height: 44px;
-        font-size: 13px;
+      .mobile-filter-sheet-body {
+        padding: 12px 16px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
       }
 
-      .btn-applied,
-      .btn-apply-link,
-      .btn-kit {
-        min-height: 44px;
-        padding: 10px 12px;
-        font-size: 13px;
-        white-space: nowrap;
+      .mobile-filter-field label {
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        color: var(--text-muted);
+        margin-bottom: 5px;
+      }
+
+      .mobile-filter-sheet-footer {
+        display: flex;
+        gap: 8px;
+        padding: 10px 16px max(12px, env(safe-area-inset-bottom, 12px)) 16px;
+        border-top: 1px solid var(--border-subtle);
+        background: var(--bg-card);
       }
     }
 
-    /* Strict Mobile Touch Targets Compliance (max-width: 600px) */
+    /* Strict Mobile Touch Targets & Bottom-Sheet Modals (max-width: 600px) */
     @media (max-width: 600px) {
-
-      /* Keep the sticky header inside the viewport on 360-390px phones. */
-      .mobile-top-bar {
-        padding-left: 10px;
-        padding-right: 10px;
-        gap: 8px;
-      }
-
-      .mobile-brand {
-        gap: 8px;
-        min-width: 0;
-      }
-
-      .mobile-brand-title {
-        font-size: 13px;
-        max-width: clamp(96px, 28vw, 128px);
-        overflow: hidden;
-        text-overflow: ellipsis;
-        white-space: nowrap;
-      }
-
-      .mobile-top-actions {
-        gap: 6px;
-      }
-
-      .mobile-top-actions>.btn-actions {
-        width: 44px;
-        height: 44px;
-        min-width: 44px;
-        padding: 0;
-        justify-content: center;
-      }
-
-      .mobile-top-actions>.btn-actions:nth-child(n+4):not(#mobile-more-btn) {
-        display: none;
-      }
-
-      #mobile-more-btn {
-        display: inline-flex !important;
-      }
-
-      /* One horizontal row of real selects instead of three stacked rows;
-         the quick capsules above already cover the common filters. */
-      .feed-header .filter-selects {
-        display: flex;
-        overflow-x: auto;
-        gap: 6px;
-        margin-top: 6px;
-        scrollbar-width: none;
-      }
-
-      .feed-header .filter-selects::-webkit-scrollbar {
-        display: none;
-      }
-
-      .feed-header .select-filter {
-        flex: 0 0 auto;
-        width: auto;
-        min-width: 132px;
-        min-height: 44px;
-        font-size: 13px;
-      }
-
-      .btn-applied,
-      .btn-apply-link,
-      .btn-kit {
-        min-height: 44px;
-        padding: 10px 12px;
-        font-size: 13px;
-        white-space: nowrap;
-      }
-
-      /* All three document chips stay visible in one compact grid row;
-         the old horizontal scroller hid the outreach action offscreen. */
-      .mobile-docs-row {
-        display: grid !important;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 6px;
-        padding: 0 14px 10px 14px;
-        overflow: visible;
-      }
-
-      .mobile-doc-chip {
-        min-width: 0;
-        white-space: normal;
-        line-height: 1.2;
-        gap: 4px;
-        padding: 6px 8px;
-        font-size: 10.5px;
-      }
-
-      .mobile-doc-chip .icon {
-        width: 14px;
-        height: 14px;
-        flex-shrink: 0;
-      }
-
-      .mobile-doc-chip span {
-        overflow-wrap: anywhere;
-      }
-
       .container {
         padding: 10px;
       }
@@ -3873,29 +4253,66 @@
       }
 
       .btn-applied,
-      .btn-apply-link {
-        flex: 1;
-        justify-content: center;
-        text-align: center;
-        padding: 10px 14px;
-        font-size: 13px;
-        min-height: 44px;
-        display: inline-flex;
-        align-items: center;
-        white-space: nowrap;
-      }
-
+      .btn-apply-link,
       .btn-kit {
-        justify-content: center;
-        padding: 10px 12px;
-        font-size: 13px;
         min-height: 44px;
-        white-space: nowrap;
       }
 
-      .btn-dock-icon,
-      .btn-dock-apply {
+      /* Native-style Bottom Sheet Modals on Phones */
+      .modal-backdrop {
+        align-items: flex-end;
+        padding: 0;
+      }
+
+      .modal-card {
+        max-width: 100% !important;
+        width: 100%;
+        max-height: 92dvh;
+        border-radius: 20px 20px 0 0;
+        border-bottom: none;
+        padding: 16px 14px max(16px, env(safe-area-inset-bottom, 16px)) 14px;
+        overscroll-behavior: contain;
+      }
+
+      #modal-apply-kit .modal-card>div:last-child {
+        flex-direction: column;
+        align-items: stretch !important;
+      }
+
+      #modal-apply-kit #kit-launch-btn {
+        width: 100%;
         min-height: 44px;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .mobile-top-bar {
+        padding-left: 10px;
+        padding-right: 10px;
+        gap: 6px;
+      }
+
+      .mobile-brand {
+        gap: 6px;
+      }
+
+      .brand-glyph-sm {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        min-height: 36px;
+        flex: 0 0 36px;
+        font-size: 11px;
+      }
+
+      .mobile-brand-title {
+        font-size: 12.5px;
+        letter-spacing: -0.3px;
+      }
+
+      .mobile-top-actions {
+        gap: 4px;
       }
     }
 
@@ -3951,7 +4368,14 @@
     body.force-desktop .mobile-active-card,
     body.force-desktop .mobile-accordion,
     body.force-desktop .mobile-docs-row,
-    body.force-desktop .mobile-bottom-dock {
+    body.force-desktop .mobile-bottom-dock,
+    body.force-desktop .mobile-bottom-nav,
+    body.force-desktop .mobile-detail-backdrop,
+    body.force-desktop .mobile-filter-sheet-backdrop,
+    body.force-desktop .mobile-filter-btn,
+    body.force-desktop .mobile-search-clear,
+    body.force-desktop .mobile-feed-load-more,
+    body.force-desktop .mobile-subview-host {
       display: none !important;
     }
 
@@ -3969,7 +4393,7 @@
       height: auto !important;
       min-height: 100vh !important;
       overflow: visible !important;
-      padding-bottom: calc(76px + env(safe-area-inset-bottom, 12px)) !important;
+      padding-bottom: calc(74px + env(safe-area-inset-bottom, 12px)) !important;
     }
 
     body.force-mobile .nav-rail,
@@ -4000,6 +4424,19 @@
       display: flex !important;
     }
 
+    body.force-mobile .mobile-filter-btn {
+      display: inline-flex !important;
+    }
+
+    body.force-mobile .mobile-bottom-nav {
+      display: grid !important;
+    }
+
+    body.force-mobile .mobile-detail-backdrop,
+    body.force-mobile .mobile-filter-sheet-backdrop {
+      display: flex !important;
+    }
+
     body.force-mobile .mobile-active-card {
       display: flex !important;
     }
@@ -4009,15 +4446,15 @@
     }
 
     body.force-mobile .mobile-docs-row {
-      display: flex !important;
+      display: grid !important;
     }
 
     body.force-mobile .mobile-bottom-dock {
       display: flex !important;
     }
 
-    /* Landscape phones have very little vertical room. Drop the stacked hero,
-       accordion and document chips so the first job card is above the fold. */
+    /* Landscape phones have very little vertical room. Compact top bar,
+       capsules and bottom nav so more job cards fit above the fold. */
     @media (max-width: 1023px) and (max-height: 500px) and (orientation: landscape) {
       .mobile-top-bar {
         padding-top: max(4px, env(safe-area-inset-top, 4px));
@@ -4025,14 +4462,24 @@
       }
 
       .mobile-filter-capsules {
-        padding-top: 6px;
-        padding-bottom: 6px;
+        padding-top: 4px;
+        padding-bottom: 4px;
       }
 
-      .mobile-active-card,
-      .mobile-accordion,
-      .mobile-docs-row {
-        display: none !important;
+      .filter-capsule {
+        min-height: 36px;
+        padding: 5px 11px;
+      }
+
+      .mobile-bottom-nav {
+        padding-top: 2px;
+        padding-bottom: max(4px, env(safe-area-inset-bottom, 4px));
+      }
+
+      .mobile-nav-btn {
+        min-height: 40px;
+        flex-direction: row;
+        gap: 5px;
       }
 
       .mobile-bottom-dock {
@@ -4219,7 +4666,7 @@
     }
 
     [data-theme="light"] .mobile-doc-chip {
-      background: var(--bg-card);
+      background: var(--bg-surface-subtle);
       border-color: var(--border-subtle);
       color: var(--text-main);
     }
@@ -4231,10 +4678,13 @@
       box-shadow: none;
     }
 
-    /* Mobile surfaces were hardcoded to the dark palette. Re-map them so
-       Daylight mode stays light-on-light and keeps AA text contrast. */
+    /* Mobile surfaces in Daylight mode keep high AA contrast */
     [data-theme="light"] .mobile-top-bar {
       background: rgba(248, 250, 252, 0.94);
+    }
+
+    [data-theme="light"] .mobile-bottom-nav {
+      background: rgba(248, 250, 252, 0.96);
     }
 
     [data-theme="light"] .mobile-brand-title {
@@ -4274,7 +4724,7 @@
     }
 
     [data-theme="light"] .mobile-accordion {
-      background: var(--bg-card);
+      background: var(--bg-surface-subtle);
       border-color: var(--border-subtle);
     }
 
@@ -4296,7 +4746,7 @@
     }
 
     [data-theme="light"] .mobile-docs-row {
-      background: var(--bg-feed);
+      background: transparent;
     }
 
     [data-theme="light"] .mobile-bottom-dock {
@@ -4448,12 +4898,12 @@
     <div class="mobile-top-actions">
       <button class="btn-actions" id="mobile-scan-btn" onclick="triggerPipelineScan()"
         title="Scan Fresh Jobs (Early Morning Cloud &amp; Local)" aria-label="Scan Fresh Jobs"
-        style="display:inline-flex;align-items:center;gap:4px;color:var(--accent-amber,#d97706);font-weight:700;font-size:12px;padding:4px 8px;border-radius:6px;border:1px solid rgba(217,119,6,0.3);background:rgba(217,119,6,0.08);">
+        style="display:inline-flex;align-items:center;color:var(--accent-amber,#d97706);border-color:rgba(217,119,6,0.3);background:rgba(217,119,6,0.08);">
         <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
           stroke-linecap="round" stroke-linejoin="round">
           <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
         </svg>
-        <span>Scan</span>
+        <span class="mobile-scan-label">Scan</span>
       </button>
       <button class="btn-actions" id="mobile-theme-toggle-btn" onclick="toggleMobileTheme(event)" title="Toggle Theme"
         aria-label="Daylight Mode">
@@ -4473,18 +4923,6 @@
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
         </svg>
       </button>
-      <button class="btn-actions" onclick="focusSearchMobile()" title="Search Opportunities">
-        <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="11" cy="11" r="8" />
-          <line x1="21" y1="21" x2="16.65" y2="16.65" />
-        </svg>
-      </button>
-      <button class="btn-actions" onclick="openAppliedTrackerModal()" title="Applied Tracker Hub">
-        <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-          <polyline points="22 4 12 14.01 9 11.01" />
-        </svg>
-      </button>
       <button class="btn-actions" id="mobile-more-btn" onclick="toggleMobileMoreMenu(event)" title="More actions"
         aria-label="More actions" aria-expanded="false" aria-haspopup="true">
         <svg class="icon icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -4495,19 +4933,29 @@
       </button>
       <div class="mobile-more-menu" id="mobile-more-menu" role="menu" aria-label="More mobile actions">
         <button type="button" role="menuitem" onclick="triggerPipelineScan(); closeMobileMoreMenu();"
-          style="font-weight:700;color:var(--accent-amber,#d97706);">Scan Jobs Now (Cloud &amp; Local)</button>
-        <button type="button" role="menuitem" onclick="openBookmarkletGuide(); closeMobileMoreMenu();">Auto-Fill
-          Tool</button>
-        <button type="button" role="menuitem" onclick="openWhatsAppGuide(); closeMobileMoreMenu();">Phone
-          Alerts</button>
-        <button type="button" role="menuitem" onclick="openProfileSettings(); closeMobileMoreMenu();">Settings &amp;
-          Profile</button>
+          style="font-weight:700;color:var(--accent-amber,#d97706);">
+          <span>Scan Jobs Now</span>
+        </button>
+        <button type="button" role="menuitem" onclick="openAppliedTrackerModal(); closeMobileMoreMenu();">
+          <span>Applied Jobs Hub</span>
+          <span class="tag tag-applied" id="mobile-menu-applied-count">0</span>
+        </button>
+        <button type="button" role="menuitem" onclick="openBookmarkletGuide(); closeMobileMoreMenu();">
+          <span>Auto-Fill Tool</span>
+        </button>
+        <button type="button" role="menuitem" onclick="openWhatsAppGuide(); closeMobileMoreMenu();">
+          <span>Phone Alerts</span>
+        </button>
+        <button type="button" role="menuitem" onclick="openProfileSettings(); closeMobileMoreMenu();">
+          <span>Settings &amp; Profile</span>
+        </button>
       </div>
     </div>
   </div>
 
   <!-- Mobile Horizontal Filter Capsules -->
-  <div class="mobile-filter-capsules" role="region" aria-label="Quick mobile filter capsules">
+  <div class="mobile-filter-capsules" id="mobile-filter-capsules" role="region"
+    aria-label="Quick mobile filter capsules">
     <button class="filter-capsule active" id="mobile-capsule-all" onclick="setQuickChip('all')">All (LI &amp; Naukri)
       (<span id="capsule-count-all">0</span>)</button>
     <button class="filter-capsule" id="mobile-capsule-fresh" onclick="setQuickChip('fresh')">Fresh 24h (<span
@@ -4517,95 +4965,7 @@
         id="capsule-count-rec">10</span>)</button>
     <button class="filter-capsule" id="mobile-capsule-applied" onclick="setQuickChip('applied')">Applied (<span
         id="capsule-count-applied">1</span>)</button>
-  </div>
-
-  <!-- Mobile Active Job Card Stack (100% width) -->
-  <div class="mobile-active-card" id="mobile-active-card" role="region" aria-label="Active Job Overview">
-    <div class="mobile-card-top">
-      <div class="company-badge-row">
-        <div class="company-glyph" id="mob-company-glyph">C</div>
-        <div>
-          <div class="mobile-company-name" id="mob-company">Capgemini</div>
-          <div class="mobile-location" id="mob-loc">Navi Mumbai, India</div>
-        </div>
-      </div>
-      <div class="match-badge-emerald" id="mob-score">8.8 Match</div>
-    </div>
-    <h2 class="mobile-card-title" id="mob-title">Python Gen AI Engineer</h2>
-    <div class="mobile-card-pills" id="mob-pills">
-      <span class="tag tag-workplace tag-wp-onsite">Onsite</span>
-      <span class="tag tag-family">AI CORE</span>
-      <span class="tag tag-family">GENAI_AGENTIC</span>
-      <span class="tag tag-source tag-src-lever">Lever / LinkedIn</span>
-    </div>
-  </div>
-
-  <!-- Mobile Collapsible AI Match Breakdown Accordion -->
-  <div class="mobile-accordion" id="mobile-accordion" role="region" aria-label="AI Match Breakdown Accordion">
-    <button class="accordion-trigger" onclick="toggleMobileAccordion()" aria-expanded="false" id="mobile-accordion-btn">
-      <div class="accordion-left">
-        <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z" />
-        </svg>
-        <span class="accordion-title">AI MATCH BREAKDOWN</span>
-        <span class="badge-mini" id="mob-acc-badge">8.8 EXCELLENT</span>
-      </div>
-      <svg class="icon accordion-chevron" id="mob-acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        stroke-width="2">
-        <polyline points="6 9 12 15 18 9" />
-      </svg>
-    </button>
-    <div class="accordion-content" id="mobile-accordion-content">
-      <p class="accordion-summary" id="mob-summary">
-        Outstanding match for Python and Generative AI engineer in Navi Mumbai with direct alignment on AI agent
-        workflows. Strong junior-plus technical suitability with Python, LangChain, and LLM orchestration.
-      </p>
-      <div class="breakdown-pills-list">
-        <div class="pill-bar-row">
-          <div class="pill-bar-label"><span>AI Agent Workflows</span><span class="mono">95%</span></div>
-          <div class="pill-bar-track">
-            <div class="pill-bar-fill emerald" style="width: 95%;"></div>
-          </div>
-        </div>
-        <div class="pill-bar-row">
-          <div class="pill-bar-label"><span>Python &amp; GenAI</span><span class="mono">92%</span></div>
-          <div class="pill-bar-track">
-            <div class="pill-bar-fill emerald" style="width: 92%;"></div>
-          </div>
-        </div>
-        <div class="pill-bar-row">
-          <div class="pill-bar-label"><span>Location (Navi Mumbai)</span><span class="mono">92%</span></div>
-          <div class="pill-bar-track">
-            <div class="pill-bar-fill indigo" style="width: 92%;"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mobile Horizontally Scrolling Document Hub Chips -->
-  <div class="mobile-docs-row" id="mobile-docs-row" role="region" aria-label="Application documents">
-    <div class="mobile-doc-chip" onclick="previewResume()">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2">
-        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-        <polyline points="14 2 14 8 20 8" />
-      </svg>
-      <span>Tailored Resume_v2.pdf</span>
-    </div>
-    <div class="mobile-doc-chip" onclick="previewCoverLetter()">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#C084FC" stroke-width="2">
-        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-      </svg>
-      <span>Cover_Letter_Draft.docx</span>
-    </div>
-    <div class="mobile-doc-chip" onclick="copyOutreachNote()">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2">
-        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-      </svg>
-      <span>Suggested Outreach Message</span>
-    </div>
+    <button class="filter-capsule" id="mobile-capsule-remote" onclick="setQuickChip('remote')">Remote</button>
   </div>
 
   <!-- MAIN 3-PANE COMMAND CENTER WORKSPACE -->
@@ -4706,9 +5066,25 @@
               <circle cx="11" cy="11" r="8" />
               <line x1="21" y1="21" x2="16.65" y2="16.65" />
             </svg>
-            <input type="text" id="search-input" placeholder="Search opportunities... (⌘K)" oninput="renderJobs()" />
+            <input type="text" id="search-input" placeholder="Search role, company, skill..."
+              oninput="onSearchInputChanged()" />
+            <button type="button" class="mobile-search-clear" id="mobile-search-clear" onclick="clearSearchInput()"
+              aria-label="Clear search">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
             <span class="hotkey-badge">⌘K</span>
           </div>
+          <button type="button" class="mobile-filter-btn" id="mobile-filter-sheet-btn" onclick="openMobileFilterSheet()"
+            aria-label="Open filters">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+            </svg>
+            <span>Filters</span>
+            <span class="mobile-filter-badge" id="mobile-filter-badge">0</span>
+          </button>
           <button id="btn-scan-pipeline" class="btn-scan-pipeline" onclick="triggerPipelineScan()"
             title="Scan for fresh jobs across Naukri, LinkedIn, ATS & Remote sources">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -5475,29 +5851,296 @@
 
   </div>
 
-  <!-- Sticky Bottom Action Dock (Mobile Viewport) -->
-  <nav class="mobile-bottom-dock" aria-label="Mobile bottom triage actions">
-    <button class="btn-dock-icon" onclick="skipCurrentJob()" title="Skip (←)" aria-label="Skip to next job">
-      <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <polyline points="15 18 9 12 15 6" />
-      </svg>
-    </button>
-    <button class="btn-dock-icon" onclick="saveCurrentJobToPipeline()" title="Save (↓)"
-      aria-label="Save job to pipeline">
-      <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
-      </svg>
-    </button>
-    <button class="btn-dock-apply" onclick="applyCurrentJob()" aria-label="Auto-Fill and apply to job">
-      <div class="dock-apply-title">
-        <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-        </svg>
-        <span>Auto-Fill &amp; Apply</span>
+  <!-- Mobile Subview Host (Applied / Sources / Stats Tabs on Phone) -->
+  <section class="mobile-subview-host" id="mobile-subview-host" aria-label="Mobile Secondary Views">
+    <div id="mobile-panel-applied" style="display:none;">
+      <div class="mobile-applied-header-bar">
+        <div>
+          <div style="font-size:15px;font-weight:800;color:var(--text-primary);">Applied Jobs</div>
+          <div style="font-size:11.5px;color:var(--text-muted);" id="mobile-applied-subcount">0 applications tracked
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="btn-applied-export" onclick="exportAppliedJobsCsv()"
+            style="min-height:38px;padding:6px 10px;">Export CSV</button>
+          <button type="button" class="btn-applied-export" onclick="copyAppliedJobLinks()"
+            style="min-height:38px;padding:6px 10px;">Copy Links</button>
+        </div>
       </div>
-      <span class="dock-apply-sub" id="mob-dock-sub">Apply on Lever &#x2197;</span>
+      <div class="mobile-applied-list" id="mobile-applied-list"></div>
+    </div>
+    <div id="mobile-tab-mount"></div>
+  </section>
+
+  <!-- Mobile Persistent Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <button type="button" class="mobile-nav-btn active" id="mob-nav-tracker" onclick="switchNav('tracker')">
+      <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+      </svg>
+      <span>Jobs</span>
+      <span class="mobile-nav-badge" id="mob-nav-badge-jobs">0</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" id="mob-nav-applied" onclick="switchNav('applied')">
+      <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+        <polyline points="22 4 12 14.01 9 11.01" />
+      </svg>
+      <span>Applied</span>
+      <span class="mobile-nav-badge" id="mob-nav-badge-applied">0</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" id="mob-nav-sources" onclick="switchNav('sources')">
+      <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      </svg>
+      <span>Sources</span>
+      <span class="mobile-nav-badge" id="mob-nav-badge-sources">87</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" id="mob-nav-analysis" onclick="switchNav('analysis')">
+      <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="20" x2="18" y2="10" />
+        <line x1="12" y1="20" x2="12" y2="4" />
+        <line x1="6" y1="20" x2="6" y2="14" />
+      </svg>
+      <span>Stats</span>
     </button>
   </nav>
+
+  <!-- Slide-Up Mobile Job Detail Sheet -->
+  <div class="mobile-detail-backdrop" id="mobile-detail-backdrop"
+    onclick="if(event.target===this)closeMobileDetailSheet()">
+    <div class="mobile-detail-sheet" id="mobile-detail-sheet" role="dialog" aria-modal="true"
+      aria-labelledby="mob-title">
+      <div class="sheet-handle-bar"><span class="sheet-handle-pill"></span></div>
+      <div class="sheet-top-header">
+        <span class="sheet-position-label" id="mob-sheet-position">Role 1 of 1</span>
+        <button type="button" class="modal-close-btn" onclick="closeMobileDetailSheet()"
+          aria-label="Close role details">
+          <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mobile-detail-body">
+        <!-- Mobile Active Job Card Stack -->
+        <div class="mobile-active-card" id="mobile-active-card" role="region" aria-label="Active Job Overview">
+          <div class="mobile-card-top">
+            <div class="company-badge-row">
+              <div class="company-glyph" id="mob-company-glyph">C</div>
+              <div>
+                <div class="mobile-company-name" id="mob-company">Capgemini</div>
+                <div class="mobile-location" id="mob-loc">Navi Mumbai, India</div>
+              </div>
+            </div>
+            <div class="match-badge-emerald" id="mob-score">8.8 Match</div>
+          </div>
+          <h2 class="mobile-card-title" id="mob-title">Python Gen AI Engineer</h2>
+          <div class="mobile-card-pills" id="mob-pills">
+            <span class="tag tag-workplace tag-wp-onsite">Onsite</span>
+            <span class="tag tag-family">AI CORE</span>
+            <span class="tag tag-family">GENAI_AGENTIC</span>
+            <span class="tag tag-source tag-src-lever">Lever / LinkedIn</span>
+          </div>
+        </div>
+
+        <!-- Mobile Collapsible AI Match Breakdown Accordion -->
+        <div class="mobile-accordion accordion-open" id="mobile-accordion" role="region"
+          aria-label="AI Match Breakdown Accordion">
+          <button class="accordion-trigger" onclick="toggleMobileAccordion()" aria-expanded="true"
+            id="mobile-accordion-btn">
+            <div class="accordion-left">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z" />
+              </svg>
+              <span class="accordion-title">AI MATCH BREAKDOWN</span>
+              <span class="badge-mini" id="mob-acc-badge">8.8 EXCELLENT</span>
+            </div>
+            <svg class="icon accordion-chevron" id="mob-acc-chevron" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+          <div class="accordion-content" id="mobile-accordion-content">
+            <p class="accordion-summary" id="mob-summary">
+              Outstanding match for Python and Generative AI engineer in Navi Mumbai with direct alignment on AI agent
+              workflows. Strong junior-plus technical suitability with Python, LangChain, and LLM orchestration.
+            </p>
+            <div class="breakdown-pills-list">
+              <div class="pill-bar-row">
+                <div class="pill-bar-label"><span id="mob-pill-title-1">AI Agent Workflows</span><span class="mono"
+                    id="mob-pill-val-1">95%</span></div>
+                <div class="pill-bar-track">
+                  <div class="pill-bar-fill emerald" id="mob-pill-bar-1" style="width: 95%;"></div>
+                </div>
+              </div>
+              <div class="pill-bar-row">
+                <div class="pill-bar-label"><span id="mob-pill-title-2">Python &amp; GenAI</span><span class="mono"
+                    id="mob-pill-val-2">92%</span></div>
+                <div class="pill-bar-track">
+                  <div class="pill-bar-fill emerald" id="mob-pill-bar-2" style="width: 92%;"></div>
+                </div>
+              </div>
+              <div class="pill-bar-row">
+                <div class="pill-bar-label"><span id="mob-pill-title-3">Location &amp; Workplace</span><span
+                    class="mono" id="mob-pill-val-3">92%</span></div>
+                <div class="pill-bar-track">
+                  <div class="pill-bar-fill indigo" id="mob-pill-bar-3" style="width: 92%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Document Hub Chips -->
+        <div class="mobile-docs-row" id="mobile-docs-row" role="region" aria-label="Application documents">
+          <div class="mobile-doc-chip" onclick="previewResume()">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+            </svg>
+            <span>Tailored Resume_v2.pdf</span>
+          </div>
+          <div class="mobile-doc-chip" onclick="previewCoverLetter()">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#C084FC" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <span>Cover_Letter_Draft.docx</span>
+          </div>
+          <div class="mobile-doc-chip" onclick="copyOutreachNote()">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            <span>Suggested Outreach Message</span>
+          </div>
+        </div>
+
+        <!-- Mobile Outreach Hook Preview -->
+        <div class="mobile-outreach-box">
+          <div class="outreach-header">
+            <span class="outreach-label">RECRUITER OUTREACH HOOK</span>
+            <button type="button" class="btn-copy-mini" onclick="copyOutreachNote()">Copy Note</button>
+          </div>
+          <p class="outreach-text" id="mob-outreach-text"></p>
+        </div>
+      </div>
+
+      <!-- Sticky Bottom Action Dock inside Detail Sheet -->
+      <nav class="mobile-bottom-dock" aria-label="Mobile bottom triage actions">
+        <button class="btn-dock-icon" onclick="skipCurrentJob()" title="Skip (←)" aria-label="Skip to next job">
+          <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <button class="btn-dock-icon" id="mob-dock-save-btn" onclick="saveCurrentJobToPipeline()" title="Save (↓)"
+          aria-label="Save job to pipeline">
+          <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+          </svg>
+        </button>
+        <button class="btn-dock-icon" onclick="openApplyKit(state.activeJobId)" title="Open Application Kit"
+          aria-label="Open Application Kit">
+          <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+          </svg>
+        </button>
+        <button class="btn-dock-apply" onclick="applyCurrentJob()" aria-label="Auto-Fill and apply to job">
+          <div class="dock-apply-title">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+            <span id="mob-dock-apply-title">Auto-Fill &amp; Apply</span>
+          </div>
+          <span class="dock-apply-sub" id="mob-dock-sub">Apply on Lever &#x2197;</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Mobile Filter Bottom Sheet -->
+  <div class="mobile-filter-sheet-backdrop" id="mobile-filter-sheet-backdrop"
+    onclick="if(event.target===this)closeMobileFilterSheet()">
+    <div class="mobile-filter-sheet" role="dialog" aria-modal="true" aria-label="Filter Opportunities">
+      <div class="sheet-handle-bar"><span class="sheet-handle-pill"></span></div>
+      <div class="sheet-top-header">
+        <span style="font-size:15px;font-weight:800;color:var(--text-primary);">Filter Opportunities</span>
+        <button type="button" class="modal-close-btn" onclick="closeMobileFilterSheet()" aria-label="Close filters">
+          <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-filter-sheet-body">
+        <div class="mobile-filter-field">
+          <label for="mob-sheet-score">Compatibility Score</label>
+          <select class="select-filter" id="mob-sheet-score"
+            onchange="applyMobileFilterProxy('filter-score', this.value)">
+            <option value="all">Score: Any</option>
+            <option value="8">High Fit (8.0+)</option>
+            <option value="6">Recommended (6.0+)</option>
+            <option value="4">Plausible (4.0+)</option>
+          </select>
+        </div>
+        <div class="mobile-filter-field">
+          <label for="mob-sheet-status">Pool &amp; Status</label>
+          <select class="select-filter" id="mob-sheet-status"
+            onchange="applyMobileFilterProxy('filter-status', this.value)">
+            <option value="ln_all">All (LinkedIn &amp; Naukri)</option>
+            <option value="fresh">Fresh (Last 24h)</option>
+            <option value="all">All Platforms (Tracked)</option>
+            <option value="unapplied">Not Applied</option>
+            <option value="applied">Applied</option>
+          </select>
+        </div>
+        <div class="mobile-filter-field">
+          <label for="mob-sheet-family">Role Family</label>
+          <select class="select-filter" id="mob-sheet-family"
+            onchange="applyMobileFilterProxy('filter-family', this.value)">
+            <option value="all">Family: All</option>
+            <option value="DATA">Data Analyst / BI</option>
+            <option value="AI_CORE">AI / ML Engineer</option>
+            <option value="GENAI_AGENTIC">GenAI / Agentic</option>
+            <option value="SOFTWARE">Software / Python</option>
+          </select>
+        </div>
+        <div class="mobile-filter-field">
+          <label for="mob-sheet-workplace">Workplace Type</label>
+          <select class="select-filter" id="mob-sheet-workplace"
+            onchange="applyMobileFilterProxy('filter-workplace', this.value)">
+            <option value="all">Workplace: All</option>
+            <option value="remote">Remote</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="onsite">Onsite</option>
+            <option value="other">Other / Unspecified</option>
+          </select>
+        </div>
+        <div class="mobile-filter-field">
+          <label for="mob-sheet-platform">Platform Source</label>
+          <select class="select-filter" id="mob-sheet-platform"
+            onchange="applyMobileFilterProxy('filter-platform', this.value)">
+            <option value="all">Platform: All</option>
+          </select>
+        </div>
+      </div>
+      <div class="mobile-filter-sheet-footer">
+        <button type="button" class="btn-applied" onclick="resetMobileFilters()"
+          style="flex:0 0 auto;padding:10px 14px;">Reset</button>
+        <button type="button" class="btn-apply-link" id="mob-sheet-apply-btn" onclick="closeMobileFilterSheet()"
+          style="flex:1;">Show Jobs</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Modal 1: Auto-Fill Application Kit Modal -->
   <div class="modal-backdrop" id="modal-apply-kit" onclick="if(event.target===this)closeApplyKit()">
@@ -6879,7 +7522,8 @@
       activeJobId: 'linkedin:4480510917', // Default to Capgemini Python Gen AI Engineer
       savedPipeline: {},
       currentNav: 'tracker',
-      visibleJobs: []
+      visibleJobs: [],
+      mobileLimit: 25
     };
 
     // Load saved pipeline from localStorage
@@ -6992,7 +7636,7 @@
       const applyText = document.getElementById('deck-apply-text');
       if (applyText) applyText.innerText = job.applied ? 'Applied (Re-Apply)' : 'Auto-Fill & Apply';
 
-      // 5. Mobile Active Card Stack Updates
+      // 5. Mobile Detail Sheet Updates
       const mobTitle = document.getElementById('mob-title');
       const mobComp = document.getElementById('mob-company');
       const mobLoc = document.getElementById('mob-loc');
@@ -7001,6 +7645,10 @@
       const mobSummary = document.getElementById('mob-summary');
       const mobAccBadge = document.getElementById('mob-acc-badge');
       const mobDockSub = document.getElementById('mob-dock-sub');
+      const mobOutreachText = document.getElementById('mob-outreach-text');
+      const mobDockApplyTitle = document.getElementById('mob-dock-apply-title');
+      const mobSaveBtn = document.getElementById('mob-dock-save-btn');
+      const mobSheetPos = document.getElementById('mob-sheet-position');
 
       if (mobTitle) mobTitle.innerText = job.title || 'Untitled';
       if (mobComp) mobComp.innerText = job.company || 'Unknown';
@@ -7008,8 +7656,37 @@
       if (mobScore) mobScore.innerText = `${score.toFixed(1)} Match`;
       if (mobGlyph) mobGlyph.innerText = (job.company || 'C').charAt(0).toUpperCase();
       if (mobSummary) mobSummary.innerText = job.reason || 'Outstanding match for candidate profile.';
-      if (mobAccBadge) mobAccBadge.innerText = `${score.toFixed(1)} ${score >= 8.0 ? 'EXCELLENT' : 'RECOMMENDED'}`;
+      if (mobAccBadge) mobAccBadge.innerText = `${score.toFixed(1)} ${score >= 8.0 ? 'EXCELLENT' : (score >= 6.0 ? 'RECOMMENDED' : 'PLAUSIBLE')}`;
       if (mobDockSub) mobDockSub.innerText = `Apply on ${platLabel} ↗`;
+      if (mobDockApplyTitle) mobDockApplyTitle.innerText = job.applied ? 'Applied (Re-Apply)' : 'Auto-Fill & Apply';
+      if (mobSaveBtn) mobSaveBtn.classList.toggle('saved', isSaved);
+      if (mobOutreachText && outreachText) mobOutreachText.innerText = outreachText.innerText;
+
+      const mp1 = document.getElementById('mob-pill-bar-1');
+      const mp1Val = document.getElementById('mob-pill-val-1');
+      const mp1Title = document.getElementById('mob-pill-title-1');
+      const mp2 = document.getElementById('mob-pill-bar-2');
+      const mp2Val = document.getElementById('mob-pill-val-2');
+      const mp2Title = document.getElementById('mob-pill-title-2');
+      const mp3 = document.getElementById('mob-pill-bar-3');
+      const mp3Val = document.getElementById('mob-pill-val-3');
+      const mp3Title = document.getElementById('mob-pill-title-3');
+      if (mp1 && mp1Val) { mp1.style.width = val1 + '%'; mp1Val.innerText = val1 + '%'; }
+      if (mp1Title) mp1Title.innerText = 'AI Agent Workflows';
+      if (mp2 && mp2Val) { mp2.style.width = val2 + '%'; mp2Val.innerText = val2 + '%'; }
+      if (mp2Title) mp2Title.innerText = 'Python & GenAI';
+      if (mp3 && mp3Val) { mp3.style.width = val3 + '%'; mp3Val.innerText = val3 + '%'; }
+      if (mp3Title) mp3Title.innerText = 'Location & Workplace';
+
+      if (mobSheetPos && state.visibleJobs && state.visibleJobs.length) {
+        const idx = state.visibleJobs.findIndex(j => j.job_id === job.job_id);
+        mobSheetPos.innerText = idx >= 0
+          ? `Role ${idx + 1} of ${state.visibleJobs.length}`
+          : `${state.visibleJobs.length} Roles`;
+      }
+
+      const mobBody = document.querySelector('.mobile-detail-body');
+      if (mobBody) mobBody.scrollTop = 0;
 
       const mobPills = document.getElementById('mob-pills');
       if (mobPills) {
@@ -7022,26 +7699,44 @@
       }
     }
 
-    function selectJob(jobId, notify = true) {
+    function isMobileViewport() {
+      return (window.matchMedia('(max-width: 1023px)').matches || document.body.classList.contains('force-mobile'))
+        && !document.body.classList.contains('force-desktop');
+    }
+
+    function openMobileDetailSheet() {
+      const backdrop = document.getElementById('mobile-detail-backdrop');
+      if (!backdrop) return;
+      backdrop.classList.add('open');
+      document.body.classList.add('mobile-sheet-open');
+    }
+
+    function closeMobileDetailSheet() {
+      const backdrop = document.getElementById('mobile-detail-backdrop');
+      if (!backdrop) return;
+      backdrop.classList.remove('open');
+      document.body.classList.remove('mobile-sheet-open');
+    }
+
+    function selectJob(jobId, notify = true, openSheetOnMobile = false) {
       if (!jobId) return;
       state.activeJobId = jobId;
       const job = (appData.jobs || []).find(j => j.job_id === jobId);
       if (job) {
         renderDeck(job);
       }
-      if (isMobileHeroLayout()) {
-        // Move the selected job into the hero and out of the feed.
-        renderJobs();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      } else {
-        document.querySelectorAll('.job-card').forEach(el => {
-          if (el.id === 'card-' + jobId) {
-            el.classList.add('active');
+      document.querySelectorAll('.job-card').forEach(el => {
+        if (el.id === 'card-' + jobId) {
+          el.classList.add('active');
+          if (!isMobileViewport()) {
             el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-          } else {
-            el.classList.remove('active');
           }
-        });
+        } else {
+          el.classList.remove('active');
+        }
+      });
+      if (openSheetOnMobile && isMobileViewport()) {
+        openMobileDetailSheet();
       }
       if (notify && window.parent && window.parent !== window) {
         try {
@@ -7075,6 +7770,8 @@
       } catch (e) { }
       const saveText = document.getElementById('deck-save-text');
       if (saveText) saveText.innerText = isSaved ? 'Saved in Pipeline' : 'Save to Pipeline';
+      const mobSaveBtn = document.getElementById('mob-dock-save-btn');
+      if (mobSaveBtn) mobSaveBtn.classList.toggle('saved', isSaved);
       showToast(isSaved ? 'Saved to pipeline' : 'Removed from pipeline');
     }
 
@@ -7163,6 +7860,154 @@
       if (btn) btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     }
 
+    function onSearchInputChanged() {
+      state.mobileLimit = 25;
+      const input = document.getElementById('search-input');
+      const clearBtn = document.getElementById('mobile-search-clear');
+      if (clearBtn && input) {
+        clearBtn.classList.toggle('visible', Boolean(input.value.trim()));
+      }
+      renderJobs();
+    }
+
+    function clearSearchInput() {
+      const input = document.getElementById('search-input');
+      if (input) {
+        input.value = '';
+        input.focus();
+      }
+      onSearchInputChanged();
+    }
+
+    function openMobileFilterSheet() {
+      syncMobileFilterSheet();
+      const backdrop = document.getElementById('mobile-filter-sheet-backdrop');
+      if (backdrop) {
+        backdrop.classList.add('open');
+        document.body.classList.add('mobile-sheet-open');
+      }
+    }
+
+    function closeMobileFilterSheet() {
+      const backdrop = document.getElementById('mobile-filter-sheet-backdrop');
+      if (backdrop) {
+        backdrop.classList.remove('open');
+        document.body.classList.remove('mobile-sheet-open');
+      }
+    }
+
+    function syncMobileFilterSheet() {
+      const pairs = [
+        ['filter-score', 'mob-sheet-score'],
+        ['filter-status', 'mob-sheet-status'],
+        ['filter-family', 'mob-sheet-family'],
+        ['filter-workplace', 'mob-sheet-workplace'],
+        ['filter-platform', 'mob-sheet-platform']
+      ];
+      pairs.forEach(([srcId, dstId]) => {
+        const src = document.getElementById(srcId);
+        const dst = document.getElementById(dstId);
+        if (!src || !dst) return;
+        if (srcId === 'filter-platform') {
+          dst.innerHTML = src.innerHTML;
+        }
+        dst.value = src.value;
+      });
+      const applyBtn = document.getElementById('mob-sheet-apply-btn');
+      if (applyBtn) {
+        const n = (state.visibleJobs || []).length;
+        applyBtn.innerText = `Show ${n} Job${n === 1 ? '' : 's'}`;
+      }
+    }
+
+    function applyMobileFilterProxy(targetId, value) {
+      const el = document.getElementById(targetId);
+      if (el) {
+        el.value = value;
+      }
+      state.mobileLimit = 25;
+      syncChipAndRender();
+      syncMobileFilterSheet();
+    }
+
+    function resetMobileFilters() {
+      setQuickChip('all');
+      syncMobileFilterSheet();
+    }
+
+    function updateMobileFilterBadge() {
+      const scoreVal = (document.getElementById('filter-score') || {}).value || 'all';
+      const statusVal = (document.getElementById('filter-status') || {}).value || 'ln_all';
+      const familyVal = (document.getElementById('filter-family') || {}).value || 'all';
+      const wpVal = (document.getElementById('filter-workplace') || {}).value || 'all';
+      const platVal = (document.getElementById('filter-platform') || {}).value || 'all';
+
+      let count = 0;
+      if (scoreVal !== 'all') count++;
+      if (statusVal !== 'ln_all') count++;
+      if (familyVal !== 'all') count++;
+      if (wpVal !== 'all') count++;
+      if (platVal !== 'all') count++;
+
+      const btn = document.getElementById('mobile-filter-sheet-btn');
+      const badge = document.getElementById('mobile-filter-badge');
+      if (btn) btn.classList.toggle('has-filters', count > 0);
+      if (badge) badge.innerText = String(count);
+    }
+
+    function loadMoreMobileJobs(showAll = false) {
+      const total = (state.visibleJobs || []).length;
+      state.mobileLimit = showAll ? total : (state.mobileLimit || 25) + 25;
+      renderJobs();
+    }
+
+    function syncMobileTabHost(tab) {
+      const feed = document.querySelector('.master-feed');
+      const capsules = document.getElementById('mobile-filter-capsules');
+      const host = document.getElementById('mobile-subview-host');
+      const appliedPanel = document.getElementById('mobile-panel-applied');
+      const mount = document.getElementById('mobile-tab-mount');
+      const deckTabs = document.getElementById('deck-tab-container');
+
+      document.querySelectorAll('.mobile-nav-btn').forEach(btn => btn.classList.remove('active'));
+      const mobBtn = document.getElementById('mob-nav-' + (tab === 'profile' ? 'tracker' : tab));
+      if (mobBtn) mobBtn.classList.add('active');
+
+      // Restore any deck tab panels back to #deck-tab-container first
+      if (mount && deckTabs) {
+        Array.from(mount.children).forEach(child => {
+          child.style.display = 'none';
+          child.classList.remove('active');
+          deckTabs.appendChild(child);
+        });
+      }
+
+      if (!isMobileViewport() || tab === 'tracker' || tab === 'profile') {
+        if (feed) feed.style.display = '';
+        if (capsules) capsules.style.display = '';
+        if (host) host.classList.remove('active');
+        if (appliedPanel) appliedPanel.style.display = 'none';
+        return;
+      }
+
+      if (feed) feed.style.display = 'none';
+      if (capsules) capsules.style.display = 'none';
+      if (host) host.classList.add('active');
+
+      if (tab === 'applied') {
+        if (appliedPanel) appliedPanel.style.display = 'block';
+        renderMobileAppliedView();
+      } else {
+        if (appliedPanel) appliedPanel.style.display = 'none';
+        const targetPanel = document.getElementById('tab-' + tab);
+        if (targetPanel && mount) {
+          mount.appendChild(targetPanel);
+          targetPanel.style.display = 'block';
+          targetPanel.classList.add('active');
+        }
+      }
+    }
+
     function switchNav(tab) {
       if (tab === 'digest') tab = 'tracker';
       state.currentNav = tab;
@@ -7238,6 +8083,11 @@
             }
           }
         }
+      }
+
+      syncMobileTabHost(tab);
+      if (isMobileViewport()) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }
 
@@ -7727,6 +8577,11 @@
       const mobileActiveEl = document.getElementById('mobile-capsule-' + chipType);
       if (mobileActiveEl) mobileActiveEl.classList.add('active');
 
+      state.mobileLimit = 25;
+      if (isMobileViewport() && state.currentNav !== 'tracker') {
+        switchNav('tracker');
+      }
+      updateMobileFilterBadge();
       renderJobs();
     }
 
@@ -7738,6 +8593,8 @@
         c.classList.remove('active');
       });
       activeChip = 'custom';
+      state.mobileLimit = 25;
+      updateMobileFilterBadge();
       renderJobs();
     }
 
@@ -8058,6 +8915,10 @@
       setCount('capsule-count-all', lnCount);
       setCount('capsule-count-rec', totalRecs);
       setCount('capsule-count-applied', appliedCount);
+      setCount('mob-nav-badge-jobs', lnCount);
+      setCount('mob-nav-badge-applied', appliedCount);
+      setCount('mob-nav-badge-sources', stats.sources_count || 87);
+      setCount('mobile-menu-applied-count', appliedCount);
     }
 
     function isMobileLandscapeLayout() {
@@ -8160,9 +9021,11 @@
         renderDeck(activeJob);
       }
 
-      const feedJobs = (activeJob && isMobileHeroLayout())
-        ? filtered.filter(j => j.job_id !== activeJob.job_id)
-        : filtered;
+      updateMobileFilterBadge();
+      const onMobile = isMobileViewport();
+      const limit = onMobile ? Math.max(25, state.mobileLimit || 25) : filtered.length;
+      const feedJobs = filtered.slice(0, limit);
+      const remaining = Math.max(0, filtered.length - feedJobs.length);
 
       if (!filtered.length) {
         const isAppliedFilter = statusFilter === 'applied';
@@ -8178,16 +9041,6 @@
             <div style="font-weight:600;color:var(--text-main);">${escapeHtml(emptyMsg)}</div>
             <div style="font-size:12px;margin-top:4px;">${escapeHtml(emptySub)}</div>
             ${isAppliedFilter ? `<button class="btn-applied-export" style="margin-top:14px;background:var(--accent-blue);color:#fff;border-color:transparent;" onclick="setQuickChip('all')">View All Opportunities</button>` : ''}
-          </div>
-        `;
-        return;
-      }
-
-      if (!feedJobs.length) {
-        listContainer.innerHTML = `
-          <div style="text-align:center;padding:34px 20px;color:var(--text-muted);background:var(--card-bg);border:1px dashed var(--card-border);border-radius:12px;">
-            <div style="font-weight:600;color:var(--text-main);">This opportunity is shown in the active card above</div>
-            <div style="font-size:12px;margin-top:4px;">Adjust your filters to see more roles in the feed.</div>
           </div>
         `;
         return;
@@ -8272,11 +9125,26 @@
             </div>
           </div>
         `;
-      }).join('');
+      }).join('') + (remaining > 0 ? `
+        <div class="mobile-feed-load-more">
+          <button type="button" class="mobile-load-more-btn" onclick="loadMoreMobileJobs(false)">
+            Show ${Math.min(25, remaining)} more (${remaining} left)
+          </button>
+          <button type="button" class="mobile-load-more-btn secondary" onclick="loadMoreMobileJobs(true)">
+            All (${filtered.length})
+          </button>
+        </div>
+      ` : '');
     }
 
     function handleCardClick(event, url, jobId) {
       if (event && event.target && event.target.closest('button, a')) {
+        return;
+      }
+      if (isMobileViewport()) {
+        if (jobId) {
+          selectJob(jobId, true, true);
+        }
         return;
       }
       const wasActive = (state.activeJobId === jobId);
@@ -8378,6 +9246,9 @@
       if (modalTracker && modalTracker.classList.contains('open')) {
         renderAppliedTrackerList();
       }
+      if (state.currentNav === 'applied') {
+        renderMobileAppliedView();
+      }
 
       const clickedBtn = (event && event.target && event.target.closest) ? event.target.closest('button') : null;
 
@@ -8425,28 +9296,20 @@
       if (m) m.classList.remove('open');
     }
 
-    function renderAppliedTrackerList() {
-      const container = document.getElementById('applied-tracker-list');
-      const countEl = document.getElementById('applied-tracker-count');
-      if (!container) return;
-
-      const appliedJobs = (appData.jobs || []).filter(j => j.applied);
-      if (countEl) countEl.innerText = `${appliedJobs.length} application${appliedJobs.length === 1 ? '' : 's'}`;
-
+    function renderAppliedItemsMarkup(appliedJobs) {
       if (!appliedJobs.length) {
-        container.innerHTML = `
+        return `
           <div style="text-align:center;padding:40px 16px;color:var(--text-muted);border:1px dashed var(--card-border);border-radius:10px;">
             <div style="display:flex;justify-content:center;margin-bottom:8px;">${ICONS.searchEmpty}</div>
             <div style="font-weight:600;color:var(--text-main);font-size:14px;">No Applied Jobs Recorded Yet</div>
             <div style="font-size:12px;margin-top:4px;">When you click "Mark Applied" on any job card, it will appear here permanently.</div>
           </div>
         `;
-        return;
       }
 
       const storedMeta = JSON.parse(localStorage.getItem('jobhunt_applied_jobs') || '{}');
 
-      container.innerHTML = appliedJobs.map(j => {
+      return appliedJobs.map(j => {
         const meta = storedMeta[j.job_id] || {};
         const appliedDate = meta.applied_at ? new Date(meta.applied_at).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : 'Recorded';
         const inferredPlat = inferPlatformSource(j);
@@ -8463,20 +9326,39 @@
                 <span class="score-badge ${scoreClass}" style="font-size:11px;padding:2px 6px;">${score.toFixed(1)} Match</span>
                 <span style="font-size:11px;color:var(--text-muted);">${ICONS.clock} ${appliedDate}</span>
               </div>
-              <div style="font-size:14px;font-weight:700;color:var(--text-main);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(j.title || 'Untitled')}</div>
+              <div style="font-size:14px;font-weight:700;color:var(--text-main);">${escapeHtml(j.title || 'Untitled')}</div>
               <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">${escapeHtml(j.company || 'Unknown')} · ${escapeHtml(j.location || 'Remote')}</div>
             </div>
             <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
-              <a href="${escapeHtml(targetUrl)}" target="_blank" rel="noopener noreferrer" class="btn-applied-export" style="background:var(--accent-emerald, #059669);color:#fff;border-color:transparent;" title="Open Job Application">
+              <a href="${escapeHtml(targetUrl)}" target="_blank" rel="noopener noreferrer" class="btn-applied-export" style="background:var(--accent-emerald, #059669);color:#fff;border-color:transparent;min-height:38px;" title="Open Job Application">
                 Open ${ICONS.external}
               </a>
-              <button class="btn-applied-export" onclick="toggleApplied('${j.job_id}'); renderAppliedTrackerList();" title="Remove from applied">
+              <button class="btn-applied-export" style="min-height:38px;" onclick="toggleApplied('${j.job_id}'); renderAppliedTrackerList();" title="Remove from applied">
                 Remove
               </button>
             </div>
           </div>
         `;
       }).join('');
+    }
+
+    function renderMobileAppliedView() {
+      const list = document.getElementById('mobile-applied-list');
+      const sub = document.getElementById('mobile-applied-subcount');
+      if (!list) return;
+      const appliedJobs = (appData.jobs || []).filter(j => j.applied);
+      if (sub) sub.innerText = `${appliedJobs.length} application${appliedJobs.length === 1 ? '' : 's'} tracked`;
+      list.innerHTML = renderAppliedItemsMarkup(appliedJobs);
+    }
+
+    function renderAppliedTrackerList() {
+      const container = document.getElementById('applied-tracker-list');
+      const countEl = document.getElementById('applied-tracker-count');
+      if (!container) return;
+
+      const appliedJobs = (appData.jobs || []).filter(j => j.applied);
+      if (countEl) countEl.innerText = `${appliedJobs.length} application${appliedJobs.length === 1 ? '' : 's'}`;
+      container.innerHTML = renderAppliedItemsMarkup(appliedJobs);
     }
 
     function exportAppliedJobsCsv() {
@@ -10700,21 +11582,28 @@
       document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape') {
           closeMobileMoreMenu();
+          closeMobileDetailSheet();
+          closeMobileFilterSheet();
           closeBinLoaderModal();
           closeScanPlatformModal();
         }
       });
-      // Keep the feed in sync when a phone rotates between portrait and landscape.
-      let mobileHeroLayout = isMobileHeroLayout();
-      const syncMobileHeroLayout = () => {
-        const next = isMobileHeroLayout();
-        if (next !== mobileHeroLayout) {
-          mobileHeroLayout = next;
+      // Keep the feed and mobile tab host in sync when resizing across breakpoints.
+      let wasMobileViewport = isMobileViewport();
+      const syncResponsiveLayout = () => {
+        const next = isMobileViewport();
+        if (next !== wasMobileViewport) {
+          wasMobileViewport = next;
+          if (!next) {
+            closeMobileDetailSheet();
+            closeMobileFilterSheet();
+          }
+          syncMobileTabHost(state.currentNav);
           renderJobs();
         }
       };
-      window.addEventListener('resize', syncMobileHeroLayout);
-      window.addEventListener('orientationchange', () => setTimeout(syncMobileHeroLayout, 120));
+      window.addEventListener('resize', syncResponsiveLayout);
+      window.addEventListener('orientationchange', () => setTimeout(syncResponsiveLayout, 120));
 
       loadData();
       try {

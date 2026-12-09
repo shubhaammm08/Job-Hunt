@@ -422,74 +422,103 @@ class TestTier1FeatureCoverage:
         assert "Applied" in caps_text, "Capsules must include 'Applied (1)'"
 
     def test_f4_mobile_active_card_display(self, mobile_page: Page):
-        """F4.3: Validates the full-width mobile active card mirrors the promoted active job."""
+        """F4.3: Tapping a feed card opens the slide-up Detail Sheet with the active job."""
+        cards = mobile_page.query_selector_all("#job-list .job-card")
+        assert len(cards) > 0, "Mobile feed must render job cards"
+        cards[0].click()
+        mobile_page.wait_for_timeout(300)
+
+        backdrop = mobile_page.query_selector("#mobile-detail-backdrop")
+        assert backdrop is not None and "open" in (backdrop.get_attribute("class") or ""), (
+            "Clicking a card must open #mobile-detail-backdrop"
+        )
         active_card = mobile_page.query_selector(".mobile-active-card")
-        assert active_card is not None, "Mobile active card must be present"
-        assert active_card.is_visible(), "Mobile active card must be visible in portrait"
+        assert active_card is not None and active_card.is_visible(), (
+            "Mobile active card must be visible inside the opened detail sheet"
+        )
 
         hero_title = mobile_page.query_selector("#mob-title").inner_text().strip()
         assert hero_title and hero_title in active_card.inner_text()
 
-        # The active job is promoted into the hero, so the feed must not repeat it.
+        # Highlighted card remains in the feed for seamless context
         active_job_id = mobile_page.evaluate("() => state.activeJobId")
         feed_ids = mobile_page.eval_on_selector_all(
             "#job-list .job-card",
             "els => els.map(el => el.id.replace('card-', ''))",
         )
-        assert feed_ids, "Feed must still render the remaining jobs"
-        assert active_job_id not in feed_ids, "Active job must not be duplicated in the mobile feed"
+        assert active_job_id in feed_ids, "Active job stays highlighted in feed"
 
     def test_f4_mobile_accordion_structure(self, mobile_page: Page):
-        """F4.4: Validates mobile AI match breakdown accordion toggle behavior."""
+        """F4.4: Validates mobile AI match breakdown accordion toggle behavior inside detail sheet."""
+        mobile_page.click("#job-list .job-card")
+        mobile_page.wait_for_timeout(300)
         accordion = mobile_page.query_selector(".mobile-accordion, #mobile-accordion")
         assert accordion is not None, "Mobile accordion must exist"
         trigger = mobile_page.query_selector(".accordion-trigger, #mobile-accordion-btn")
         assert trigger is not None, "Accordion trigger button must exist"
 
-        # Click to toggle open
+        # Expanded by default inside detail sheet; click to collapse then re-expand
+        assert trigger.get_attribute("aria-expanded") == "true"
         trigger.click()
-        mobile_page.wait_for_timeout(200)
+        mobile_page.wait_for_timeout(150)
+        assert trigger.get_attribute("aria-expanded") == "false"
+        trigger.click()
+        mobile_page.wait_for_timeout(150)
+        assert trigger.get_attribute("aria-expanded") == "true"
         content_elem = mobile_page.query_selector(".accordion-content, #mobile-accordion-content")
-        assert content_elem is not None, "Accordion content element must exist"
+        assert content_elem is not None and content_elem.is_visible()
 
     def test_f4_mobile_docs_and_bottom_dock(self, mobile_page: Page):
-        """F4.5: Validates document chips and sticky bottom dock on mobile."""
+        """F4.5: Validates persistent bottom nav and detail-sheet document chips & action dock."""
+        bottom_nav = mobile_page.query_selector("#mobile-bottom-nav")
+        assert bottom_nav is not None and bottom_nav.is_visible(), "Bottom navigation bar must be visible"
+        nav_text = bottom_nav.inner_text()
+        for label in ("Jobs", "Applied", "Sources", "Stats"):
+            assert label in nav_text, f"Bottom nav missing '{label}': {nav_text}"
+
+        mobile_page.click("#job-list .job-card")
+        mobile_page.wait_for_timeout(300)
         docs_row = mobile_page.query_selector(".mobile-docs-row, #mobile-docs-row")
-        assert docs_row is not None, "Mobile document chips row must exist"
+        assert docs_row is not None and docs_row.is_visible()
 
         bottom_dock = mobile_page.query_selector(".mobile-bottom-dock")
-        assert bottom_dock is not None, "Mobile sticky bottom action dock must exist"
-        assert bottom_dock.is_visible(), "Bottom dock must be visible in 390px viewport"
+        assert bottom_dock is not None and bottom_dock.is_visible(), "Detail sheet dock must be visible"
         dock_text = bottom_dock.inner_text()
         assert "Apply" in dock_text or "Auto-Fill" in dock_text, f"Bottom dock must contain apply action: {dock_text}"
 
     def test_f4_mobile_top_bar_fits_narrow_phones(self, mobile_page: Page):
-        """F4.6: Sticky header and its actions must stay inside 360/390px viewports."""
+        """F4.6: Sticky header and its actions must stay inside 360/390px viewports without brand clipping."""
         for width in (360, 390):
             mobile_page.set_viewport_size({"width": width, "height": 844})
             mobile_page.wait_for_timeout(80)
             metrics = mobile_page.evaluate("""() => {
                 const actions = document.querySelector('.mobile-top-actions');
                 const brand = document.querySelector('.mobile-brand');
+                const title = document.querySelector('.mobile-brand-title');
                 const r = actions.getBoundingClientRect();
                 const b = brand.getBoundingClientRect();
                 return {
                     right: r.right, left: r.left, brandLeft: b.left,
+                    titleClipped: title.scrollWidth > title.clientWidth + 1,
                     scrollW: document.documentElement.scrollWidth, vw: innerWidth
                 };
             }""")
             assert metrics["scrollW"] <= width, f"Document overflows at {width}px: {metrics}"
             assert metrics["right"] <= width, f"Top actions overflow at {width}px: {metrics}"
             assert metrics["brandLeft"] >= 0, f"Brand clipped at {width}px: {metrics}"
+            assert not metrics["titleClipped"], f"Brand title truncated at {width}px: {metrics}"
 
         mobile_page.click("#mobile-more-btn")
         assert mobile_page.eval_on_selector("#mobile-more-menu", "el => el.classList.contains('open')")
         assert mobile_page.get_attribute("#mobile-more-btn", "aria-expanded") == "true"
+        assert "Applied Jobs Hub" in mobile_page.inner_text("#mobile-more-menu")
         mobile_page.keyboard.press("Escape")
         assert not mobile_page.eval_on_selector("#mobile-more-menu", "el => el.classList.contains('open')")
 
     def test_f4_mobile_document_chips_all_visible(self, mobile_page: Page):
-        """F4.7: All three document chips, including outreach, fit without scrolling."""
+        """F4.7: All three document chips inside detail sheet fit without horizontal scrolling."""
+        mobile_page.click("#job-list .job-card")
+        mobile_page.wait_for_timeout(300)
         chips = mobile_page.eval_on_selector_all(".mobile-doc-chip", """els => els.map(el => {
             const r = el.getBoundingClientRect();
             return {left: r.left, right: r.right, text: el.innerText.trim()};
@@ -500,34 +529,57 @@ class TestTier1FeatureCoverage:
             assert chip["left"] >= 0 and chip["right"] <= 390 + 1, f"Chip outside viewport: {chip}"
 
     def test_f4_mobile_feed_starts_above_dock(self, mobile_page: Page):
-        """F4.8: Compact filters keep the job list well above the fixed action dock."""
+        """F4.8: Feed-first layout starts high above the bottom nav bar (multi-card viewport)."""
         positions = mobile_page.evaluate("""() => ({
             listTop: document.querySelector('#job-list').getBoundingClientRect().top,
-            dockTop: document.querySelector('.mobile-bottom-dock').getBoundingClientRect().top
+            navTop: document.querySelector('#mobile-bottom-nav').getBoundingClientRect().top
         })""")
-        assert positions["dockTop"] - positions["listTop"] > 150, (
-            f"Feed list starts too low on mobile: {positions}"
+        assert positions["listTop"] < 260, f"Feed list should start above y=260px: {positions}"
+        assert positions["navTop"] - positions["listTop"] > 450, (
+            f"Feed list has too little vertical space above bottom nav: {positions}"
         )
 
     def test_f4_mobile_landscape_prioritises_feed(self, mobile_page: Page):
-        """F4.9: Landscape phones collapse the hero and keep jobs above the fold."""
+        """F4.9: Landscape phones keep detail sheet closed and jobs prominently above the fold."""
         mobile_page.set_viewport_size({"width": 844, "height": 390})
         mobile_page.wait_for_timeout(300)
-        hero = mobile_page.query_selector(".mobile-active-card")
-        assert hero is not None
-        assert not hero.is_visible(), "Hero card must collapse in landscape"
+        assert not mobile_page.eval_on_selector("#mobile-detail-backdrop", "el => el.classList.contains('open')")
 
         first_card = mobile_page.query_selector("#job-list .job-card")
         assert first_card is not None, "Feed must render at least one job in landscape"
         top = first_card.evaluate("el => el.getBoundingClientRect().top")
-        assert top < 390, f"First job card must be above the fold, got top={top}px"
+        assert top < 260, f"First job card must be well above the fold, got top={top}px"
 
-        active_job_id = mobile_page.evaluate("() => state.activeJobId")
-        feed_ids = mobile_page.eval_on_selector_all(
-            "#job-list .job-card",
-            "els => els.map(el => el.id.replace('card-', ''))",
-        )
-        assert active_job_id in feed_ids, "Active job must stay in the feed when the hero is hidden"
+    def test_f4_mobile_bottom_tabs_and_filter_sheet(self, mobile_page: Page):
+        """F4.10: Bottom nav exposes Applied/Sources/Stats and Filter Sheet filters jobs."""
+        # Open Filter Sheet and apply High Fit
+        mobile_page.click("#mobile-filter-sheet-btn")
+        mobile_page.wait_for_timeout(250)
+        assert mobile_page.eval_on_selector("#mobile-filter-sheet-backdrop", "el => el.classList.contains('open')")
+        mobile_page.select_option("#mob-sheet-score", "8")
+        mobile_page.click("#mob-sheet-apply-btn")
+        mobile_page.wait_for_timeout(200)
+        assert "has-filters" in (mobile_page.get_attribute("#mobile-filter-sheet-btn", "class") or "")
+
+        # Switch to Sources tab on mobile
+        mobile_page.click("#mob-nav-sources")
+        mobile_page.wait_for_timeout(200)
+        assert mobile_page.is_visible("#tab-sources")
+
+        # Switch to Stats tab on mobile
+        mobile_page.click("#mob-nav-analysis")
+        mobile_page.wait_for_timeout(200)
+        assert mobile_page.is_visible("#tab-analysis")
+
+        # Switch to Applied tab on mobile
+        mobile_page.click("#mob-nav-applied")
+        mobile_page.wait_for_timeout(200)
+        assert mobile_page.is_visible("#mobile-panel-applied")
+
+        # Return to Jobs tab
+        mobile_page.click("#mob-nav-tracker")
+        mobile_page.wait_for_timeout(200)
+        assert mobile_page.is_visible("#job-list")
 
     def test_f3_kit_grid_contains_outreach_chip(self, desktop_page: Page):
         """F3.10: Document Hub chips stay inside the details pane at all desktop widths."""
@@ -823,11 +875,12 @@ class TestFeedFreshnessAndThemeReveal:
         """Daylight mode must remap all previously hardcoded dark mobile surfaces."""
         mobile_page.evaluate("localStorage.setItem('jobhunt_theme', 'light')")
         mobile_page.reload(wait_until="domcontentloaded")
-        mobile_page.wait_for_selector(".mobile-active-card", timeout=5000)
-        mobile_page.wait_for_timeout(200)
+        mobile_page.wait_for_selector(".job-card", timeout=5000)
+        mobile_page.click("#job-list .job-card")
+        mobile_page.wait_for_timeout(300)
         colors = mobile_page.evaluate("""() => {
             const out = {};
-            ['.mobile-top-bar', '.mobile-active-card', '.mobile-accordion', '.mobile-bottom-dock'].forEach(sel => {
+            ['.mobile-top-bar', '#mobile-bottom-nav', '.mobile-active-card', '.mobile-accordion', '.mobile-bottom-dock'].forEach(sel => {
                 const el = document.querySelector(sel);
                 out[sel] = getComputedStyle(el).backgroundColor;
             });
@@ -1080,15 +1133,15 @@ class TestTier3CrossFeatureCombinations:
             assert "active" in (chip_high.get_attribute("class") or "")
 
     def test_c4_theme_toggle_with_mobile_accordion(self, mobile_page: Page):
-        """C4: Expanding mobile accordion then toggling theme preserves accordion open state."""
+        """C4: Expanding mobile accordion in detail sheet then toggling theme preserves open state."""
+        mobile_page.click("#job-list .job-card")
+        mobile_page.wait_for_timeout(300)
         trigger = mobile_page.query_selector(".accordion-trigger, #mobile-accordion-btn")
         if trigger:
-            trigger.click()
-            mobile_page.wait_for_timeout(200)
             mobile_page.evaluate("() => { if (typeof toggleTheme === 'function') toggleTheme(); }")
             mobile_page.wait_for_timeout(200)
             acc = mobile_page.query_selector(".mobile-accordion, #mobile-accordion")
-            assert acc is not None
+            assert acc is not None and "accordion-open" in (acc.get_attribute("class") or "")
 
     def test_c5_theme_toggle_with_document_hub_chips(self, desktop_page: Page):
         """C5: Document Hub attachment chips retain visible styling across theme toggle."""
@@ -1139,8 +1192,12 @@ class TestTier3CrossFeatureCombinations:
         assert desktop_page.query_selector(".job-card") is not None
 
     def test_c10_mobile_bottom_dock_actions_under_theme(self, mobile_page: Page):
-        """C10: Mobile bottom dock buttons render accessible actions under daylight theme."""
+        """C10: Mobile bottom nav and detail sheet dock render accessible actions under daylight theme."""
         mobile_page.evaluate("() => document.documentElement.setAttribute('data-theme', 'light')")
+        bottom_nav = mobile_page.query_selector("#mobile-bottom-nav")
+        assert bottom_nav is not None and bottom_nav.is_visible()
+        mobile_page.click("#job-list .job-card")
+        mobile_page.wait_for_timeout(300)
         bottom_dock = mobile_page.query_selector(".mobile-bottom-dock")
         assert bottom_dock is not None
         assert bottom_dock.is_visible()
@@ -1200,7 +1257,7 @@ class TestTier4RealWorldScenarios:
     def test_s2_mobile_viewport_triage_workflow(self, mobile_page: Page):
         """Scenario 2: Mobile Viewport Triage Workflow Simulation.
         User on smartphone viewport verifies sticky top bar, selects High Fit capsule,
-        expands AI breakdown accordion, inspects micro-bars, and checks sticky bottom apply button.
+        opens a job card's Detail Sheet, inspects AI breakdown, and checks sticky apply dock.
         """
         # Step 1: Verify sticky header
         top_bar = mobile_page.query_selector(".mobile-top-bar")
@@ -1213,16 +1270,14 @@ class TestTier4RealWorldScenarios:
             high_capsule.click()
             mobile_page.wait_for_timeout(200)
 
-        # Step 3: Expand AI breakdown accordion
-        trigger = mobile_page.query_selector(".accordion-trigger, #mobile-accordion-btn")
-        if trigger:
-            trigger.click()
-            mobile_page.wait_for_timeout(200)
-
-        # Step 4: Scroll to bottom dock and verify apply action
-        bottom_dock = mobile_page.query_selector(".mobile-bottom-dock")
-        assert bottom_dock is not None and bottom_dock.is_visible()
-        assert "Apply" in bottom_dock.inner_text() or "Auto-Fill" in bottom_dock.inner_text()
+        # Step 3: Open Detail Sheet by tapping a job card and inspect AI breakdown
+        card = mobile_page.query_selector("#job-list .job-card")
+        if card:
+            card.click()
+            mobile_page.wait_for_timeout(300)
+            bottom_dock = mobile_page.query_selector(".mobile-bottom-dock")
+            assert bottom_dock is not None and bottom_dock.is_visible()
+            assert "Apply" in bottom_dock.inner_text() or "Auto-Fill" in bottom_dock.inner_text()
 
     def test_s3_studio_presentation_dual_frame_workflow(self, playwright_instance: Browser):
         """Scenario 3: Studio Presentation Dual-Viewport Sync Workflow.

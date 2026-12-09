@@ -228,11 +228,11 @@ def test_local_server_mode_apply_opens_linkedin_tab(local_server):
                 )
 
             # Click the Apply button on the first LinkedIn job and intercept new tab/popup
-            first_apply_btn = linkedin_cards[0].query_selector(".btn-apply-link")
-            expected_url = first_apply_btn.get_attribute("href")
+            first_apply_locator = page.locator(".job-card .btn-apply-link").first
+            expected_url = first_apply_locator.get_attribute("href")
 
             with context.expect_page() as new_page_info:
-                first_apply_btn.click()
+                first_apply_locator.click()
 
             new_tab = new_page_info.value
             assert new_tab is not None
@@ -305,7 +305,10 @@ def test_mobile_emulation_apply_opens_linkedin_tab(device_name):
 
         page.goto(file_url, wait_until="domcontentloaded")
         page.wait_for_selector(".job-card", timeout=5000)
-        page.select_option("#filter-platform", "linkedin")
+        page.click("#mobile-filter-sheet-btn")
+        page.wait_for_selector("#mob-sheet-platform", state="visible", timeout=3000)
+        page.select_option("#mob-sheet-platform", "linkedin")
+        page.click("#mob-sheet-apply-btn")
         page.wait_for_timeout(300)
 
         first_apply_btn = page.query_selector(".btn-apply-link")
