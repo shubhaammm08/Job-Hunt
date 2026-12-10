@@ -11017,5 +11017,125 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4500658252": {
+    "first_seen": "2026-12-10T06:20:41+00:00",
+    "posted_at": "2026-12-10",
+    "company": "HP",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500658252",
+    "score": 6.0,
+    "reason": "Plausible AI role, but vague requirements make seniority fit uncertain.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498355374": {
+    "first_seen": "2026-12-10T06:20:41+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4498355374",
+    "score": 7.0,
+    "reason": "Good match for a Python developer with two years of relevant experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500662325": {
+    "first_seen": "2026-12-10T06:20:41+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Zensar Technologies",
+    "title": "Python Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4500662325",
+    "score": 7.0,
+    "reason": "Solid match for Python backend skills aligning with candidate profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498379316": {
+    "first_seen": "2026-12-10T06:20:41+00:00",
+    "posted_at": "2026-12-10",
+    "company": "ACL Digital",
+    "title": "Java Backend Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498379316",
+    "score": 1.0,
+    "reason": "Wrong stack; role requires Java backend development instead of Python.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499338989": {
+    "first_seen": "2026-12-10T06:20:41+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Digitrix Software LLP",
+    "title": "Java Backend Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499338989",
+    "score": 1.0,
+    "reason": "Wrong stack; role requires Java backend development instead of Python.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
