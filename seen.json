@@ -11684,5 +11684,247 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4501044224": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Foundrings LLP",
+    "title": "AI / ML Engineer",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4501044224",
+    "score": 7.0,
+    "reason": "Good match for a new-grad AI engineer role matching the candidate target stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500691203": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "ThreatXIntel",
+    "title": "Machine Learning Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500691203",
+    "score": 6.0,
+    "reason": "Plausible ML engineer role, though lacks explicit experience details in the posting.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4475415639": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Recro",
+    "title": "Machine Learning Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4475415639",
+    "score": 6.0,
+    "reason": "Plausible ML engineer position, but requires relocation to Hyderabad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499687820": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Viraaj HR Solutions Private Limited",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499687820",
+    "score": 7.0,
+    "reason": "Good match for a Python developer role matching candidate background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499702170": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Viraaj HR Solutions Private Limited",
+    "title": "Python Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4499702170",
+    "score": 6.0,
+    "reason": "Plausible Python developer role, requires relocation to Hyderabad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500658881": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Paribus AI",
+    "title": "Python Backend Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500658881",
+    "score": 7.0,
+    "reason": "Strong match for a Python backend engineering role aligning with candidate skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer",
+      "Python Backend Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4362084936": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "VAlignIt Technologies Private Limited",
+    "title": "Java Backend Developer (Spring Boot)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4362084936",
+    "score": 2.0,
+    "reason": "Wrong tech stack; requires Java Spring Boot which the candidate lacks.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501028956": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "JobUniverse",
+    "title": "Mobile Developer (Flutter) – Broker-Tech / Trading Domain",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4501028956",
+    "score": 7.0,
+    "reason": "Good match for Flutter development based on candidate project experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Mobile Developer (Flutter)",
+      "Mobile Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501040222": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "JobUniverse",
+    "title": "Mobile flutter developer",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4501040222",
+    "score": 6.0,
+    "reason": "Candidate built a notable Flutter project, but target titles focus on AI and backend engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500817956": {
+    "first_seen": "2026-12-10T23:15:09+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Flexiple",
+    "title": "Mobile Software Developer - Flutter",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500817956",
+    "score": 6.0,
+    "reason": "Flutter experience is present from projects, but primary expertise and career targets are AI and backend.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
