@@ -11137,5 +11137,552 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4498732624": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Milliman India",
+    "title": "AI ML Engineer",
+    "location": "Gurgaon, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4498732624",
+    "score": 4.0,
+    "reason": "Location mismatch as the job is in Gurgaon and candidate targets Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499687885": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "EarnReady by ShunyaTattvaa Talent Partners",
+    "title": "Urgent hiring for the role of an AI/ML Engineer/Loc: Nariman Point(Mumbai)/Sal: upto 12lpa/Immediate Joiners only can apply.",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4499687885",
+    "score": 8.0,
+    "reason": "Good match for an AI/ML Engineer role located in Mumbai with appropriate salary range.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498376640": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "IndependenceOS",
+    "title": "AI Engineer - ML",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498376640",
+    "score": 4.0,
+    "reason": "Location mismatch as the job is in Bengaluru and candidate targets Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4421696823": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Avathon",
+    "title": "Forward AI Engineer - Agentic AI",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4421696823",
+    "score": 4.0,
+    "reason": "Location mismatch as the job is in Bengaluru and candidate targets Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4493206696": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4493206696",
+    "score": 5.0,
+    "reason": "Plausible AI/ML role in Pune, but candidate prefers Mumbai or remote work.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498722895": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Lane",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4498722895",
+    "score": 4.0,
+    "reason": "Location mismatch as the job is in Bengaluru and candidate targets Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500660235": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "HP",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500660235",
+    "score": 4.0,
+    "reason": "Location mismatch as the job is in Bengaluru and candidate targets Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500651435": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "HP",
+    "title": "AI & Ml Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500651435",
+    "score": 4.0,
+    "reason": "Location mismatch as the job is in Bengaluru and candidate targets Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500676352": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Bright Money",
+    "title": "SDE II",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500676352",
+    "score": 3.0,
+    "reason": "SDE II role requires mid-level experience exceeding candidate's one year of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "SDE"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498769065": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "VOIS",
+    "title": "Full Stack Developer (React & Web API) - VOIS",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498769065",
+    "score": 5.0,
+    "reason": "Matches full stack skills, but location is Pune while candidate targets Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500693971": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Hitachi Energy",
+    "title": "Software Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500693971",
+    "score": 4.0,
+    "reason": "Software developer role is in Chennai, outside target locations of Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498720042": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Classplus",
+    "title": "Software Engineer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4498720042",
+    "score": 4.0,
+    "reason": "Software engineer role is based in Noida, which does not match candidate's location preferences.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500871872": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Sanofi",
+    "title": "Full Stack Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4500871872",
+    "score": 4.0,
+    "reason": "Full stack developer role is located in Hyderabad, outside target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499723249": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Citi",
+    "title": "Java Fullstack Developer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4499723249",
+    "score": 2.0,
+    "reason": "Role requires Java stack, which is missing from candidate's profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498735076": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Digital Worker Services",
+    "title": "Full Stack Developer",
+    "location": "Kochi, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4498735076",
+    "score": 4.0,
+    "reason": "Full stack developer role is located in Kochi, mismatching target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499646579": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "Zensar Technologies",
+    "title": "DOTNET Full-Stack",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4499646579",
+    "score": 2.0,
+    "reason": "Role requires .NET stack, which candidate does not possess.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498720686": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-10",
+    "company": "New Media Holding",
+    "title": "Full Stack Developer (Java + React.js)_107378",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4498720686",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:coinbase:8460910": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "2026-12-09T17:24:58-05:00",
+    "company": "Coinbase",
+    "title": "Site Reliability Engineer",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "Site Reliability Engineer",
+      "SRE",
+      "Reliability Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:-development-engineer-in-test-ii": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "Thu, 10 Dec 2026 17:27:56 GMT",
+    "company": "Remote Employer",
+    "title": "Software Development Engineer in Test II",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/grovebybanyan/jobs/software-development-engineer-in-test-ii",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE",
+      "QA_TESTING"
+    ],
+    "matched_roles": [
+      "Software Development Engineer",
+      "Software Development Engineer in Test"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:gineering-remote-full-time-mv001": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "Thu, 10 Dec 2026 17:27:58 GMT",
+    "company": "Remote Employer",
+    "title": "AI Trainer - Software Engineering (Remote, Full-Time) [MV001]",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/smart-working/jobs/ai-trainer-software-engineering-remote-full-time-mv001",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:l-trialsjobsazure-cloud-engineer": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "Thu, 10 Dec 2026 18:29:34 GMT",
+    "company": "Remote Employer",
+    "title": "Azure Cloud Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/azure-cloud-engineer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM",
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "Cloud Engineer",
+      "Cloud Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ate-platform-engineer-3118923009": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "Thu, 10 Dec 2026 18:44:00 GMT",
+    "company": "Remote Employer",
+    "title": "Associate Platform Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/epiq/jobs/associate-platform-engineer-3118923009",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "Platform Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:emote-jobsbenzinga-data-engineer": {
+    "first_seen": "2026-12-10T18:48:47+00:00",
+    "posted_at": "Wed, 09 Dec 2026 22:30:20 +0200",
+    "company": "Benzinga",
+    "title": "Data Engineer",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/benzinga-data-engineer/",
+    "score": null,
+    "reason": null,
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
