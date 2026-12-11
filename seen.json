@@ -11926,5 +11926,416 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4501322003": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Optum India",
+    "title": "AI or ML Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4501322003",
+    "score": 6.0,
+    "reason": "General AI role matches candidate target, but lacks explicit experience details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500135861": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Infosys",
+    "title": "Agentic AI Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500135861",
+    "score": 7.0,
+    "reason": "Agentic AI aligns well with candidate's LLM tool calling project experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Agentic AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4493215508": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Navi Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4493215508",
+    "score": 6.0,
+    "reason": "AI/ML role matches career interest, though seniority expectations are unclear.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500115180": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Machine Learning, 2-4 yrs)",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500115180",
+    "score": 3.0,
+    "reason": "Requires 2-4 years of experience, exceeding the candidate's new-grad status.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499126290": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "ThoughtSol Infotech Ltd.",
+    "title": "Machine Learning Engineer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4499126290",
+    "score": 5.0,
+    "reason": "Machine learning role is plausible but lacks specific entry-level markers.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501326334": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Flexiple",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501326334",
+    "score": 5.0,
+    "reason": "General ML engineering role, but lacks specific junior scope definitions.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4474402843": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Motive",
+    "title": "AI Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4474402843",
+    "score": 6.0,
+    "reason": "AI Engineer title matches target, though experience level is unspecified.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499162174": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "TalentRabbit",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499162174",
+    "score": 7.0,
+    "reason": "Python Developer matches core skill set and target roles for a new grad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501325466": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "White Force Group",
+    "title": "Python Developer",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4501325466",
+    "score": 6.0,
+    "reason": "Matches Python skills for a general developer role, but requires more location flexibility.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499795091": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Droisys",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499795091",
+    "score": 6.0,
+    "reason": "Aligns with Python backend background, though experience level expectations are vague.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501506287": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Impact Analytics",
+    "title": "Software Engineer - Backend",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501506287",
+    "score": 5.0,
+    "reason": "General backend software engineering role with no explicit experience minimum, but lacks Python specifics.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501343691": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "People Prime Worldwide",
+    "title": "Python Developer",
+    "location": "Greater Hyderabad Area",
+    "url": "https://www.linkedin.com/jobs/view/4501343691",
+    "score": 6.0,
+    "reason": "Python Developer position matching candidate stack, located in India.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500147333": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Leadtech Management Consulting Private Limited",
+    "title": "Full Stack Developer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4500147333",
+    "score": 6.0,
+    "reason": "Full stack role aligning with candidate's TypeScript and Python experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499144137": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "ClassCliq",
+    "title": "Flutter Developer - Mobile application",
+    "location": "Thane, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4499144137",
+    "score": 7.0,
+    "reason": "Good local match in Maharashtra requiring Flutter, which the candidate has used.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501374295": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Flexiple",
+    "title": "Mobile Software Developer - Flutter",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501374295",
+    "score": 5.0,
+    "reason": "Flutter mobile role, but Flexiple typically requires contractor experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500128547": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "Lights Out",
+    "title": "Junior Software Development Engineer (SDE)",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4500128547",
+    "score": 8.0,
+    "reason": "Junior SDE role fits the new-grad profile and matches general software background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Development Engineer",
+      "SDE"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499103826": {
+    "first_seen": "2026-12-11T18:29:02+00:00",
+    "posted_at": "2026-12-11",
+    "company": "WhiterApps",
+    "title": "Flutter Developer Intern (iOS)",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4499103826",
+    "score": 3.0,
+    "reason": "Targeting an AI/backend profile, but this role focuses exclusively on Flutter mobile development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
