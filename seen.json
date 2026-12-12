@@ -13536,5 +13536,290 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4501721759": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "2026-12-12",
+    "company": "Flexiple",
+    "title": "Software Engineer (Full Stack)",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4501721759",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501710069": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "2026-12-12",
+    "company": "C5i",
+    "title": "Full Stack Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501710069",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499152421": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "2026-12-12",
+    "company": "MegaMinds United IT Solutions PVT LTD",
+    "title": "Full Stack Developer",
+    "location": "Ahmedabad, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4499152421",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500586439": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "2026-12-12",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500586439",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:coinbase:8464961": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "2026-12-11T16:30:50-05:00",
+    "company": "Coinbase",
+    "title": "Security Engineer, Infrastructure",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "Security Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:htexchangejobssoftware-developer": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "Sat, 12 Dec 2026 18:21:05 GMT",
+    "company": "Remote Employer",
+    "title": "Software Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/thoughtexchange/jobs/software-developer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:asjobsai-engineer-python-llm-rag": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "Sat, 12 Dec 2026 18:27:34 GMT",
+    "company": "Remote Employer",
+    "title": "AI Engineer (Python, LLM & RAG)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/acecpas/jobs/ai-engineer-python-llm-rag",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:orksjobssoftware-engineer-layer1": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "Sat, 12 Dec 2026 18:28:36 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer, Layer1",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/arista-networks/jobs/software-engineer-layer1",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:esdeluxejobsai-platform-engineer": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "Sat, 12 Dec 2026 18:29:30 GMT",
+    "company": "Remote Employer",
+    "title": "AI Platform Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/deluxe/jobs/ai-platform-engineer",
+    "score": 4.0,
+    "reason": "Platform engineering role requiring senior infrastructure experience which exceeds candidate's junior background.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "AI Platform Engineer",
+      "Platform Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:platform-ai-developer-4197699796": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "Sat, 12 Dec 2026 18:36:37 GMT",
+    "company": "Remote Employer",
+    "title": "Power Platform AI Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/tecdata-engineering/jobs/power-platform-ai-developer-4197699796",
+    "score": 3.0,
+    "reason": "Role focuses heavily on Microsoft Power Platform and Dataverse, which is outside candidate's stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:cloud-implementation-engineer-ii": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "Sat, 12 Dec 2026 18:47:22 GMT",
+    "company": "Remote Employer",
+    "title": "Cloud Implementation Engineer II",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/nexcess-com/jobs/cloud-implementation-engineer-ii",
+    "score": 3.0,
+    "reason": "Level II cloud implementation requires more enterprise experience than the junior candidate possesses.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PRODUCT_TECH"
+    ],
+    "matched_roles": [
+      "Implementation Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:i-specialist-europe-fully-remote": {
+    "first_seen": "2026-12-12T18:49:52+00:00",
+    "posted_at": "Sat, 12 Dec 2026 18:48:18 GMT",
+    "company": "Remote Employer",
+    "title": "Language Quality & AI Specialist (Europe - Fully Remote)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/language-inspired/jobs/language-quality-ai-specialist-europe-fully-remote",
+    "score": 2.0,
+    "reason": "Role is restricted to Europe and focuses on language quality rather than engineering.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
