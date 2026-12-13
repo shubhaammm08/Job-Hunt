@@ -13821,5 +13821,315 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4500908639": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "datavruti",
+    "title": "AI Engineer - (Hyderabad / Kolkata) - upto 30LPA",
+    "location": "Kolkata, West Bengal, India",
+    "url": "https://www.linkedin.com/jobs/view/4500908639",
+    "score": 7.0,
+    "reason": "Good match for an AI engineer role, aligning with candidate's target titles and skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500597575": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Scoutit",
+    "title": "Generative AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500597575",
+    "score": 8.0,
+    "reason": "Strong match for a Generative AI Engineer given candidate's projects using LLM APIs.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500902471": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Scoutit",
+    "title": "AI Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4500902471",
+    "score": 7.0,
+    "reason": "Solid fit for an AI Engineer role matching the candidate's core skills and target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4493354617": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Synpulse",
+    "title": "AI Developer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4493354617",
+    "score": 7.0,
+    "reason": "Appropriate entry-level AI Developer role matching the candidate's background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499597316": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Qure.ai",
+    "title": "SDE - III, LLM",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499597316",
+    "score": 2.0,
+    "reason": "Wrong seniority; SDE-III requires senior-level experience, but candidate is a new grad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "SDE"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4492881631": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Anko GCC",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4492881631",
+    "score": 4.0,
+    "reason": "ML Engineer roles often require deep mathematical and core ML training beyond new-grad LLM work.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500910087": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Scoutit",
+    "title": "AI & ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500910087",
+    "score": 6.0,
+    "reason": "Plausible AI/ML role, though lean on traditional ML experience compared to candidate's applied AI focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4403888326": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "ALESAYI HOLDING |  العيسائي القابضة",
+    "title": "ML engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4403888326",
+    "score": 4.0,
+    "reason": "Role requirements may lean heavier into classical machine learning than candidate's application stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501754883": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Flexiple",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501754883",
+    "score": 4.0,
+    "reason": "The description is sparse, but standard ML Engineer roles usually require advanced machine learning modeling experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499595677": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "AeroAegis",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499595677",
+    "score": 5.0,
+    "reason": "General Python Developer role with minimal description, making it a plausible fit for a new grad with Python skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4460335149": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Kumaran Systems",
+    "title": "Python Django Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4460335149",
+    "score": 5.0,
+    "reason": "Matches the candidate's Python and Django skills, though experience requirements are unspecified.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501765911": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "WapHire",
+    "title": "Full Stack Engineer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4501765911",
+    "score": 4.0,
+    "reason": "General full stack role with no explicit mention of seniority or stack details, making fit uncertain.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501773774": {
+    "first_seen": "2026-12-13T16:18:07+00:00",
+    "posted_at": "2026-12-13",
+    "company": "TalentConnect",
+    "title": "Python Full Stack Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4501773774",
+    "score": 5.0,
+    "reason": "Python Full Stack Developer aligns with the candidate's tech stack, but lack of details leaves some ambiguity.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
   }
 }
