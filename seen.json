@@ -14131,5 +14131,213 @@
     "emailed": false,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4501776662": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Trigent Software - Professional Services",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501776662",
+    "score": 6.0,
+    "reason": "Python Developer role matches skills, but location is Bengaluru while candidate is in Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500902336": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "2026-12-13",
+    "company": "Whipl",
+    "title": "Data Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4500902336",
+    "score": 4.0,
+    "reason": "Data Analyst is not a primary target role for this AI and software engineering candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501775554": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "2026-12-13",
+    "company": "TalentConnect",
+    "title": "Data Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4501775554",
+    "score": 4.0,
+    "reason": "Data Analyst role does not align well with the candidate's core software and AI development focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500926129": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "2026-12-13",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4500926129",
+    "score": 4.0,
+    "reason": "Power BI Analyst position focuses on BI reporting rather than software engineering or AI.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4401611331": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "2026-12-13",
+    "company": "SLB",
+    "title": "Drilling Data Analyst",
+    "location": "Dehradun, Uttarakhand, India",
+    "url": "https://www.linkedin.com/jobs/view/4401611331",
+    "score": 3.0,
+    "reason": "Drilling Data Analyst requires domain specific experience the candidate lacks, and location is Dehradun.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:bsfullstack-typescript-developer": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "Sun, 13 Dec 2026 17:34:13 GMT",
+    "company": "Remote Employer",
+    "title": "Fullstack TypeScript Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/onepin/jobs/fullstack-typescript-developer",
+    "score": 4.0,
+    "reason": "Fullstack TypeScript Developer requires specific TypeScript expertise not highlighted in the candidate's stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:-groupjobsclient-data-analyst-ii": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "Sun, 13 Dec 2026 17:37:35 GMT",
+    "company": "Remote Employer",
+    "title": "Client Data Analyst II",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/acosta-group/jobs/client-data-analyst-ii",
+    "score": 4.0,
+    "reason": "Client Data Analyst II role mismatches the candidate's software engineering and AI target titles.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:r-angular-nest-js-node-147119945": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "Sun, 13 Dec 2026 17:42:33 GMT",
+    "company": "Remote Employer",
+    "title": "Full-Stack Softwareentwickler (m/w/d) React/Next.js oder Angular + Nest.js/Node.",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/fastrocket/jobs/full-stack-softwareentwickler-m-w-d-react-next-js-oder-angular-nest-js-node-147119945",
+    "score": 4.0,
+    "reason": "Role description and requirements are in German, and stack leans towards Angular/NestJS rather than React/Node.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:healthjobsai-engineer-1311888267": {
+    "first_seen": "2026-12-13T18:19:15+00:00",
+    "posted_at": "Sun, 13 Dec 2026 17:47:34 GMT",
+    "company": "Remote Employer",
+    "title": "AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/wrs-health/jobs/ai-engineer-1311888267",
+    "score": 5.0,
+    "reason": "Plausible AI Engineer role, but description lacks required experience details and exact tech stack specifics.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
