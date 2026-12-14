@@ -14339,5 +14339,297 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4500936548": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Vastika Inc",
+    "title": "Machine Learning Engineer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4500936548",
+    "score": 6.0,
+    "reason": "Local ML role in Mumbai matching candidate's AI focus, though descriptions lack detail.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501915837": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "AiLogic Neural Network Pvt Ltd",
+    "title": "Machine Learning Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4501915837",
+    "score": 5.0,
+    "reason": "Machine learning role in Hyderabad requires relocation from Mumbai for a junior profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500920443": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Silentra Networks",
+    "title": "Software Engineer - AI/ML",
+    "location": "Thiruvananthapuram, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4500920443",
+    "score": 5.0,
+    "reason": "AI/ML software role requires relocation to Kerala.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501914573": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Infosys",
+    "title": "AI Software Engineer",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4501914573",
+    "score": 7.0,
+    "reason": "AI Software Engineer in Pune aligns well with junior candidate's target location and stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "AI Software Engineer",
+      "Software Engineer",
+      "AI Software Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499943523": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Humm Care",
+    "title": "AI/ML Engineer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4499943523",
+    "score": 8.0,
+    "reason": "Local Mumbai AI/ML role directly matches junior profile and domain expertise.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499941573": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "TalentRabbit",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4499941573",
+    "score": 5.0,
+    "reason": "Python Developer role requires relocation to Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500942879": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500942879",
+    "score": 4.0,
+    "reason": "Python role requires relocation to Coimbatore.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499949154": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Netra Labs",
+    "title": "Python Developer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4499949154",
+    "score": 7.0,
+    "reason": "Python Developer role in nearby Pune division matches candidate's core skills and junior level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500963044": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500963044",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate is an AI and full-stack engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500941567": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Jobgether",
+    "title": "Data Analyst aa",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4500941567",
+    "score": 3.0,
+    "reason": "Wrong role family; data analysis does not match the candidate's engineering background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501901892": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "TalentConnect",
+    "title": "Data Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4501901892",
+    "score": 3.0,
+    "reason": "Wrong role family; requires data analysis skills rather than AI or software engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500936767": {
+    "first_seen": "2026-12-14T06:35:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4500936767",
+    "score": 2.0,
+    "reason": "Wrong stack and role; requires Power BI expertise which is missing from candidate's profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
