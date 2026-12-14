@@ -14631,5 +14631,898 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4501243969": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "EXL",
+    "title": "Generative AI Engineer (0-3 Years)",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4501243969",
+    "score": 8.0,
+    "reason": "Junior Generative AI role matching candidate experience and tech stack, though located in Noida.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501252108": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Jumbo Consulting",
+    "title": "Full Stack AI Developer (12 LPA)",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4501252108",
+    "score": 8.0,
+    "reason": "Local Mumbai role matching candidate target profile in Full Stack AI development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501244297": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Jumbo Consulting",
+    "title": "Full Stack AI Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501244297",
+    "score": 5.0,
+    "reason": "Matching role stack but located in Bengaluru instead of candidate preferred Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4485435594": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Infosys",
+    "title": "AI/ML/GEN AI Engineer",
+    "location": "Bengaluru East, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4485435594",
+    "score": 4.0,
+    "reason": "Generic enterprise AI role in Bengaluru with unspecified experience requirements.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501990655": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501990655",
+    "score": 4.0,
+    "reason": "Enterprise AI/ML role in Bengaluru without specified experience bracket.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500323138": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "KLA",
+    "title": "AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500323138",
+    "score": 4.0,
+    "reason": "AI Engineer role in Chennai, which does not match candidate preferred locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499108824": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Cantellat Solutions",
+    "title": "AI/ML Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4499108824",
+    "score": 4.0,
+    "reason": "AI/ML role in Hyderabad, outside candidate preferred locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500997952": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Scoutit",
+    "title": "AI & ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500997952",
+    "score": 4.0,
+    "reason": "AI & ML Engineer role in Bengaluru, outside target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501239812": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Klypto.in",
+    "title": "Machine Learning Engineer",
+    "location": "Sahibzada Ajit Singh Nagar, Punjab, India",
+    "url": "https://www.linkedin.com/jobs/view/4501239812",
+    "score": 6.0,
+    "reason": "Plausible machine learning role matching skills, but location mismatch for Mumbai/remote preference.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501940377": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Relanto",
+    "title": "AI Engineer- Deep Learning/ Computer Vision",
+    "location": "Bangalore Urban, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501940377",
+    "score": 4.0,
+    "reason": "Requires deep learning and computer vision focus which is outside candidate's core NLP and GenAI stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500988936": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Ditto Insurance",
+    "title": "Backend Developer (Python and Django)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500988936",
+    "score": 5.0,
+    "reason": "Python backend role, but explicitly requires Django which is not in candidate's listed skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499961623": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "BlackRock IT Solutions",
+    "title": "Python Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4499961623",
+    "score": 5.0,
+    "reason": "General Python developer role, but requires relocation to Hyderabad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501991865": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "PayPal",
+    "title": "Software Engineer - Back End",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4501991865",
+    "score": 4.0,
+    "reason": "Big tech backend role requiring unspecified experience level and Chennai location.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501996455": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "PayPal",
+    "title": "Software Engineer - Backend",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4501996455",
+    "score": 4.0,
+    "reason": "Duplicate PayPal backend role in Chennai requiring relocation.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501905581": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Prilix Labs",
+    "title": "Full Stack Developer – MERN & Laravel (Must Have)",
+    "location": "Kolkata, West Bengal, India",
+    "url": "https://www.linkedin.com/jobs/view/4501905581",
+    "score": 3.0,
+    "reason": "Requires Laravel which candidate does not have, plus Kolkata location.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4464289707": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Lallu Vemula Technologies",
+    "title": "Full-Stack Developer – AI",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4464289707",
+    "score": 7.0,
+    "reason": "Good match for full-stack AI development, though location is in Hyderabad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500954203": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Kumaran Systems",
+    "title": "Java Full Stack Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4500954203",
+    "score": 3.0,
+    "reason": "Candidate lacks Java stack experience required for this full stack role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502204036": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Flexiple",
+    "title": "Software Engineer (Full Stack)",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4502204036",
+    "score": 4.0,
+    "reason": "Location is Noida, but candidate targets Mumbai or remote positions.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500322348": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Concentrix",
+    "title": ".NET Full Stack Developer",
+    "location": "Bengaluru East, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500322348",
+    "score": 2.0,
+    "reason": "Role requires .NET stack which does not match candidate skill set.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499941311": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "thinqpixel",
+    "title": "Full Stack Engineer",
+    "location": "Indore, Madhya Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4499941311",
+    "score": 4.0,
+    "reason": "Location is Indore, which is outside the candidate's target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499932881": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Turium Ai",
+    "title": "Full Stack Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4499932881",
+    "score": 4.0,
+    "reason": "Location is Hyderabad, outside candidate target locations of Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4454753614": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Lorven Technologies Inc.",
+    "title": "Java Full Stack Developer with Angular",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4454753614",
+    "score": 3.0,
+    "reason": "Role requires Java and Angular, neither of which are in candidate stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500969528": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Sonata Software",
+    "title": "Flutter Developer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4500969528",
+    "score": 6.0,
+    "reason": "Matches Flutter skill, but Pune location outside preferred Mumbai and remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501941035": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Altrone",
+    "title": "Flutter Developer",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4501941035",
+    "score": 8.0,
+    "reason": "Strong match for Flutter development in the candidate's target Mumbai location.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4499968473": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "I Know A Guy",
+    "title": "Flutter Developer (Kochi)",
+    "location": "Kochi, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4499968473",
+    "score": 6.0,
+    "reason": "Candidate has Flutter experience, but the location in Kochi mismatches their target locations of Mumbai or Remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500977576": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Cognizant",
+    "title": "Healthcare Data Analyst",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4500977576",
+    "score": 3.0,
+    "reason": "Role is a healthcare data analyst requiring domain expertise the junior software engineer lacks.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500324273": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Concentrix",
+    "title": "Data Analyst Python",
+    "location": "Greater Hyderabad Area",
+    "url": "https://www.linkedin.com/jobs/view/4500324273",
+    "score": 4.0,
+    "reason": "Data Analyst role focuses on data analysis rather than the candidate's core backend or AI engineering stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500973551": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "emagine",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500973551",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate targets AI, backend, and mobile development rather than pure data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501256411": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4501256411",
+    "score": 3.0,
+    "reason": "Cloud data analyst role in Chennai is outside the candidate's location and primary software engineering focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500990083": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Cummins India",
+    "title": "Data Analyst",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4500990083",
+    "score": 4.0,
+    "reason": "General data analyst position does not align well with the candidate's core software and GenAI profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4493536744": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Gartner",
+    "title": "Associate Data Analyst",
+    "location": "Gurgaon, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4493536744",
+    "score": 4.0,
+    "reason": "Associate data analyst role matches seniority but is in the wrong location and functional domain.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst",
+      "Associate Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502207010": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "MSX International",
+    "title": "Data Analyst",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502207010",
+    "score": 4.0,
+    "reason": "Data analyst position mismatches candidate's target roles in AI, backend development, and automation.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4497188072": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14",
+    "company": "Haleon",
+    "title": "Data Analyst",
+    "location": "Gurgaon, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4497188072",
+    "score": 3.0,
+    "reason": "Wrong location and role focus since candidate targets Mumbai or remote for engineering roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:rubrik:8405589": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "2026-12-14T11:24:44-05:00",
+    "company": "Rubrik",
+    "title": "Software Engineer - Enterprise Apps",
+    "location": "Bangalore",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
+    "score": 4.0,
+    "reason": "Requires 2+ years of experience and is located in Bangalore rather than Mumbai or remote.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:full-stack-developer-philippines": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "Mon, 14 Dec 2026 19:31:25 GMT",
+    "company": "Remote Employer",
+    "title": "Full Stack Developer - Philippines",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/digital-maelstrom/jobs/full-stack-developer-philippines",
+    "score": 2.0,
+    "reason": "Restricted to candidates based in the Philippines.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:bsdata-engineer-forward-deployed": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "Mon, 14 Dec 2026 19:31:29 GMT",
+    "company": "Remote Employer",
+    "title": "Data Engineer, Forward Deployed",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/applied-computing/jobs/data-engineer-forward-deployed",
+    "score": 4.0,
+    "reason": "Role is focused on Data Engineering rather than the candidate's primary AI and backend stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ineer-machine-learning-developer": {
+    "first_seen": "2026-12-14T19:57:33+00:00",
+    "posted_at": "Mon, 14 Dec 2026 19:36:24 GMT",
+    "company": "Remote Employer",
+    "title": "Audio Machine Learning Engineer (Machine Learning Developer)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/audimee/jobs/audio-machine-learning-engineer-machine-learning-developer",
+    "score": 5.0,
+    "reason": "Audio ML specialization is a niche gap for a general AI and software junior candidate.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer",
+      "Machine Learning Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
