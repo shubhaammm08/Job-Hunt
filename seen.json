@@ -15644,5 +15644,928 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4501476620": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "InvoLead",
+    "title": "Generative AI Engineer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4501476620",
+    "score": 7.0,
+    "reason": "Good match for candidate's GenAI background, though location is Gurugram instead of Mumbai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502664337": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Avanade",
+    "title": "AI/ML Engineer – Generative AI",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502664337",
+    "score": 5.0,
+    "reason": "Plausible GenAI role in Bengaluru, but candidate prefers Mumbai or remote positions.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501472836": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Applied Systems",
+    "title": "AI/Software Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501472836",
+    "score": 5.0,
+    "reason": "Title matches candidate current role, but location is Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501843711": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Citi",
+    "title": "Agentic AI Engineer  - AVP",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4501843711",
+    "score": 2.0,
+    "reason": "Seniority mismatch as an AVP title requires many years of experience the junior lacks.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Agentic AI Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501468134": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Accenture services Pvt Ltd",
+    "title": "AI / ML Engineer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4501468134",
+    "score": 5.0,
+    "reason": "Plausible AI/ML role, but lacks specific seniority details and is out of location.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4486029684": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Advanced Energy",
+    "title": "Agentic AI Engineer",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "url": "https://www.linkedin.com/jobs/view/4486029684",
+    "score": 5.0,
+    "reason": "Agentic AI matches skills, but location is in Pune.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Agentic AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501417995": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "ThreatXIntel",
+    "title": "Machine Learning Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4501417995",
+    "score": 5.0,
+    "reason": "Machine learning role fits skills, but location is Chennai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501457529": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Scoutit",
+    "title": "AI & ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501457529",
+    "score": 5.0,
+    "reason": "AI & ML role matches profile, but location is Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4486124135": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Tower Research Capital",
+    "title": "Software Engineer II",
+    "location": "Gurgaon, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4486124135",
+    "score": 3.0,
+    "reason": "Software Engineer II requires more than one year of experience and is located outside preferred regions.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501463942": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Zensar Technologies",
+    "title": "ML Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4501463942",
+    "score": 4.0,
+    "reason": "Mid-level ML Engineer role requires greater experience and is located in Pune.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500399441": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Deloitte",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500399441",
+    "score": 4.0,
+    "reason": "Machine Learning Engineer role at Deloitte requires higher seniority and is in Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496214882": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Glencore",
+    "title": "Python Software Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4496214882",
+    "score": 4.0,
+    "reason": "Python Software Engineer position is located in Chennai, outside candidate target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501448753": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4501448753",
+    "score": 3.0,
+    "reason": "Python Developer role is located in Coimbatore, which does not match target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501457380": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Go Digit General Insurance",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501457380",
+    "score": 4.0,
+    "reason": "Python Developer position requires relocating to Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501440978": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Dexian India",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501440978",
+    "score": 4.0,
+    "reason": "Python Developer role is based in Bengaluru instead of Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501483201": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "EdgeVerve",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501483201",
+    "score": 4.0,
+    "reason": "EdgeVerve Python Developer job is located in Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501435627": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "LiveRamp",
+    "title": "Software Development Engineer (Backend)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4501435627",
+    "score": 4.0,
+    "reason": "Wrong location and stack mismatch for junior backend role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Development Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502640290": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "IZIVAR",
+    "title": "Junior Java Backend Developer",
+    "location": "Tiruvannamalai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502640290",
+    "score": 3.0,
+    "reason": "Requires Java stack which candidate does not possess.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4493029267": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Radware",
+    "title": "Software Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4493029267",
+    "score": 3.0,
+    "reason": "Location mismatch and lacks required enterprise tech stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502715052": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "CGI",
+    "title": "Software Engineer – Java Backend Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502715052",
+    "score": 2.0,
+    "reason": "Requires Java backend stack and wrong location.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer",
+      "Backend Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500379494": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Primetrace",
+    "title": "Backend - SDE II",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500379494",
+    "score": 2.0,
+    "reason": "SDE II seniority is too high for a junior candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "SDE"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4494080286": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "DoorDash",
+    "title": "Software Engineer, Backend",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4494080286",
+    "score": 3.0,
+    "reason": "Seniority and location mismatch for major tech backend role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500381948": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Network People Services Technologies Ltd. (NPST- Banking and Payment Solutions)",
+    "title": "Flutter Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500381948",
+    "score": 5.0,
+    "reason": "Matches Flutter skill but location is Bengaluru instead of Mumbai or Remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500754106": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Zephvion Pvt. Ltd.",
+    "title": "Fullstack Product Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4500754106",
+    "score": 3.0,
+    "reason": "Wrong location outside target regions and unspecified requirements.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "PRODUCT_TECH"
+    ],
+    "matched_roles": [
+      "Product Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4490199339": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Astranova Mobility",
+    "title": "Full Stack Engineer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4490199339",
+    "score": 4.0,
+    "reason": "Location mismatch as the candidate targets Mumbai and remote roles, while this is in Gurugram.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4484398123": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Chalhoub Group",
+    "title": "Software Engineer (Mobile)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4484398123",
+    "score": 4.0,
+    "reason": "Location mismatch for Bengaluru while candidate targets Mumbai and remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502687232": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "FedEx",
+    "title": "Data Analyst II",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502687232",
+    "score": 3.0,
+    "reason": "Seniority mismatch for Data Analyst II and incorrect location in Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501467287": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4501467287",
+    "score": 4.0,
+    "reason": "Location mismatch for Delhi and primary target roles are in software/AI rather than pure data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501420832": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Artech",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501420832",
+    "score": 4.0,
+    "reason": "Location mismatch for Bengaluru and candidate targets engineering roles over data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501808695": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "HiroJet",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501808695",
+    "score": 4.0,
+    "reason": "Location mismatch for Bengaluru and candidate's focus is software engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500727285": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Claidroid",
+    "title": "Data Analyst",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4500727285",
+    "score": 5.0,
+    "reason": "Correct state (Maharashtra) but candidate prefers software and AI engineering over data analyst roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 5.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4500377403": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Macquarie Group",
+    "title": "Executive- Data Analyst, Platforms",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4500377403",
+    "score": 4.0,
+    "reason": "Location mismatch for Gurugram and candidate targets software development over data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:reddit:8486997": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15T02:29:32-05:00",
+    "company": "Reddit",
+    "title": "Machine Learning Platform Engineer",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8486997",
+    "score": 2.0,
+    "reason": "Wrong seniority and location, requiring US-based ML platform experience.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "Machine Learning Platform Engineer",
+      "Platform Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:instacart:8487902": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "2026-12-15T16:28:46-05:00",
+    "company": "Instacart",
+    "title": "Machine Learning Engineer, PhD Intern",
+    "location": "United States - Remote",
+    "url": "https://instacart.careers/job/?gh_jid=8487902",
+    "score": 3.0,
+    "reason": "Requires enrollment in a PhD program which the candidate lacks.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:er-revenue-cloud-rating-uk-based": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "Tue, 15 Dec 2026 10:00:23 +0200",
+    "company": "Salesforce",
+    "title": "Backend Java Engineer - Revenue Cloud Rating (UK Based)",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/salesforce-backend-java-engineer-revenue-cloud-rating-uk-based/",
+    "score": 2.0,
+    "reason": "Requires Java backend experience and UK location, which does not match.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ejobsfront-end-software-engineer": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "Tue, 15 Dec 2026 22:40:07 GMT",
+    "company": "Remote Employer",
+    "title": "Front End Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/lawelawedefense/jobs/front-end-software-engineer",
+    "score": 4.0,
+    "reason": "Generic front-end role with insufficient stack details matching the candidate.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ward-deployed-engineering-ai-fde": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "Tue, 15 Dec 2026 22:44:22 GMT",
+    "company": "Remote Employer",
+    "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/databricks/jobs/ai-engineer-forward-deployed-engineering-ai-fde",
+    "score": 3.0,
+    "reason": "Senior-level forward deployed engineering role at Databricks requiring deep enterprise experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "DEPLOYMENT"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "FDE",
+      "AI FDE"
+    ],
+    "fit_score": 3.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ield-of-tennesseejobsai-engineer": {
+    "first_seen": "2026-12-15T23:44:33+00:00",
+    "posted_at": "Tue, 15 Dec 2026 22:59:46 GMT",
+    "company": "Remote Employer",
+    "title": "AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/bluecross-blueshield-of-tennessee/jobs/ai-engineer",
+    "score": 4.0,
+    "reason": "Vague insurance-backed AI role with US geographic restrictions and unclear junior alignment.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "AI Software Engineer",
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": false,
+    "applied": false,
+    "applied_on": null
   }
 }
