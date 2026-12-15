@@ -15524,5 +15524,125 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4502267518": {
+    "first_seen": "2026-12-15T05:25:05+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Ecolab",
+    "title": "Associate AI Engineer",
+    "location": "Bengaluru East, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502267518",
+    "score": 9.0,
+    "reason": "Strong match for an associate AI engineer role matching candidate's junior seniority and Python skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 9.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501411980": {
+    "first_seen": "2026-12-15T05:25:05+00:00",
+    "posted_at": "2026-12-15",
+    "company": "ThreatXIntel",
+    "title": "ML Engineer (Retail Media DS)",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4501411980",
+    "score": 5.0,
+    "reason": "Plausible ML engineer role, but candidate's focus is AI application development rather than deep retail data science.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501418748": {
+    "first_seen": "2026-12-15T05:25:05+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Lyor",
+    "title": "Full Stack Engineer- AI",
+    "location": "Delhi, Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4501418748",
+    "score": 8.0,
+    "reason": "Good match for a full-stack AI engineer combining candidate's React, Node.js, and LLM integration stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502270837": {
+    "first_seen": "2026-12-15T05:25:05+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Wipro",
+    "title": "DATA ANALYST L4",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502270837",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate is an AI/software engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502274719": {
+    "first_seen": "2026-12-15T05:25:05+00:00",
+    "posted_at": "2026-12-15",
+    "company": "Wipro",
+    "title": "DATA ANALYST L4",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502274719",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate is an AI/software engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
