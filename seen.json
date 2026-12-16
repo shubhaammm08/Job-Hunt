@@ -16615,5 +16615,319 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4484671137": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "UST",
+    "title": "ML Engineer II",
+    "location": "Trivandrum, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4484671137",
+    "score": 6.0,
+    "reason": "Level II implies mid-level experience, whereas the candidate is a new graduate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501899827": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Strategy",
+    "title": "AI Engineer I",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "url": "https://www.linkedin.com/jobs/view/4501899827",
+    "score": 8.0,
+    "reason": "Junior entry-level AI Engineer role matches the candidate's target title and fresh grad profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502132388": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "ThreatXIntel",
+    "title": "Gen AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502132388",
+    "score": 7.0,
+    "reason": "Gen AI Engineer role aligns with candidate's LLM project experience, though exact seniority is unclear.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502126648": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "ThreatXIntel",
+    "title": "Machine Learning Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502126648",
+    "score": 5.0,
+    "reason": "Role leans more toward traditional machine learning rather than the candidate's applied LLM focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502112672": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Fiserv",
+    "title": "AI Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502112672",
+    "score": 5.0,
+    "reason": "Enterprise AI Engineer role at Fiserv typically requires several years of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501871551": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Apple",
+    "title": "AI/ML Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4501871551",
+    "score": 3.0,
+    "reason": "Apple AI/ML roles universally require experienced engineers, making this a senior mismatch.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4493039140": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Novartis India",
+    "title": "AI Engineer",
+    "location": "Greater Hyderabad Area",
+    "url": "https://www.linkedin.com/jobs/view/4493039140",
+    "score": 5.0,
+    "reason": "Pharmaceutical AI roles usually demand advanced degrees or professional industry experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4490259443": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Scapia",
+    "title": "Flutter Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4490259443",
+    "score": 6.0,
+    "reason": "Candidate has Flutter experience from a notable project, but title targets AI and backend.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503064543": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "EMotorad",
+    "title": "SDE1 / SDE2, Mobile Developer (Flutter)",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4503064543",
+    "score": 6.0,
+    "reason": "Candidate built a Flutter project, but the role asks for SDE1/SDE2 experience levels.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Mobile Developer (Flutter)",
+      "Mobile Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498511263": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "myKaarma",
+    "title": "Software Developer I",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4498511263",
+    "score": 5.0,
+    "reason": "Software Developer I matches new-grad level, but lacks specific stack details to confirm alignment.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501155688": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "DivyaSree Developers",
+    "title": "Software Engineering Intern – Mobile, Backend & Forward Deployed (FDE)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501155688",
+    "score": 7.0,
+    "reason": "Good match for a new graduate targeting backend and mobile development roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DEPLOYMENT"
+    ],
+    "matched_roles": [
+      "FDE"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4474365494": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Deutsche Bank",
+    "title": "Full Stack Developer, AS",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4474365494",
+    "score": 3.0,
+    "reason": "The 'AS' (Associate) title at Deutsche Bank typically requires multi-year professional experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502100746": {
+    "first_seen": "2026-12-16T13:41:08+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4502100746",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate targets AI, backend, and full-stack, not Data Analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
