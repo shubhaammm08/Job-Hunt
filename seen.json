@@ -17353,5 +17353,125 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4417079945": {
+    "first_seen": "2026-12-16T22:16:04+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Zepcruit",
+    "title": "machine learning engineer",
+    "location": "Delhi, Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4417079945",
+    "score": 5.0,
+    "reason": "Title aligns with candidate profile, but lacks specific ML core skill details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501885274": {
+    "first_seen": "2026-12-16T22:16:04+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Meril",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501885274",
+    "score": 5.0,
+    "reason": "Plausible match for an entry-level ML role, but lacks seniority and stack specifics.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4486061399": {
+    "first_seen": "2026-12-16T22:16:04+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Priceline",
+    "title": "Software Engineer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4486061399",
+    "score": 4.0,
+    "reason": "Generic software engineering role without explicit stack details or new-grad alignment.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501152553": {
+    "first_seen": "2026-12-16T22:16:04+00:00",
+    "posted_at": "2026-12-16",
+    "company": "TalentRabbit",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4501152553",
+    "score": 6.0,
+    "reason": "Python Developer matches candidate's core language and experience level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502126212": {
+    "first_seen": "2026-12-16T22:16:04+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Rapid7",
+    "title": "Java Backend Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4502126212",
+    "score": 2.0,
+    "reason": "Wrong stack entirely, requires Java instead of Python/Node.js.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
