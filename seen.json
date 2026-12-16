@@ -16929,5 +16929,429 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4501892332": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Humanli.Ai",
+    "title": "Machine Learning Engineer",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4501892332",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502114123": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "EdgeVerve",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502114123",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502107463": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Scoutit",
+    "title": "AI & ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502107463",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501124033": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "InvarSys",
+    "title": "AI Engineer",
+    "location": "Indore, Madhya Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4501124033",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501142987": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "NiCE",
+    "title": "Software Engineer, CX",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4501142987",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503083178": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "FlexTrade",
+    "title": "Associate Software Developer (Golang)",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "url": "https://www.linkedin.com/jobs/view/4503083178",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501885884": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Dr Reddy's Foundation",
+    "title": ".NET Full Stack Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4501885884",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502105533": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "VISUTI CAREER",
+    "title": "Full Stack Engineer",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4502105533",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503071309": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "U.S. Bank",
+    "title": "Software Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503071309",
+    "score": 4.0,
+    "reason": "Vague software engineer role in Chennai lacks explicit stack and location match.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503078734": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Seventh Contact Hiring Solutions",
+    "title": "Great Opportunity in Pune-Based Fintech Product Company for Java Full Stack Developers (Angular & System Design) exp with 3–5 Years-Pune, KP-Hybrid",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503078734",
+    "score": 2.0,
+    "reason": "Requires 3-5 years of experience and Java/Angular, which mismatched candidate's profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502120027": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Tap Growth ai",
+    "title": ".NET FullStack Developer(.NET+React.Js)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502120027",
+    "score": 4.0,
+    "reason": "Requires .NET stack which the candidate does not have in their core skillset.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503004660": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Wipro",
+    "title": "DATA ANALYST L4",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503004660",
+    "score": 3.0,
+    "reason": "Data Analyst role is outside the candidate's core software and AI engineering target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502113680": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Sova Health",
+    "title": "Data Analyst",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502113680",
+    "score": 3.0,
+    "reason": "Data Analyst position does not align with the candidate's engineering and GenAI focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502110794": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502110794",
+    "score": 3.0,
+    "reason": "Wrong location and role focus for the junior AI and software candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503094152": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Esko",
+    "title": "Data Analyst",
+    "location": "Bengaluru East, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503094152",
+    "score": 3.0,
+    "reason": "Data analyst role does not match the candidate's development and AI engineering expertise.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501889199": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16",
+    "company": "How India Lives",
+    "title": "Data Analyst for a Media Company",
+    "location": "New Delhi, Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4501889199",
+    "score": 3.0,
+    "reason": "Data analyst role in New Delhi is a mismatch for location and target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:reddit:8263445": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "2026-12-16T09:40:15-05:00",
+    "company": "Reddit",
+    "title": "Backend Engineer III, User Safety",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
+    "score": 3.0,
+    "reason": "Level III role requires mid-to-senior experience and US location, mismatching candidate's junior 1-year profile and Indian residency.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:-operational-energy-data-analyst": {
+    "first_seen": "2026-12-16T14:48:06+00:00",
+    "posted_at": "Wed, 16 Dec 2026 14:27:22 GMT",
+    "company": "Remote Employer",
+    "title": "Air Force Operational Energy Data Analyst",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/leidos/jobs/air-force-operational-energy-data-analyst",
+    "score": 2.0,
+    "reason": "Role requires specialized defense-related data analysis experience that the junior engineering candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
