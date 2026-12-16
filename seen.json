@@ -16567,5 +16567,53 @@
     "emailed": false,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4502794832": {
+    "first_seen": "2026-12-16T02:30:28+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Wipro",
+    "title": "DATA ANALYST L4",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502794832",
+    "score": 3.0,
+    "reason": "Wrong role family; the candidate is an AI and backend engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502798724": {
+    "first_seen": "2026-12-16T02:30:28+00:00",
+    "posted_at": "2026-12-16",
+    "company": "Wipro",
+    "title": "DATA ANALYST L4",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4502798724",
+    "score": 3.0,
+    "reason": "Wrong role family; the candidate is an AI and backend engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
