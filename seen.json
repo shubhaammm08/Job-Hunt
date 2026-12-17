@@ -17473,5 +17473,54 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4502329126": {
+    "first_seen": "2026-12-17T08:40:01+00:00",
+    "posted_at": "2026-12-17",
+    "company": "FORWEX TECHNOLOGIES PVT. LTD",
+    "title": "AI Engineer",
+    "location": "Vijayawada, Andhra Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4502329126",
+    "score": 7.0,
+    "reason": "Matching role and location, but lacks explicit experience requirements in description.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503444657": {
+    "first_seen": "2026-12-17T08:40:01+00:00",
+    "posted_at": "2026-12-17",
+    "company": "Populace World Solutions",
+    "title": "AI/ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503444657",
+    "score": 7.0,
+    "reason": "Target AI/ML title matching candidate background, though experience expectations are unstated.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
