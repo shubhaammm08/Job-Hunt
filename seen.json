@@ -17522,5 +17522,173 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4503434720": {
+    "first_seen": "2026-12-17T10:25:14+00:00",
+    "posted_at": "2026-12-17",
+    "company": "Experity",
+    "title": "Machine Learning Engineer",
+    "location": "Greater Bengaluru Area",
+    "url": "https://www.linkedin.com/jobs/view/4503434720",
+    "score": 6.0,
+    "reason": "Junior candidate matches machine learning skills, though location is Bengaluru instead of Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503443835": {
+    "first_seen": "2026-12-17T10:25:14+00:00",
+    "posted_at": "2026-12-17",
+    "company": "Demandbase",
+    "title": "Machine Learning Engineer II",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4503443835",
+    "score": 5.0,
+    "reason": "Level II implies mid-level seniority, which exceeds the candidate's one year of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502356502": {
+    "first_seen": "2026-12-17T10:25:14+00:00",
+    "posted_at": "2026-12-17",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502356502",
+    "score": 6.0,
+    "reason": "Matches python developer target, but location in Coimbatore mismatches candidate's preference.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502360168": {
+    "first_seen": "2026-12-17T10:25:14+00:00",
+    "posted_at": "2026-12-17",
+    "company": "Ziya HealthTech Pvt Ltd",
+    "title": "Flutter Developer",
+    "location": "Ahmedabad, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4502360168",
+    "score": 6.0,
+    "reason": "Matches Flutter developer profile, but location is Ahmedabad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501682015": {
+    "first_seen": "2026-12-17T10:25:14+00:00",
+    "posted_at": "2026-12-17",
+    "company": "gentle.money",
+    "title": "Flutter Developer",
+    "location": "Ahmedabad, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4501682015",
+    "score": 6.0,
+    "reason": "Matches Flutter skills, though location is Ahmedabad rather than Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:demjobssoftware-systems-engineer": {
+    "first_seen": "2026-12-17T10:25:14+00:00",
+    "posted_at": "Thu, 17 Dec 2026 09:27:34 GMT",
+    "company": "Remote Employer",
+    "title": "Software Systems Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/true-tandem/jobs/software-systems-engineer",
+    "score": 3.0,
+    "reason": "Federal client support role requiring specific systems engineering background outside candidate's core profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "OTHER_TECH"
+    ],
+    "matched_roles": [
+      "Systems Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:sfull-stack-developer-9085438635": {
+    "first_seen": "2026-12-17T10:25:14+00:00",
+    "posted_at": "Thu, 17 Dec 2026 09:30:11 GMT",
+    "company": "Remote Employer",
+    "title": "Full Stack Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/full-stack-developer-9085438635",
+    "score": 2.0,
+    "reason": "Requires 5+ years of experience and Java/Spring Boot stack, which the candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
