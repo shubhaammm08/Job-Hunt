@@ -18003,5 +18003,241 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4503939922": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Nouryon",
+    "title": "AI Engineer",
+    "location": "Navi Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503939922",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502090206": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Large Language Models, 2-4 yrs)",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502090206",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495043551": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Expedia Group",
+    "title": "Machine Learning Engineer III",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4495043551",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503955323": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Convin",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503955323",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503955165": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-18",
+    "company": "FUZIXEL TECHNOLOGIES PRIVATE LIMITED",
+    "title": "Java Backend Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4503955165",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503955629": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Debound",
+    "title": "Full Stack AI Developer (FULL TIME ROLE FOR 2 MONTHS)",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4503955629",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503952835": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4503952835",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:vercel:5788954004": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-17T17:05:38-05:00",
+    "company": "Vercel",
+    "title": "Software Engineer, Trust & Safety",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004",
+    "score": null,
+    "reason": null,
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "jobicy:api:162979": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "2026-12-18T02:30:41+00:00",
+    "company": "Supabase",
+    "title": "Platform Engineer - Compute",
+    "location": "Anywhere",
+    "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+    "score": 3.0,
+    "reason": "Junior candidate lacks the deep systems and platform engineering experience required for core infrastructure roles.",
+    "canonical_source": "jobicy",
+    "sources": [
+      "jobicy"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "Platform Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:r-pierce-county-schools-consulti": {
+    "first_seen": "2026-12-18T09:59:12+00:00",
+    "posted_at": "Fri, 18 Dec 2026 09:37:14 GMT",
+    "company": "Remote Employer",
+    "title": "🟢 Green — Infrastructure & Migration Engineer — Pierce County Schools - Consulti",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/funtonetwork/jobs/green-infrastructure-migration-engineer-pierce-county-schools-consulti",
+    "score": 2.0,
+    "reason": "Requires an experienced consultant with senior infrastructure and migration expertise, mismatching junior profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
