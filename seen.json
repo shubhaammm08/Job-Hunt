@@ -17882,5 +17882,126 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4503956200": {
+    "first_seen": "2026-12-18T08:32:35+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Populace World Solutions",
+    "title": "AI/ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503956200",
+    "score": 7.0,
+    "reason": "Good match for an AI/ML Engineer role targeting new grads with Python and LLM experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502081664": {
+    "first_seen": "2026-12-18T08:32:35+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Vastika Inc",
+    "title": "Machine Learning Engineer",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4502081664",
+    "score": 5.0,
+    "reason": "Plausible MLE role in the local region, but lacks explicit details on required deep ML background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502072938": {
+    "first_seen": "2026-12-18T08:32:35+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502072938",
+    "score": 5.0,
+    "reason": "Plausible Python developer role, though located in a different city requiring relocation.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502089323": {
+    "first_seen": "2026-12-18T08:32:35+00:00",
+    "posted_at": "2026-12-18",
+    "company": "The Brand Chimp",
+    "title": "Flutter Developer (0-1 Year Experience)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502089323",
+    "score": 3.0,
+    "reason": "Wrong stack as candidate lacks professional Flutter development experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502062362": {
+    "first_seen": "2026-12-18T08:32:35+00:00",
+    "posted_at": "2026-12-18",
+    "company": "NammaGuru EdTech India Private Limited",
+    "title": "Flutter Developer Internship",
+    "location": "Salem, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502062362",
+    "score": 3.0,
+    "reason": "Wrong stack since the role requires Flutter expertise instead of Python/AI.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
