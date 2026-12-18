@@ -18626,5 +18626,244 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4504146730": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "SCIKIQ",
+    "title": "Generative AI Engineer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504146730",
+    "score": 8.0,
+    "reason": "Strong match for a new-grad GenAI Engineer given candidate's LLM projects.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504162341": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "SabPaisa",
+    "title": "Machine Learning Engineer",
+    "location": "Delhi, Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4504162341",
+    "score": 5.0,
+    "reason": "Plausible ML role, though candidate's profile is more focused on GenAI and backend integration.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504154141": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Amazon",
+    "title": "Machine Learning Engineer II, Amazon Freight",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504154141",
+    "score": 2.0,
+    "reason": "Level II position requires mid-to-senior experience, unsuitable for a new-grad candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502981410": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Testsigma",
+    "title": "Backend Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502981410",
+    "score": 5.0,
+    "reason": "Plausible backend role, but candidate's stack is Python/FastAPI rather than the typical Java/general backend.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502968275": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Citi",
+    "title": "Java Backend Developer-Legacy Application",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4502968275",
+    "score": 2.0,
+    "reason": "Wrong tech stack as the role requires Java, whereas candidate uses Python and Node.js.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4486913607": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Citi",
+    "title": "Java Fullstack Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4486913607",
+    "score": 2.0,
+    "reason": "Wrong tech stack requiring Java instead of candidate's Python and JavaScript stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502968273": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Citi",
+    "title": "Java Full Stack Developer – Spring Boot & Angular",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502968273",
+    "score": 2.0,
+    "reason": "Requires Java Spring Boot and Angular, completely mismatching candidate's Python and React stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504134669": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Flight Centre Travel Group",
+    "title": "Junior Software Engineer - Fullstack",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4504134669",
+    "score": 7.0,
+    "reason": "Good junior fullstack match, aligning well with candidate's web development and JavaScript skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer",
+      "Junior Software Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504129601": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Flexiple",
+    "title": "Software Engineer (Full Stack)",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4504129601",
+    "score": 6.0,
+    "reason": "General full-stack role matches tech stack, but lacks specific AI alignment.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502557605": {
+    "first_seen": "2026-12-18T20:40:38+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Munim - Billing | Accounting | GST Software",
+    "title": "Flutter Developer",
+    "location": "Surat, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4502557605",
+    "score": 2.0,
+    "reason": "Candidate has minimal Flutter experience compared to core Python and AI stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
