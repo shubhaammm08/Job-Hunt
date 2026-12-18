@@ -18239,5 +18239,392 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4502098808": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Ultrabot Innovations",
+    "title": "Python AI Engineer",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4502098808",
+    "score": 8.0,
+    "reason": "Strong match for an entry-level Python AI Engineer role aligning with candidate stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503990566": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Saaki Argus and Averil Consulting",
+    "title": "Generative AI Engineer",
+    "location": "Bangalore Urban, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503990566",
+    "score": 8.0,
+    "reason": "Good match for a Generative AI Engineer role matching candidate's API and LLM project background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503983803": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Info Origin Inc.",
+    "title": "Gen. AI Developer (Python+AI)",
+    "location": "Dehradun, Uttarakhand, India",
+    "url": "https://www.linkedin.com/jobs/view/4503983803",
+    "score": 8.0,
+    "reason": "Relevant Python and AI developer role fitting the new-grad profile well.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4479526831": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "NTT DATA North America",
+    "title": "AI engineer - Advisor",
+    "location": "Bangalore Urban, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4479526831",
+    "score": 4.0,
+    "reason": "Advisor title suggests a senior seniority level mismatch for a new-grad candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502514247": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Aetos Design & Engineering Pvt Ltd",
+    "title": "AI/ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502514247",
+    "score": 6.0,
+    "reason": "Plausible AI/ML role, though candidate lacks dedicated traditional ML background beyond LLM integration.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502090506": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Klypto.in",
+    "title": "Machine Learning Engineer",
+    "location": "Chandigarh, Chandigarh, India",
+    "url": "https://www.linkedin.com/jobs/view/4502090506",
+    "score": 5.0,
+    "reason": "Machine Learning Engineer role requires heavier ML stack than candidate's application-focused AI background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502510270": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "IGS",
+    "title": "Python Developer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4502510270",
+    "score": 8.0,
+    "reason": "Great local Mumbai match for a Python developer role utilizing candidate's core stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503994135": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "People Prime Worldwide",
+    "title": "Python Developer",
+    "location": "Greater Hyderabad Area",
+    "url": "https://www.linkedin.com/jobs/view/4503994135",
+    "score": 7.0,
+    "reason": "Solid Python developer position aligning well with candidate's backend engineering skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503960813": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Talentmatics",
+    "title": "Java Software Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503960813",
+    "score": 2.0,
+    "reason": "Requires Java backend stack which does not match candidate's Python and Node.js profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502099193": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "NAV India",
+    "title": "Full Stack Engineer",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4502099193",
+    "score": 4.0,
+    "reason": "General full stack role without specific AI alignment or clear tech stack match.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502045315": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Nxt9.com",
+    "title": "Full Stack Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502045315",
+    "score": 4.0,
+    "reason": "Generic full stack role missing specific alignment with candidate's core Python and AI focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502918822": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "301io",
+    "title": "Full Stack Developer",
+    "location": "Gandhinagar, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4502918822",
+    "score": 4.0,
+    "reason": "Full stack developer role without explicit Python or AI tooling requirements.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503993238": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "HuntingCube",
+    "title": "Data Analyst",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4503993238",
+    "score": 3.0,
+    "reason": "Data analyst role focusing on data analysis rather than software engineering or AI development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503973794": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Cleantech Industry Resources (CIR)",
+    "title": "Data Analyst",
+    "location": "Ahmedabad, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4503973794",
+    "score": 3.0,
+    "reason": "Data analyst role misaligned with candidate's background as an AI and backend engineer.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4442079130": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "NKT",
+    "title": "Master Data Analyst, Commercial",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4442079130",
+    "score": 3.0,
+    "reason": "Commercial master data analyst position requiring analytics skills rather than engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502915806": {
+    "first_seen": "2026-12-18T16:26:29+00:00",
+    "posted_at": "2026-12-18",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502915806",
+    "score": 4.0,
+    "reason": "Cloud data analyst development role requiring analytics experience over software or AI engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
