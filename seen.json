@@ -18865,5 +18865,102 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4503351260": {
+    "first_seen": "2026-12-19T08:14:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "NeuraNx.ai",
+    "title": "AI/ML Engineer – Python (Chennai)",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503351260",
+    "score": 7.0,
+    "reason": "Strong match for an AI/ML Engineer role matching the candidate's core Python skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504305031": {
+    "first_seen": "2026-12-19T08:14:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "nexsphere.in",
+    "title": "Full Stack Developer in Mumbai (Hybrid)",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4504305031",
+    "score": 6.0,
+    "reason": "Plausible full-stack role in Mumbai, though candidate prefers AI and backend titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503318930": {
+    "first_seen": "2026-12-19T08:14:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4503318930",
+    "score": 3.0,
+    "reason": "Wrong role family as the candidate is an AI and backend engineer, not a Data Analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503332845": {
+    "first_seen": "2026-12-19T08:14:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503332845",
+    "score": 3.0,
+    "reason": "Wrong role family, focusing on data analytics rather than AI or Python backend engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
