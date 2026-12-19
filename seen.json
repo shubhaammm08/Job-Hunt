@@ -19178,5 +19178,195 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4504335051": {
+    "first_seen": "2026-12-19T14:26:18+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Amelia It Services",
+    "title": "AI Developer Associate",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504335051",
+    "score": 8.0,
+    "reason": "Matching junior AI developer role aligning well with candidate's Python and GenAI background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503327474": {
+    "first_seen": "2026-12-19T14:26:18+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Scoutit",
+    "title": "Generative AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503327474",
+    "score": 8.0,
+    "reason": "Directly matches candidate's target title and core Generative AI project experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504340652": {
+    "first_seen": "2026-12-19T14:26:18+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Ford Motor Company",
+    "title": "Python / AI developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504340652",
+    "score": 7.0,
+    "reason": "Python and AI development skills match the requirements for this engineering role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504353287": {
+    "first_seen": "2026-12-19T14:26:18+00:00",
+    "posted_at": "2026-12-19",
+    "company": "TalentConnect",
+    "title": "Python Full Stack Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504353287",
+    "score": 7.0,
+    "reason": "Full-stack role fits candidate's Python, FastAPI, and React tech stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504348267": {
+    "first_seen": "2026-12-19T14:26:18+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Wipro",
+    "title": "DATA ANALYST L4",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504348267",
+    "score": 3.0,
+    "reason": "Wrong role family as candidate is an AI and software engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503364542": {
+    "first_seen": "2026-12-19T14:26:18+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503364542",
+    "score": 3.0,
+    "reason": "Data analyst position does not align with candidate's software and AI engineering profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495593641": {
+    "first_seen": "2026-12-19T14:26:18+00:00",
+    "posted_at": "2026-12-19",
+    "company": "U.S. Bank",
+    "title": "Data Analytics 4",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4495593641",
+    "score": 2.0,
+    "reason": "Senior data analytics role requires a different background than junior AI engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503372208": {
+    "first_seen": "2026-12-19T14:26:18+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Zazzle Salons",
+    "title": "Business Data Analyst",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503372208",
+    "score": 3.0,
+    "reason": "Business data analyst role is outside the candidate's core engineering and AI skill set.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
