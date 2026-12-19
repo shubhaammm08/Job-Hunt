@@ -18962,5 +18962,221 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4503352310": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Codians.ai",
+    "title": "AI / ML Engineer | 4–7+ YOE | Delhi | Immediate Joiner | Onsite-Full Time",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4503352310",
+    "score": 2.0,
+    "reason": "The role requires 4-7+ years of experience, but the candidate only has 1 year.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504329693": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Flexiple",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504329693",
+    "score": 4.0,
+    "reason": "Seniority is too high for a junior candidate with 1 year of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4424679245": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Deloitte",
+    "title": "Microservices JAVA with Node JS-Software Engineer II",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4424679245",
+    "score": 2.0,
+    "reason": "This is a Software Engineer II role requiring Java and Node.js with higher seniority.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "greenhouse:coinbase:8443733": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "2026-12-18T17:02:27-05:00",
+    "company": "Coinbase",
+    "title": "Software Engineer",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
+    "score": 2.0,
+    "reason": "The role is remote-first in the USA, and the candidate is based in India.",
+    "canonical_source": "greenhouse",
+    "sources": [
+      "greenhouse"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:sco-network-engineer-teletrabajo": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "Sat, 19 Dec 2026 05:17:36 GMT",
+    "company": "Remote Employer",
+    "title": "Cisco Network Engineer (Teletrabajo)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/grupo-ns/jobs/cisco-network-engineer-teletrabajo",
+    "score": 0.0,
+    "reason": "Wrong stack and mismatch for network engineering, plus Spanish language description.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 0.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:solidjobsinfrastructure-engineer": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "Sat, 19 Dec 2026 05:19:15 GMT",
+    "company": "Remote Employer",
+    "title": "Infrastructure Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/dropsolid/jobs/infrastructure-engineer",
+    "score": 3.0,
+    "reason": "Infrastructure engineering on GCP is outside the candidate's core development and AI stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM",
+      "CLOUD_DEVOPS"
+    ],
+    "matched_roles": [
+      "Infrastructure Engineer",
+      "Infrastructure Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:o1jobsbackend-engineer-958846511": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "Sat, 19 Dec 2026 05:20:30 GMT",
+    "company": "Remote Employer",
+    "title": "Backend Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511",
+    "score": 5.0,
+    "reason": "Plausible backend contractor role training AI systems, but lacks required seniority match details.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:tes-platform-engineer-1108786233": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "Sat, 19 Dec 2026 06:43:00 GMT",
+    "company": "Remote Employer",
+    "title": "Kubernetes Platform Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/bridgephase/jobs/kubernetes-platform-engineer-1108786233",
+    "score": 2.0,
+    "reason": "Platform engineering for federal government national security requires US presence and higher experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "Platform Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:tion-engineer-remote-opportunity": {
+    "first_seen": "2026-12-19T09:35:12+00:00",
+    "posted_at": "Sat, 19 Dec 2026 07:00:07 +0200",
+    "company": "VetsEZ",
+    "title": "Test Automation Engineer (Remote Opportunity)",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/vetsez-test-automation-engineer-remote-opportunity/",
+    "score": 2.0,
+    "reason": "Role requires Java, Selenium, and US residency, none of which match the candidate profile.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "AUTOMATION",
+      "QA_TESTING"
+    ],
+    "matched_roles": [
+      "Automation Engineer",
+      "Test Automation Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
