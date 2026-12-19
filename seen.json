@@ -19368,5 +19368,341 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4488153027": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Ecolab",
+    "title": "AI Engineer",
+    "location": "Bengaluru East, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4488153027",
+    "score": 8.0,
+    "reason": "Strong match for candidate's AI Engineer background and Python skill set.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503368968": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "A2000 Solutions Private Limited - India",
+    "title": "AI Engineer – AI Applications & Agentic AI",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503368968",
+    "score": 8.0,
+    "reason": "Good match for agentic AI application building matching candidate's project experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502582874": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "TalentRabbit",
+    "title": "Python Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502582874",
+    "score": 7.0,
+    "reason": "Plausible Python developer role matching core skills and junior experience level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4486909729": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Citi",
+    "title": "Reactivate Your Career Program – Python Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4486909729",
+    "score": 3.0,
+    "reason": "Returnship program intended for career break professionals, mismatch for junior candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502599281": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "ComplyDP",
+    "title": "Backend Engineer",
+    "location": "Jabalpur, Madhya Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4502599281",
+    "score": 6.0,
+    "reason": "General backend engineering role aligned with candidate's Python and database skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503372692": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "India's Future Investors - Money Entertainment Reality Show",
+    "title": "Python Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4503372692",
+    "score": 7.0,
+    "reason": "Python developer role matching candidate's backend and API experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504376186": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "TalentConnect",
+    "title": "Python Full Stack Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504376186",
+    "score": 8.0,
+    "reason": "Strong fit for Python full stack skills including React and FastAPI.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4486918573": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Citi",
+    "title": "Java Angular Full Stack Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4486918573",
+    "score": 2.0,
+    "reason": "Requires Java and Angular stack, which the candidate does not use.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503365021": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Career Update",
+    "title": "Full Stack Developer - DOT NET, React",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503365021",
+    "score": 3.0,
+    "reason": "Wrong technology stack, requires .NET which candidate lacks.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504331675": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Code Alphabet",
+    "title": "Full Stack Engineer",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4504331675",
+    "score": 6.0,
+    "reason": "Plausible full-stack role, but lacks specific stack details to confirm fit.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4471499152": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "The Depository Trust & Clearing Corporation (DTCC)",
+    "title": "Software Engineer -  Snowflake Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4471499152",
+    "score": 2.0,
+    "reason": "Wrong focus area, requires specialized Snowflake data engineering experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502579889": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "TalentRabbit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502579889",
+    "score": 4.0,
+    "reason": "Wrong role family, candidate targets AI and backend engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503366990": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503366990",
+    "score": 3.0,
+    "reason": "Data analyst role does not match candidate's AI and backend engineering profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504364640": {
+    "first_seen": "2026-12-19T18:39:06+00:00",
+    "posted_at": "2026-12-19",
+    "company": "Talent to Opportunity",
+    "title": "Data Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504364640",
+    "score": 4.0,
+    "reason": "Data analyst position misaligned with candidate's AI engineering background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
