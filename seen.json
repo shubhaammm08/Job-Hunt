@@ -20043,5 +20043,281 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4502810941": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "SCIKIQ",
+    "title": "GenAI Engineer",
+    "location": "Gurgaon, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502810941",
+    "score": 8.0,
+    "reason": "Strong match for GenAI engineer role aligning well with candidate's LLM integration and API experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "GenAI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503389902": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Scoutit",
+    "title": "AI Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4503389902",
+    "score": 8.0,
+    "reason": "Good match for an AI Engineer role matching the candidate's core target titles and skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4461063339": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "SS&C Technologies",
+    "title": "AI / ML Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4461063339",
+    "score": 5.0,
+    "reason": "Plausible match, but leans more towards traditional ML than the candidate's specific GenAI focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4434351862": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Skild AI",
+    "title": "Computer Vision AI & ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4434351862",
+    "score": 2.0,
+    "reason": "Wrong stack and domain as candidate lacks specific Computer Vision expertise.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502824339": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "TalentRabbit",
+    "title": "Python Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4502824339",
+    "score": 7.0,
+    "reason": "Good match for a Python Developer role fitting the candidate's primary language and junior background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503608306": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Veeam Software",
+    "title": "Software Engineer III - Backend",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4503608306",
+    "score": 3.0,
+    "reason": "Too senior for the candidate with a level III backend engineering requirement.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4477375510": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Clearwater Analytics",
+    "title": "Software Development Engineer III",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4477375510",
+    "score": 3.0,
+    "reason": "Level III SDE role requires significantly more experience than the candidate's two years.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Development Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503394407": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Smart Vision TechLabs",
+    "title": "Hiring: Junior Full Stack Developer (AI-Assisted Development)",
+    "location": "Bhopal, Madhya Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4503394407",
+    "score": 8.0,
+    "reason": "Good match for a junior full stack developer position matching seniority and stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4471847823": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Kumaran Systems",
+    "title": "Java Full Stack - React",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4471847823",
+    "score": 2.0,
+    "reason": "Wrong primary stack; candidate lacks Java expertise required for this full stack role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503611032": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Sprinto",
+    "title": "Full-Stack Engineer - Remote",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503611032",
+    "score": 6.0,
+    "reason": "Plausible full-stack role matching React and Python/Node backend skills, though experience level is broad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503387754": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Talentgigs",
+    "title": "Java - Fullstack Developer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503387754",
+    "score": 2.0,
+    "reason": "Requires Java backend stack which does not match candidate's Python and JavaScript background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4374946439": {
+    "first_seen": "2026-12-20T14:44:33+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Skild AI",
+    "title": "React Native Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4374946439",
+    "score": 3.0,
+    "reason": "Focused on React Native mobile development, whereas candidate specializes in backend and AI integration.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
