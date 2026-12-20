@@ -19704,5 +19704,199 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4503392722": {
+    "first_seen": "2026-12-20T08:30:13+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Machine Learning, Generative AI, 2-4 yrs)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503392722",
+    "score": 6.0,
+    "reason": "Requires 2-4 years experience, slightly above candidate's 2 years, but matches stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503396635": {
+    "first_seen": "2026-12-20T08:30:13+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Scoutit",
+    "title": "Generative AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503396635",
+    "score": 8.0,
+    "reason": "Strong match for Generative AI Engineer aligning with candidate's LLM projects.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504510114": {
+    "first_seen": "2026-12-20T08:30:13+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Flexiple",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504510114",
+    "score": 5.0,
+    "reason": "Plausible ML Engineer role, though candidate is more focused on applied GenAI.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503386917": {
+    "first_seen": "2026-12-20T08:30:13+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503386917",
+    "score": 7.0,
+    "reason": "Good match for a Python developer role matching core backend skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504383996": {
+    "first_seen": "2026-12-20T08:30:13+00:00",
+    "posted_at": "2026-12-20",
+    "company": "TalentConnect",
+    "title": "Python Full Stack Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504383996",
+    "score": 8.0,
+    "reason": "Great fit for Python Full Stack Developer matching Python, React, and FastAPI stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503602320": {
+    "first_seen": "2026-12-20T08:30:13+00:00",
+    "posted_at": "2026-12-20",
+    "company": "MHTECHIN™",
+    "title": "Flutter Developer Intern",
+    "location": "Aurangabad, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503602320",
+    "score": 3.0,
+    "reason": "Wrong seniority as candidate has 2 years experience and is looking for full-time roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503606105": {
+    "first_seen": "2026-12-20T08:30:13+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4503606105",
+    "score": 4.0,
+    "reason": "Wrong role family as candidate is an AI and software engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504377835": {
+    "first_seen": "2026-12-20T08:30:13+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Wipro",
+    "title": "DATA ANALYST L3",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4504377835",
+    "score": 4.0,
+    "reason": "Wrong role family, candidate targets engineering rather than L3 data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
