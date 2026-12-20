@@ -19898,5 +19898,150 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4503390778": {
+    "first_seen": "2026-12-20T09:41:53+00:00",
+    "posted_at": "2026-12-20",
+    "company": "MOR | Stock Trading App",
+    "title": "AI Engineer",
+    "location": "Goa, India",
+    "url": "https://www.linkedin.com/jobs/view/4503390778",
+    "score": 7.0,
+    "reason": "Good match for junior AI engineer skills and target role, though location requires relocation.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:oftware-engineer-agentic-systems": {
+    "first_seen": "2026-12-20T09:41:53+00:00",
+    "posted_at": "Sun, 20 Dec 2026 07:59:35 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer - Agentic Systems",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/starlims-corporation/jobs/software-engineer-agentic-systems",
+    "score": 5.0,
+    "reason": "Plausible match for agentic systems, but experience requirements and enterprise stack specifics are unclear.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ecure-applications-ai-virtual-us": {
+    "first_seen": "2026-12-20T09:41:53+00:00",
+    "posted_at": "Sun, 20 Dec 2026 08:04:33 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer - Shipboard Systems, Secure Applications & AI (Virtual, US)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/avaya/jobs/software-engineer-shipboard-systems-secure-applications-ai-virtual-us",
+    "score": 2.0,
+    "reason": "Role explicitly requires candidates to be based in the US.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:infrastructure-security-engineer": {
+    "first_seen": "2026-12-20T09:41:53+00:00",
+    "posted_at": "Sun, 20 Dec 2026 08:39:46 GMT",
+    "company": "Remote Employer",
+    "title": "Infrastructure Security Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/upstart/jobs/infrastructure-security-engineer",
+    "score": 2.0,
+    "reason": "Wrong stack and wrong job family; candidate focuses on AI and general software development.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "Security Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:developer-fullstack-pleno-senior": {
+    "first_seen": "2026-12-20T09:41:53+00:00",
+    "posted_at": "Sun, 20 Dec 2026 09:19:17 GMT",
+    "company": "Remote Employer",
+    "title": "AI Developer Fullstack - Pleno/Sênior",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/fcamara/jobs/ai-developer-fullstack-pleno-senior",
+    "score": 3.0,
+    "reason": "Seniority mismatch, seeking Pleno/Senior level while candidate is junior.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:iversityjobsai-platform-engineer": {
+    "first_seen": "2026-12-20T09:41:53+00:00",
+    "posted_at": "Sun, 20 Dec 2026 09:30:38 GMT",
+    "company": "Remote Employer",
+    "title": "AI Platform Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/devry-university/jobs/ai-platform-engineer",
+    "score": 3.0,
+    "reason": "Platform engineering role implies a more senior infrastructure focus than candidate's profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "AI Platform Engineer",
+      "Platform Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
