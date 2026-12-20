@@ -20319,5 +20319,434 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4504525750": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Cornerstone OnDemand",
+    "title": "Associate AI Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504525750",
+    "score": 8.0,
+    "reason": "Associate AI Engineer matches junior seniority and core skills nicely.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4488499145": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Ecolab",
+    "title": "AI Engineer",
+    "location": "Bengaluru East, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4488499145",
+    "score": 6.0,
+    "reason": "AI Engineer role is a plausible fit, though experience expectations are vague.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504509778": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "TalentConnect",
+    "title": "Python Full Stack Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504509778",
+    "score": 7.0,
+    "reason": "Python Full Stack Developer matches the candidate stack and target roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504500397": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Flexiple",
+    "title": "AI Backend Engineer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504500397",
+    "score": 8.0,
+    "reason": "AI Backend Engineer aligns well with Python and LLM integration experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer",
+      "AI Backend Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504516812": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Flexiple",
+    "title": "Software Engineer (Full Stack)",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4504516812",
+    "score": 7.0,
+    "reason": "Full Stack Software Engineer matches junior profile and web stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503612922": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Visafy",
+    "title": "AI Full-Stack Developer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4503612922",
+    "score": 8.0,
+    "reason": "AI Full-Stack Developer directly combines the candidate's exact target areas.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504507980": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Flexiple",
+    "title": "Full Stack Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504507980",
+    "score": 7.0,
+    "reason": "Full Stack Developer fits the candidate's web development background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503604768": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Talentgigs",
+    "title": "Java - Fullstack Developer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503604768",
+    "score": 2.0,
+    "reason": "Requires Java stack, which the candidate does not use.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4465517578": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "IBM",
+    "title": "Application Developer-Google Cloud FullStack",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4465517578",
+    "score": 6.0,
+    "reason": "Matches full-stack profile, but lacks explicit Google Cloud enterprise experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Application Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503397553": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Scoutit",
+    "title": "Full Stack Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503397553",
+    "score": 8.0,
+    "reason": "Strong match for full-stack developer skills and junior-to-mid experience level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503605917": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "HiroJet",
+    "title": "Flutter Developer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503605917",
+    "score": 7.0,
+    "reason": "Candidate has direct Flutter project experience matching this local role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504386318": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Wipro",
+    "title": "DATA ANALYST L4",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504386318",
+    "score": 3.0,
+    "reason": "Role is for a Data Analyst, which falls outside primary software and AI target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502823470": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "TalentRabbit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4502823470",
+    "score": 3.0,
+    "reason": "Data analyst role does not align with software engineering and AI core skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4502815616": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "CortixIQ GI",
+    "title": "Data Analyst",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4502815616",
+    "score": 3.0,
+    "reason": "Data analytics focus does not match candidate's backend and AI engineering background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503618498": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4503618498",
+    "score": 3.0,
+    "reason": "Cloud data analyst focus does not match backend and AI engineering core competency.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504509793": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "Talent to Opportunity",
+    "title": "Data Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504509793",
+    "score": 3.0,
+    "reason": "General data analyst position is misaligned with engineering and AI career targets.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504505975": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "TalentConnect",
+    "title": "Data Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504505975",
+    "score": 2.0,
+    "reason": "Wrong role family; candidate is an AI and software engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503605580": {
+    "first_seen": "2026-12-20T20:13:20+00:00",
+    "posted_at": "2026-12-20",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4503605580",
+    "score": 1.0,
+    "reason": "Wrong stack and role; candidate lacks Power BI experience and targets engineering positions.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
