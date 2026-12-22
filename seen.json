@@ -22341,5 +22341,412 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4505158285": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Fortive",
+    "title": "Associate AI-ML Engineer",
+    "location": "Bengaluru East, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505158285",
+    "score": 7.0,
+    "reason": "Good match for an associate-level AI role matching the candidate's target title and profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504408151": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Scoutit",
+    "title": "Generative AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504408151",
+    "score": 8.0,
+    "reason": "Strong match for a Generative AI Engineer role aligning with candidate's LLM integration project background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504098422": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Scoutit",
+    "title": "AI Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504098422",
+    "score": 8.0,
+    "reason": "Strong match as an AI Engineer position matching the candidate's core skills and target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505153780": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Flexiple",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505153780",
+    "score": 6.0,
+    "reason": "Plausible match, though leans slightly more toward traditional ML than the candidate's applied AI focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505157157": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Zyoin Group",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505157157",
+    "score": 5.0,
+    "reason": "Plausible match with real gaps in heavy core machine learning algorithms compared to applied LLM work.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505149937": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "YMinds.AI",
+    "title": "AI/ML Engineer (7+ Yrs) | Remote | 15 days to Immediate Joiners Only",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505149937",
+    "score": 2.0,
+    "reason": "Wrong seniority; requires 7+ years of experience while candidate has 2 years.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505143822": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Protiviti",
+    "title": "AI Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505143822",
+    "score": 7.0,
+    "reason": "Good match for an AI Engineer role matching the candidate's skills and experience level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495882832": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4495882832",
+    "score": 6.0,
+    "reason": "Plausible AI/ML role at a large consultancy, though details are sparse regarding exact seniority.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503168564": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "DAMBARUU",
+    "title": "Python Django Developer*",
+    "location": "Cuttack, Odisha, India",
+    "url": "https://www.linkedin.com/jobs/view/4503168564",
+    "score": 4.0,
+    "reason": "Candidate lacks Django experience, focusing on FastAPI instead.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504420883": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504420883",
+    "score": 5.0,
+    "reason": "Generic Python developer role, but lacks specific framework details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505159178": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Gemburg",
+    "title": "API Backend Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505159178",
+    "score": 5.0,
+    "reason": "API backend role matches Python/FastAPI background, but lacks tech stack details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504421285": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "iVoyant",
+    "title": "Software Engineer – Java & Spring Boot",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504421285",
+    "score": 2.0,
+    "reason": "Wrong tech stack; candidate uses Python/Node.js, not Java and Spring Boot.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503150705": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "M2P Fintech",
+    "title": "SDE 2 - Java",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503150705",
+    "score": 2.0,
+    "reason": "Seniority and tech stack mismatch; requires Java for an SDE 2 role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "SDE"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504416531": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "techcarrot",
+    "title": "Flutter Developer",
+    "location": "Greater Chennai Area",
+    "url": "https://www.linkedin.com/jobs/view/4504416531",
+    "score": 6.0,
+    "reason": "Matches candidate's Flutter skills, but mobile is secondary to AI and backend.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504403175": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4504403175",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate is an AI and backend engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505122531": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Wipro",
+    "title": "DATA ANALYST L3",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505122531",
+    "score": 3.0,
+    "reason": "Wrong role family and seniority mismatch for an L3 data analyst position.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504418575": {
+    "first_seen": "2026-12-22T09:17:42+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504418575",
+    "score": 3.0,
+    "reason": "Role is Data Analyst, which does not match candidate's software and AI engineering background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
