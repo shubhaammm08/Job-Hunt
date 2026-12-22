@@ -22748,5 +22748,149 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4505166554": {
+    "first_seen": "2026-12-22T10:41:01+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Anblicks",
+    "title": "AI Engineer",
+    "location": "Ahmedabad, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4505166554",
+    "score": 6.0,
+    "reason": "Matching role and stack, but location requires relocating from Mumbai to Ahmedabad.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4432390215": {
+    "first_seen": "2026-12-22T10:41:01+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Litmus7",
+    "title": "AI Engineer",
+    "location": "Trivandrum, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4432390215",
+    "score": 5.0,
+    "reason": "Matching role, but requires relocating to Trivandrum.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505141996": {
+    "first_seen": "2026-12-22T10:41:01+00:00",
+    "posted_at": "2026-12-22",
+    "company": "Luxoft",
+    "title": "Python Developer with AWS",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505141996",
+    "score": 4.0,
+    "reason": "Candidate lacks required AWS experience for this Python role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:bssnowflake-advanced-ai-engineer": {
+    "first_seen": "2026-12-22T10:41:01+00:00",
+    "posted_at": "Tue, 22 Dec 2026 09:10:10 GMT",
+    "company": "Remote Employer",
+    "title": "Snowflake Advanced AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/accenture/jobs/snowflake-advanced-ai-engineer",
+    "score": 3.0,
+    "reason": "Advanced AI Engineer title implies a senior level beyond candidate's 1 year experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ineer-developer-experience-india": {
+    "first_seen": "2026-12-22T10:41:01+00:00",
+    "posted_at": "Tue, 22 Dec 2026 09:17:44 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer, Developer Experience - India",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/jumpcloud/jobs/software-engineer-developer-experience-india",
+    "score": 4.0,
+    "reason": "Generic software engineer role lacking specific stack alignment with candidate profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ineer-python-java-apis-and-react": {
+    "first_seen": "2026-12-22T10:41:01+00:00",
+    "posted_at": "Tue, 22 Dec 2026 10:22:33 GMT",
+    "company": "Remote Employer",
+    "title": "#143717 - Full-Stack Software Engineer - Python/Java, APIs and React",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/143717-full-stack-software-engineer-python-java-apis-and-react",
+    "score": 5.0,
+    "reason": "Matches Python and React skills, but requires Java which the candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
