@@ -23606,5 +23606,441 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4504672130": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "2026-12-23",
+    "company": "ThreatXIntel",
+    "title": "Gen AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504672130",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505911781": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Innova ESI",
+    "title": "GenAI / Agentic AI Engineer – GCP",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505911781",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Agentic AI Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505913494": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Flexiple",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505913494",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504668339": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Jobaaj.com",
+    "title": "Python Full Stack Developer (Django, Angular)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504668339",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505926036": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Scan-IT",
+    "title": "Software Engineer-Full Stack",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4505926036",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504662095": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Dhanzo- finance expert in 10 minutes",
+    "title": "Software Engineer Intern/Associate",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504662095",
+    "score": null,
+    "reason": null,
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:srezifijobsjunior-ai-ml-engineer": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 08:51:21 GMT",
+    "company": "Remote Employer",
+    "title": "Junior AI/ML Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/junior-ai-ml-engineer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:zifijobsjunior-backend-developer": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 08:51:45 GMT",
+    "company": "Remote Employer",
+    "title": "Junior Backend Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/junior-backend-developer",
+    "score": null,
+    "reason": null,
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": null,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:aniesrezifijobssoftware-engineer": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 08:52:23 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/software-engineer",
+    "score": 5.0,
+    "reason": "Uses React and Node, but requires deep TypeScript stack experience which the candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ompaniesrezifijobsreact-engineer": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 08:52:56 GMT",
+    "company": "Remote Employer",
+    "title": "React Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/react-engineer",
+    "score": 6.0,
+    "reason": "Matches frontend React skills, but lacks explicit TypeScript proficiency mentioned in profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "React Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:esrezifijobsai-software-engineer": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 08:53:22 GMT",
+    "company": "Remote Employer",
+    "title": "AI Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/ai-software-engineer",
+    "score": 8.0,
+    "reason": "Strong match for AI and LLM engineering background, fitting the candidate's core skill set.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "AI Software Engineer",
+      "Software Engineer",
+      "AI Software Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:paniesrezifijobsnode-js-engineer": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 08:53:47 GMT",
+    "company": "Remote Employer",
+    "title": "Node.js Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/node-js-engineer",
+    "score": 7.0,
+    "reason": "Good fit for Node.js backend development and API crawling experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Node.js Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:nowflake-and-dashboard-reporting": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 09:35:45 GMT",
+    "company": "Remote Employer",
+    "title": "#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/147305-data-analyst-sql-snowflake-and-dashboard-reporting",
+    "score": 4.0,
+    "reason": "Requires specific Snowflake and heavy BI analytics experience beyond primary software focus.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:a-data-analyst-specialist-remote": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 10:05:38 GMT",
+    "company": "Remote Employer",
+    "title": "BigData Data Analyst Specialist | Remote",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/aircompany/jobs/bigdata-data-analyst-specialist-remote",
+    "score": 3.0,
+    "reason": "Role description focuses on Portuguese market and specialized consulting rather than standard engineering.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:-incjobscloud-solutions-engineer": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 10:07:50 GMT",
+    "company": "Remote Employer",
+    "title": "Cloud Solutions Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/integrated-technology-strategies-inc/jobs/cloud-solutions-engineer",
+    "score": 2.0,
+    "reason": "Cloud solutions engineering for US government/commercial initiatives requires US location and clearance context.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DEPLOYMENT",
+      "PRODUCT_TECH"
+    ],
+    "matched_roles": [
+      "Solutions Engineer",
+      "Solutions Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:tyjobsplatform-security-engineer": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 10:10:21 GMT",
+    "company": "Remote Employer",
+    "title": "Platform Security Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/beazley-security/jobs/platform-security-engineer",
+    "score": 1.0,
+    "reason": "Platform Security Engineer is the wrong specialty for an AI and software engineering profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SECURITY"
+    ],
+    "matched_roles": [
+      "Security Engineer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:developer-ingles-100-teletrabajo": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 10:11:01 GMT",
+    "company": "Remote Employer",
+    "title": "Java Software Developer + Inglés (100% teletrabajo)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/buzzmn/jobs/java-software-developer-ingles-100-teletrabajo",
+    "score": 2.0,
+    "reason": "Wrong programming stack; candidate lacks Java experience.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:d-operations-engineer-100-remoto": {
+    "first_seen": "2026-12-23T10:44:59+00:00",
+    "posted_at": "Wed, 23 Dec 2026 10:21:41 GMT",
+    "company": "Remote Employer",
+    "title": "AWS Cloud Operations Engineer (100% Remoto)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/buzzmn/jobs/aws-cloud-operations-engineer-100-remoto",
+    "score": 1.0,
+    "reason": "Requires AWS cloud operations expertise and location in Spain, which candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
