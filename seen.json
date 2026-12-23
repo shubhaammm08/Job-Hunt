@@ -23416,5 +23416,195 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4504655174": {
+    "first_seen": "2026-12-23T08:57:06+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Scoutit",
+    "title": "Generative AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504655174",
+    "score": 8.0,
+    "reason": "Strong match for a Generative AI Engineer role given the candidate's practical LLM project experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503576443": {
+    "first_seen": "2026-12-23T08:57:06+00:00",
+    "posted_at": "2026-12-23",
+    "company": "SLB",
+    "title": "Back End Software Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503576443",
+    "score": 7.0,
+    "reason": "Good match for backend engineering matching candidate's Python and database stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503569697": {
+    "first_seen": "2026-12-23T08:57:06+00:00",
+    "posted_at": "2026-12-23",
+    "company": "SLB",
+    "title": "Full Stack Software Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503569697",
+    "score": 7.0,
+    "reason": "Good match for a full stack role leveraging candidate's TypeScript, React, and Python skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504648833": {
+    "first_seen": "2026-12-23T08:57:06+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Wisemonk",
+    "title": "Full Stack Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504648833",
+    "score": 5.0,
+    "reason": "Plausible full-stack role, but location in Hyderabad presents a geographical mismatch.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504643400": {
+    "first_seen": "2026-12-23T08:57:06+00:00",
+    "posted_at": "2026-12-23",
+    "company": "HertzworkZ",
+    "title": "Flutter App Developer Intern",
+    "location": "Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504643400",
+    "score": 3.0,
+    "reason": "Candidate has 2 years of experience and is past seeking internships.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504645675": {
+    "first_seen": "2026-12-23T08:57:06+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4504645675",
+    "score": 4.0,
+    "reason": "Role focuses on data analysis rather than the candidate's core AI and backend engineering profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504665031": {
+    "first_seen": "2026-12-23T08:57:06+00:00",
+    "posted_at": "2026-12-23",
+    "company": "SBNRI",
+    "title": "Data Analyst -Fintech",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504665031",
+    "score": 4.0,
+    "reason": "Data analyst role is a mismatch for a candidate targeting AI and full-stack positions.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504647405": {
+    "first_seen": "2026-12-23T08:57:06+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504647405",
+    "score": 4.0,
+    "reason": "Data analyst title does not align with the candidate's target software and AI titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
