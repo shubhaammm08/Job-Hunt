@@ -24042,5 +24042,654 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4504679723": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "NuPlay AI",
+    "title": "Machine Learning Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504679723",
+    "score": 6.0,
+    "reason": "Matches candidate's AI Engineer title and Python stack, though experience requirements are unstated.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505956590": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Weekday AI (YC W21)",
+    "title": "AI Engineer",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4505956590",
+    "score": 8.0,
+    "reason": "Strong match for an AI Engineer role located in the candidate's target region.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495180476": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4495180476",
+    "score": 5.0,
+    "reason": "Plausible AI/ML role, but requires relocation to Chennai and lacks specific description details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504671361": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "emagine",
+    "title": "AI Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504671361",
+    "score": 5.0,
+    "reason": "Plausible AI Engineer role in Bengaluru, but lacks clear experience requirements.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504640745": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Scoutit",
+    "title": "AI Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504640745",
+    "score": 5.0,
+    "reason": "Matches AI Engineer title, but requires relocation to Hyderabad without detailed requirements.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495179440": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4495179440",
+    "score": 6.0,
+    "reason": "Good match for AI/ML skills with appropriate junior to mid-level alignment.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495132806": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Deloitte",
+    "title": "Applied AI Engineer (Azure) - Software Specialist Engineer II",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4495132806",
+    "score": 4.0,
+    "reason": "Role specifies Azure cloud expertise, which is absent from the candidate's core skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Applied AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495173875": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "IBM",
+    "title": "Data Engineer-Machine Learning",
+    "location": "Kochi, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4495173875",
+    "score": 4.0,
+    "reason": "Data Engineer role leans towards data engineering rather than the candidate's AI focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503597202": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "ThoughtSol Infotech Ltd.",
+    "title": "Machine Learning Engineer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4503597202",
+    "score": 6.0,
+    "reason": "General machine learning role lacks specific requirements but aligns well with candidate's AI background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505931339": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Amgen",
+    "title": "Machine Learning Engineer (Commercial)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505931339",
+    "score": 5.0,
+    "reason": "Commercial ML role at Amgen, but lacks details on experience requirements or exact stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504676370": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Talentmatics",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504676370",
+    "score": 7.0,
+    "reason": "Standard Python developer role that matches candidate's core language and experience level well.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504634780": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Mizuho",
+    "title": "AVP-Python Developer",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4504634780",
+    "score": 2.0,
+    "reason": "AVP seniority title is a severe mismatch for a new-grad candidate with two years of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505955718": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Weekday AI (YC W21)",
+    "title": "Python Developer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505955718",
+    "score": 7.0,
+    "reason": "Python developer role at a YC startup, matching candidate's stack and early-career profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503598300": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "ApTask",
+    "title": "Python Developer (MCP Gateway)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4503598300",
+    "score": 6.0,
+    "reason": "Python developer role with MCP gateway, matching Python skills but lacking specific experience bounds.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503807244": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "SecOps Solution",
+    "title": "Backend Engineer (Python/Flask)",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503807244",
+    "score": 8.0,
+    "reason": "Strong match for a Python/Flask backend engineer located in Mumbai, matching candidate's tech stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503591981": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Emkay Global Financial Services Ltd",
+    "title": "Software Developer",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4503591981",
+    "score": 6.0,
+    "reason": "General software developer role in the Mumbai region, fitting candidate's location and background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504674962": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Data Eminence",
+    "title": "Python Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4504674962",
+    "score": 8.0,
+    "reason": "Strong match for Python backend skills and aligns well with the candidate's target profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4495831551": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Linde Engineering",
+    "title": "Software Developer (ReactJS + Python)",
+    "location": "Vadodara, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4495831551",
+    "score": 8.0,
+    "reason": "Good match requiring React and Python, fitting the candidate's full-stack and Python background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505949121": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Truelancer Staffing",
+    "title": "Flutter & React Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505949121",
+    "score": 4.0,
+    "reason": "Missing Flutter skill required for the position despite having React experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "React Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505945576": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "BotMakers Private Limited",
+    "title": "Flutter Developer Intern (Android Developer)",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4505945576",
+    "score": 3.0,
+    "reason": "Wrong stack (Flutter) and internship seniority is too low for the candidate's experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503815783": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "kaushalsaathi",
+    "title": "Software Engineer Intern",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4503815783",
+    "score": 3.0,
+    "reason": "Internship role is below the candidate's current experience level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503594201": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Cantellat Solutions",
+    "title": "Data Analyst",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4503594201",
+    "score": 4.0,
+    "reason": "Role focuses on data analysis rather than the candidate's AI engineering and backend focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504667657": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Gowitek | Agentic AI + Digital Transformation Partner",
+    "title": "Data Analyst",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4504667657",
+    "score": 4.0,
+    "reason": "Data analyst role does not match the target AI and backend engineering titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503598148": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "InfraTech Insights",
+    "title": "Data Analyst",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4503598148",
+    "score": 4.0,
+    "reason": "Data analyst position diverges from the candidate's software and AI engineering stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504664974": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504664974",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate targets AI and backend engineering, not data analytics.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4405468143": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "RZR",
+    "title": "Data Analyst - Programmatic",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4405468143",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate's background is in AI and full-stack development, not programmatic data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503562893": {
+    "first_seen": "2026-12-23T17:32:18+00:00",
+    "posted_at": "2026-12-23",
+    "company": "Barclays",
+    "title": "Data Analyst",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4503562893",
+    "score": 3.0,
+    "reason": "Role mismatch; candidate focuses on software and AI engineering rather than data analytics.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
