@@ -24982,5 +24982,125 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4488212377": {
+    "first_seen": "2026-12-24T10:51:24+00:00",
+    "posted_at": "2026-12-24",
+    "company": "UST",
+    "title": "ML Engineer II",
+    "location": "Kolkata, West Bengal, India",
+    "url": "https://www.linkedin.com/jobs/view/4488212377",
+    "score": 6.0,
+    "reason": "Junior candidate matches ML Engineer II role, but location Kolkata is outside target areas.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506147695": {
+    "first_seen": "2026-12-24T10:51:24+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Flexiple",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506147695",
+    "score": 6.0,
+    "reason": "Relevant ML Engineer role, but location Bengaluru does not match preferred Mumbai or remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:g-and-ddos-protection-1224342497": {
+    "first_seen": "2026-12-24T10:51:24+00:00",
+    "posted_at": "Thu, 24 Dec 2026 10:22:13 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer (Networking and DDoS Protection)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/gcore/jobs/software-engineer-networking-and-ddos-protection-1224342497",
+    "score": 3.0,
+    "reason": "Role requires specialized networking and DDoS protection expertise which candidate lacks.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:aniesvaltech-usjobsdata-engineer": {
+    "first_seen": "2026-12-24T10:51:24+00:00",
+    "posted_at": "Thu, 24 Dec 2026 10:24:32 GMT",
+    "company": "Remote Employer",
+    "title": "Data Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/valtech-us/jobs/data-engineer",
+    "score": 4.0,
+    "reason": "Data engineering role focused on enterprise data systems rather than the candidate's core AI or backend stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:tware-developer-ai-ml-automation": {
+    "first_seen": "2026-12-24T10:51:24+00:00",
+    "posted_at": "Thu, 24 Dec 2026 10:46:23 GMT",
+    "company": "Remote Employer",
+    "title": "Software Developer, AI/ML & Automation",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/xcalibur-multiphysics/jobs/software-developer-ai-ml-automation",
+    "score": 8.0,
+    "reason": "Strong match for AI/ML and automation skills with a remote setup.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
