@@ -24691,5 +24691,296 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4506148629": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Solvative",
+    "title": "AI/ML Engineer",
+    "location": "Ahmedabad, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4506148629",
+    "score": 7.0,
+    "reason": "Good match for an AI/ML Engineer role matching the candidate's core skills and target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504974387": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Scoutit",
+    "title": "Generative AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504974387",
+    "score": 8.0,
+    "reason": "Strong match for a Generative AI Engineer leveraging the candidate's LLM and Python expertise.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504968649": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Scoutit",
+    "title": "AI Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504968649",
+    "score": 8.0,
+    "reason": "Strong match for an AI Engineer role aligning with the candidate's primary background and skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506113361": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Techno-Comp Computer Services Pvt. Ltd.",
+    "title": "Machine Learning Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4506113361",
+    "score": 5.0,
+    "reason": "Plausible match, but candidate leans more towards AI/LLM integration than traditional machine learning engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504971167": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504971167",
+    "score": 7.0,
+    "reason": "Good match for a Python Developer role utilizing the candidate's Python and backend experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504976475": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "ACL Digital",
+    "title": "Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504976475",
+    "score": 7.0,
+    "reason": "Good match for a Python Developer role fitting the candidate's technical skill set.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504685413": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Ebitaus",
+    "title": "Software Engineer (Java Developer)",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504685413",
+    "score": 2.0,
+    "reason": "Wrong stack; the role requires Java development, which is outside the candidate's core technologies.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506147510": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Snapmint",
+    "title": "SDE III",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506147510",
+    "score": 2.0,
+    "reason": "Wrong seniority; SDE III is too senior for a junior candidate with two years of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "SDE"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506145485": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "JSM Consulting Inc.",
+    "title": "Flutter Developer (3�4 years)",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506145485",
+    "score": 3.0,
+    "reason": "Requires 3 to 4 years of Flutter experience and targets mobile development rather than AI engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504963848": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4504963848",
+    "score": 2.0,
+    "reason": "Wrong role family and stack; candidate is an AI/Backend engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504980296": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504980296",
+    "score": 2.0,
+    "reason": "Wrong role family and stack; candidate focuses on AI and backend engineering, not data analytics.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504975071": {
+    "first_seen": "2026-12-24T09:03:07+00:00",
+    "posted_at": "2026-12-24",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4504975071",
+    "score": 2.0,
+    "reason": "Data analyst role does not match candidate's core profile in AI engineering and Python backend development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
