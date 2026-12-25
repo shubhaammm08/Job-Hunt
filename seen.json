@@ -25509,5 +25509,202 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4501966640": {
+    "first_seen": "2026-12-25T09:15:55+00:00",
+    "posted_at": "2026-12-25",
+    "company": "DHL",
+    "title": "Associate Software Engineer - AI/ML Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4501966640",
+    "score": 8.0,
+    "reason": "Associate AI/ML role aligns well with candidate's background in AI engineering and Python stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer",
+      "Software Engineer",
+      "Associate Software Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506328941": {
+    "first_seen": "2026-12-25T09:15:55+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Generative AI, 2-4 yrs)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4506328941",
+    "score": 6.0,
+    "reason": "Requires 2-4 years experience, slightly above candidate's documented new-grad/2 years experience level.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506347198": {
+    "first_seen": "2026-12-25T09:15:55+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Generative AI, 2-4 yrs)",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506347198",
+    "score": 6.0,
+    "reason": "Requires 2-4 years experience, located in Pune which matches candidate's region context closely.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505241046": {
+    "first_seen": "2026-12-25T09:15:55+00:00",
+    "posted_at": "2026-12-25",
+    "company": "SoftSages Technology",
+    "title": "AI/ML Engineer",
+    "location": "Vadodara, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4505241046",
+    "score": 5.0,
+    "reason": "Generic AI/ML engineering role with unspecified requirements and remote location constraints.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504440804": {
+    "first_seen": "2026-12-25T09:15:55+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Bajrangi Astro Private Limited",
+    "title": "Full Stack Developer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4504440804",
+    "score": 5.0,
+    "reason": "Full stack developer role matches tech stack, but in Noida while candidate is in Mumbai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505230644": {
+    "first_seen": "2026-12-25T09:15:55+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4505230644",
+    "score": 3.0,
+    "reason": "Data analyst role does not match candidate's core engineering and AI development focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505228615": {
+    "first_seen": "2026-12-25T09:15:55+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505228615",
+    "score": 3.0,
+    "reason": "Data analyst position diverges from candidate's target titles in AI and backend development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505227569": {
+    "first_seen": "2026-12-25T09:15:55+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505227569",
+    "score": 3.0,
+    "reason": "Cloud data analyst role mismatches candidate's software engineering and GenAI profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
