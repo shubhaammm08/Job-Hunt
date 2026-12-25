@@ -25706,5 +25706,177 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4506336384": {
+    "first_seen": "2026-12-25T10:59:51+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Generative AI, 2-4 yrs)",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4506336384",
+    "score": 4.0,
+    "reason": "Requires 2-4 years of experience, whereas candidate has only 1 year.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505223795": {
+    "first_seen": "2026-12-25T10:59:51+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Scoutit",
+    "title": "Generative AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505223795",
+    "score": 6.0,
+    "reason": "Matches GenAI skill set, but lacks experience depth for a specialized engineer role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Generative AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4481100766": {
+    "first_seen": "2026-12-25T10:59:51+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Nextpower",
+    "title": "Applied AI Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4481100766",
+    "score": 5.0,
+    "reason": "Relevant AI domain, but location is Hyderabad while candidate targets Mumbai or Remote.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Applied AI Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506338475": {
+    "first_seen": "2026-12-25T10:59:51+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Flexiple",
+    "title": "ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506338475",
+    "score": 5.0,
+    "reason": "Matches ML profile, but located in Bengaluru against candidate location preferences.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506349332": {
+    "first_seen": "2026-12-25T10:59:51+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Cytel",
+    "title": "Software Engineer II (Full Stack Developer - C# and React)",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506349332",
+    "score": 3.0,
+    "reason": "Requires Software Engineer II level and C# backend stack which candidate does not have.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer",
+      "Full Stack Developer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:national-operations-data-analyst": {
+    "first_seen": "2026-12-25T10:59:51+00:00",
+    "posted_at": "Fri, 25 Dec 2026 10:08:35 GMT",
+    "company": "Remote Employer",
+    "title": "National Operations Data Analyst",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/best-friends-animal-society/jobs/national-operations-data-analyst",
+    "score": 2.0,
+    "reason": "Requires candidates to be located in the Continental United States.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:icsjobsmgr-business-intelligence": {
+    "first_seen": "2026-12-25T10:59:51+00:00",
+    "posted_at": "Fri, 25 Dec 2026 10:27:31 GMT",
+    "company": "Remote Employer",
+    "title": "Mgr Business Intelligence",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/myriad-genetics/jobs/mgr-business-intelligence",
+    "score": 2.0,
+    "reason": "Manager level role requiring extensive leadership and experience beyond a junior candidate.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineering"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
