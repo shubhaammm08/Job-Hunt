@@ -25878,5 +25878,315 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4505235919": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "MailerMen",
+    "title": "AI / Machine Learning Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4505235919",
+    "score": 7.0,
+    "reason": "Good match for an AI engineer role in Pune aligning with candidate's primary skill set.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4489075423": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Infosys",
+    "title": "AI / LLM Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4489075423",
+    "score": 8.0,
+    "reason": "Strong match for an LLM engineer role located in Pune matching the candidate's core stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "LLM Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4489069715": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Infosys",
+    "title": "DAAI - AI/ML Engineer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4489069715",
+    "score": 5.0,
+    "reason": "Plausible AI/ML Engineer role, but location in Noida differs from candidate's Mumbai/Pune preference.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498197159": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Nagpur, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498197159",
+    "score": 5.0,
+    "reason": "Plausible role, though location is in Nagpur and lacks explicit stack details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506334423": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Persistent Systems",
+    "title": "GenAI Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506334423",
+    "score": 8.0,
+    "reason": "Strong GenAI role in Pune matching candidate's hands-on experience with LLM APIs and tools.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "GenAI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504256937": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Tech Prescient",
+    "title": "Python Developer",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4504256937",
+    "score": 7.0,
+    "reason": "Good match for a Python developer role located within the Mumbai Metropolitan Region.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498148283": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "JPMorganChase",
+    "title": "Software Engineer II - Python",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4498148283",
+    "score": 3.0,
+    "reason": "Seniority mismatch as Software Engineer II typically requires more than one year of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4503815578": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "HackerKernel",
+    "title": "Python AI Developer",
+    "location": "Bhopal, Madhya Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4503815578",
+    "score": 6.0,
+    "reason": "Plausible Python AI developer role, though location in Bhopal creates relocation friction.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4496704576": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Bain & Company",
+    "title": "Analyst - ENR (Full Stack Developer) CoE",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4496704576",
+    "score": 6.0,
+    "reason": "Full-stack role matches tech stack, but lacks explicit experience requirements and seniority details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4462854650": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Syfe",
+    "title": "Backend Engineer (SDE II) - India",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4462854650",
+    "score": 3.0,
+    "reason": "SDE II seniority level is too high for a new-grad candidate.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "SDE",
+      "Backend Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4463544586": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Synechron",
+    "title": "Java Backend Developer",
+    "location": "Khairatabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4463544586",
+    "score": 1.0,
+    "reason": "Requires Java, which is completely outside the candidate's Python and TypeScript stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4489217048": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Citi",
+    "title": "Java Fullstack Developer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4489217048",
+    "score": 1.0,
+    "reason": "Requires Java, which does not align with the candidate's Python and Node.js background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506367243": {
+    "first_seen": "2026-12-25T17:18:38+00:00",
+    "posted_at": "2026-12-25",
+    "company": "Flexiple",
+    "title": "Full Stack Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4506367243",
+    "score": 5.0,
+    "reason": "General full-stack role matches skills, but lacks seniority and experience details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
