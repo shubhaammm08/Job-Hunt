@@ -26520,5 +26520,322 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4446743061": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "EXL",
+    "title": "GenAI Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4446743061",
+    "score": 8.0,
+    "reason": "Strong match for a junior GenAI engineer with API integration experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "GenAI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4462926516": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Deloitte",
+    "title": "Applied AI Engineer - Software Specialist Engineer II",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4462926516",
+    "score": 7.0,
+    "reason": "Good match for an applied AI role matching candidate target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Applied AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504288513": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "algoleap",
+    "title": "AL/ML Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4504288513",
+    "score": 6.0,
+    "reason": "Plausible AI/ML engineering role, though details are sparse.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4462928455": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Deloitte",
+    "title": "Applied AI Engineer - Software Specialist Engineer II",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4462928455",
+    "score": 7.0,
+    "reason": "Matches the candidate's target AI engineering focus well.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Applied AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506391682": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Talent to Opportunity",
+    "title": "Junior AI Engineer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4506391682",
+    "score": 9.0,
+    "reason": "Perfect seniority and role alignment for a junior AI engineer.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 9.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4417879431": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Burns & McDonnell India",
+    "title": "AI Engineer TSG",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4417879431",
+    "score": 7.0,
+    "reason": "Good fit for an AI engineer position in India.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505500016": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "MailerMen",
+    "title": "Backend Developer (Fresher)",
+    "location": "Ahmedabad, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4505500016",
+    "score": 5.0,
+    "reason": "Slightly under-leveled as a fresher backend role given candidate experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4473940071": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "PUMA Group",
+    "title": "Software Engineer II - Consumer Intelligence & Engagement",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4473940071",
+    "score": 4.0,
+    "reason": "Software Engineer II typically requires more seniority than junior.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504709235": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Oathmen Advisory",
+    "title": "Full-Stack Developer – Mobile Applications & Data Systems",
+    "location": "Bhopal, Madhya Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4504709235",
+    "score": 6.0,
+    "reason": "Full-stack role matches tech stack, but lacks specific mobile application details.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505293384": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Way2Agribusiness India Pvt. Ltd.",
+    "title": "Intern - AI Software Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505293384",
+    "score": 4.0,
+    "reason": "Candidate has two years experience, making an internship role a step backward.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "AI Software Engineer",
+      "Software Engineer",
+      "AI Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504700539": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Pepup HR",
+    "title": "Data Analyst",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4504700539",
+    "score": 3.0,
+    "reason": "Data analyst title and focus diverge from candidate's AI engineering and backend profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4446574626": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "EXL",
+    "title": "Data Analyst Fintech",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4446574626",
+    "score": 3.0,
+    "reason": "Fintech data analyst role does not align with core AI and backend engineering skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505286663": {
+    "first_seen": "2026-12-26T16:32:11+00:00",
+    "posted_at": "2026-12-26",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4505286663",
+    "score": 2.0,
+    "reason": "Role requires dedicated Power BI expertise which is not present in candidate's skill set.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
