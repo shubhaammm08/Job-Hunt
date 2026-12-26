@@ -26188,5 +26188,293 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4505271841": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505271841",
+    "score": 7.0,
+    "reason": "Good match for a Python developer role matching the candidate's core stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4405914493": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Genex Technocrats",
+    "title": "Python and Django Full Stack Developer",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4405914493",
+    "score": 7.0,
+    "reason": "Strong stack match for a Python and Django full stack developer role.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505268876": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Archer",
+    "title": "Custom Software Engineer (Python, 2-4 yrs)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505268876",
+    "score": 6.0,
+    "reason": "Plausible match, though experience range leans slightly high for a 2-year junior.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505268883": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Archer",
+    "title": "Custom Software Engineer (Python, 2-4 yrs)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505268883",
+    "score": 6.0,
+    "reason": "Plausible match, though experience range leans slightly high for a 2-year junior.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504700078": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Impactx digital media private limited",
+    "title": "Full-stack Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4504700078",
+    "score": 6.0,
+    "reason": "Plausible full-stack role aligning with the candidate's secondary target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504279824": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Ekatraa.in",
+    "title": "Full Stack Engineer- Product and Technology",
+    "location": "Bhubaneswar, Odisha, India",
+    "url": "https://www.linkedin.com/jobs/view/4504279824",
+    "score": 6.0,
+    "reason": "Plausible full-stack engineering role fitting the candidate's skill set.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4489706132": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Sell Front",
+    "title": "Software Developer Intern (Full-Stack & AI)",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4489706132",
+    "score": 4.0,
+    "reason": "Wrong seniority level as an internship is a step down for a 2-year experienced engineer.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505279624": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4505279624",
+    "score": 2.0,
+    "reason": "Wrong role family as the candidate is a software and AI engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505269934": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505269934",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate is an AI and backend engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505282195": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505282195",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate specializes in AI and full-stack development, not cloud data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505289249": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4505289249",
+    "score": 2.0,
+    "reason": "Wrong role family and missing required Power BI skill.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505291219": {
+    "first_seen": "2026-12-26T08:52:01+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Dugar Overseas Limited",
+    "title": "Data Analyst",
+    "location": "Neemrana, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4505291219",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate profile focuses on software and AI engineering rather than data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
