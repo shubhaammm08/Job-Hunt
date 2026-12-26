@@ -26476,5 +26476,49 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4505281728": {
+    "first_seen": "2026-12-26T10:31:46+00:00",
+    "posted_at": "2026-12-26",
+    "company": "Codequery Technology",
+    "title": "Junior React Native Developer(0-2yrs)",
+    "location": "Patna, Bihar, India",
+    "url": "https://www.linkedin.com/jobs/view/4505281728",
+    "score": 3.0,
+    "reason": "Wrong mobile stack; candidate uses Flutter, while this role requires React Native.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:pcompaniesallatajobsai-developer": {
+    "first_seen": "2026-12-26T10:31:46+00:00",
+    "posted_at": "Sat, 26 Dec 2026 07:08:44 GMT",
+    "company": "Remote Employer",
+    "title": "AI Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/allata/jobs/ai-developer",
+    "score": 5.0,
+    "reason": "Junior AI developer role matches profile, but lacks experience requirements and stack details.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
