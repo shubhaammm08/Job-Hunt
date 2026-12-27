@@ -26837,5 +26837,145 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4506635277": {
+    "first_seen": "2026-12-27T09:04:28+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Tarlton.io",
+    "title": "Next JS / Typescript Full Stack Engineer",
+    "location": "New Delhi, Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4506635277",
+    "score": 7.0,
+    "reason": "Good stack match with TypeScript, but lacks explicit Next.js experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4485054761": {
+    "first_seen": "2026-12-27T09:04:28+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Cyient",
+    "title": "Full Stack Developer",
+    "location": "Greater Hyderabad Area",
+    "url": "https://www.linkedin.com/jobs/view/4485054761",
+    "score": 4.0,
+    "reason": "Generic full stack role with insufficient description details for a strong match.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505513295": {
+    "first_seen": "2026-12-27T09:04:28+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Talentgigs",
+    "title": "Java - Fullstack Developer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4505513295",
+    "score": 2.0,
+    "reason": "Requires Java enterprise stack which is completely missing from the profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506619943": {
+    "first_seen": "2026-12-27T09:04:28+00:00",
+    "posted_at": "2026-12-27",
+    "company": "STEPS Talent",
+    "title": "Full Stack Engineer",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506619943",
+    "score": 5.0,
+    "reason": "Plausible full stack role, but lacks specific stack requirements to verify fit.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505520024": {
+    "first_seen": "2026-12-27T09:04:28+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505520024",
+    "score": 4.0,
+    "reason": "Data analyst development role, but candidate's focus is primarily AI and full-stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505524045": {
+    "first_seen": "2026-12-27T09:04:28+00:00",
+    "posted_at": "2026-12-27",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4505524045",
+    "score": 2.0,
+    "reason": "Requires Power BI which is not listed in the candidate's core skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
