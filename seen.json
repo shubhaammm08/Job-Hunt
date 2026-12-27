@@ -27141,5 +27141,217 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4505527069": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Accenture services Pvt Ltd",
+    "title": "AI / ML Engineer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505527069",
+    "score": 7.0,
+    "reason": "Good match for junior AI/ML engineer role matching candidate target titles and skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4482866225": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "GRUNDFOS",
+    "title": "CBS CSU Associate AI Engineer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4482866225",
+    "score": 8.0,
+    "reason": "Strong match for an associate AI engineer role aligning well with candidate profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505531189": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Jobaaj.com",
+    "title": "Java Full Stack Developer J151",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505531189",
+    "score": 2.0,
+    "reason": "Wrong stack, requires Java which is not part of candidate core skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4456458444": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Kumaran Systems",
+    "title": ".Net Fullstack Developer",
+    "location": "Greater Hyderabad Area",
+    "url": "https://www.linkedin.com/jobs/view/4456458444",
+    "score": 2.0,
+    "reason": "Wrong stack, requires .NET which candidate does not have.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4504724979": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "NXUS",
+    "title": "Full Stack Developer Internship",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4504724979",
+    "score": 6.0,
+    "reason": "Plausible full-stack internship, though candidate has 2 years experience making it slightly junior.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505516803": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4505516803",
+    "score": 3.0,
+    "reason": "Wrong role family, candidate targets AI and backend engineering, not data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505515819": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505515819",
+    "score": 3.0,
+    "reason": "Wrong role family, focused on data analysis rather than AI or software engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505509900": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505509900",
+    "score": 3.0,
+    "reason": "Wrong role family, cloud data analyst role does not match candidate core stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505525395": {
+    "first_seen": "2026-12-27T17:02:45+00:00",
+    "posted_at": "2026-12-27",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4505525395",
+    "score": 2.0,
+    "reason": "Wrong stack and role focus, focusing on Power BI analytics rather than AI or backend engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
