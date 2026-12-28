@@ -27353,5 +27353,271 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4505535759": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "Silentra Networks",
+    "title": "Software Engineer - AI/ML",
+    "location": "Thiruvananthapuram, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4505535759",
+    "score": 7.0,
+    "reason": "Good match for an AI engineer role aligning with the candidate's core skills and new-grad status.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505555649": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "TekWissen India",
+    "title": "AI/ML Platform Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505555649",
+    "score": 5.0,
+    "reason": "Platform engineering focuses heavily on infrastructure rather than the candidate's core AI and full-stack background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "ML Platform Engineer",
+      "Platform Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505557769": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "Boostimize",
+    "title": "Applied AI Engineer (Azure OpenAI, RAG & PDF Extraction)",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505557769",
+    "score": 8.0,
+    "reason": "Strong match for an Applied AI Engineer role featuring RAG and LLM extraction matching candidate projects.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer",
+      "Applied AI Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505549933": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "Talentmatics",
+    "title": "Backend Developer (Python & Microservices)",
+    "location": "Pune City, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4505549933",
+    "score": 7.0,
+    "reason": "Good Python backend role, though microservices scale might be a slight stretch.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505554114": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505554114",
+    "score": 7.0,
+    "reason": "Solid Python developer position fitting the candidate's target titles and skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506679380": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "Recrui8",
+    "title": "Backend Developer - Java & Spring Boot Engineering",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506679380",
+    "score": 2.0,
+    "reason": "Wrong stack as the candidate lacks Java and Spring Boot experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506683301": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "Innova ESI",
+    "title": "Full Stack Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506683301",
+    "score": 6.0,
+    "reason": "Plausible full-stack role, though lack of detailed description leaves some stack uncertainty.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505543273": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "VisCommerce",
+    "title": "Software Engineer - 3D Graphics Engineer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4505543273",
+    "score": 1.0,
+    "reason": "Wrong domain and stack since the candidate has no 3D graphics engineering experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506654917": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "Wipro",
+    "title": "DATA ANALYST L3",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506654917",
+    "score": 3.0,
+    "reason": "Wrong role family; candidate is an AI and full-stack engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505557144": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505557144",
+    "score": 3.0,
+    "reason": "Wrong role family; data analyst position does not align with AI or backend development profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505565157": {
+    "first_seen": "2026-12-28T10:01:15+00:00",
+    "posted_at": "2026-12-28",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4505565157",
+    "score": 4.0,
+    "reason": "Pure Power BI role, whereas candidate's primary focus is AI engineering and full-stack development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
