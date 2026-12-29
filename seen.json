@@ -29170,5 +29170,270 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4506211586": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Qloron Pvt Ltd",
+    "title": "Machine Learning Engineer (ML Engineer)",
+    "location": "Mumbai Metropolitan Region",
+    "url": "https://www.linkedin.com/jobs/view/4506211586",
+    "score": 6.0,
+    "reason": "Good local ML role, but description lacks specifics to confirm stack alignment.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer",
+      "Machine Learning Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506237374": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Moutups",
+    "title": "Backend Developer (Python DRF)",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4506237374",
+    "score": 4.0,
+    "reason": "Requires Django Rest Framework which is not part of candidate's core stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506219793": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Infosys",
+    "title": "Python Full Stack Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506219793",
+    "score": 5.0,
+    "reason": "Matches python full stack profile, though location and exact requirements are vague.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506208449": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Shuru",
+    "title": "Python Engineer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506208449",
+    "score": 8.0,
+    "reason": "Strong match for a local Python Engineer role matching candidate's junior experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505855285": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "ServCrust",
+    "title": "Data Analyst",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505855285",
+    "score": 2.0,
+    "reason": "Wrong role family; candidate is an AI/backend engineer, not a data analyst.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505857903": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505857903",
+    "score": 2.0,
+    "reason": "Wrong role family; candidate focuses on engineering rather than data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507049882": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "U.S. Bank",
+    "title": "Fraud Data Analyst - Authentication Strategy",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4507049882",
+    "score": 2.0,
+    "reason": "Wrong role family; candidate lacks data analyst background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505878113": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "SBNRI",
+    "title": "Data Analyst -Fintech",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505878113",
+    "score": 2.0,
+    "reason": "Wrong role family; data analyst role does not align with engineering targets.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507069076": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "U.S. Bank",
+    "title": "Fraud Data Analyst - Performance & Strategic Analytics",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4507069076",
+    "score": 2.0,
+    "reason": "Role requires a data analyst profile, whereas the candidate is an AI and backend engineer.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506241269": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4506241269",
+    "score": 2.0,
+    "reason": "Role focuses on data analysis and cloud engineering rather than AI or Python backend development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4490690840": {
+    "first_seen": "2026-12-29T18:11:41+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Redwood Software",
+    "title": "Data Analyst",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4490690840",
+    "score": 2.0,
+    "reason": "Data analyst position does not match the candidate's core background in AI and software engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
