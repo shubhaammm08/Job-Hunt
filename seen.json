@@ -28728,5 +28728,447 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4503783626": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4503783626",
+    "score": 5.0,
+    "reason": "Matches AI skill set, but lacks specified experience level and location is outside Mumbai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4501914525": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Accenture in India",
+    "title": "AI / ML Engineer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4501914525",
+    "score": 4.0,
+    "reason": "Matches AI profile, but location in Gurugram does not match candidate preferences.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4446731185": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "2026-12-29",
+    "company": "EXL",
+    "title": "Gen AI Engineer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4446731185",
+    "score": 4.0,
+    "reason": "Gen AI role aligns with stack, but location in Noida is outside target locations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505870606": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "2026-12-29",
+    "company": "EPAM Systems",
+    "title": "Python Software Engineer - Algorithms & Data structures",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505870606",
+    "score": 4.0,
+    "reason": "Python match, but location in Hyderabad and missing exact seniority details limit fit.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505063433": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Pilgrim",
+    "title": "Software Developer",
+    "location": "Mumbai, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4505063433",
+    "score": 6.0,
+    "reason": "Software Developer role in Mumbai matches location and junior profile plausibly.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507025321": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "2026-12-29",
+    "company": "BNP Paribas",
+    "title": "Java Backend Developer",
+    "location": "Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4507025321",
+    "score": 2.0,
+    "reason": "Java backend stack does not match candidate's Python and Node.js background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ll-stack-senior-selecao-continua": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:12:40 GMT",
+    "company": "Remote Employer",
+    "title": "Engenheiro(a) de Software Full Stack Sênior [Seleção Contínua]",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/asaas/jobs/engenheiro-a-de-software-full-stack-senior-selecao-continua",
+    "score": 2.0,
+    "reason": "Senior full-stack role requires Portuguese and higher seniority than junior candidate.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:kjobscloud-migration-engineer-co": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:12:40 GMT",
+    "company": "Remote Employer",
+    "title": "Cloud Migration Engineer - CO",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/whitestack/jobs/cloud-migration-engineer-co",
+    "score": 1.0,
+    "reason": "Cloud migration role requires Spanish and does not match candidate's AI and development stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 1.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:sappcompaniesvecjobsdata-analyst": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:12:59 GMT",
+    "company": "Remote Employer",
+    "title": "DATA ANALYST",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/vec/jobs/data-analyst",
+    "score": 3.0,
+    "reason": "Portuguese language requirement and data analyst role mismatch candidate stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:aniesrezifijobsnode-js-developer": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:22:47 GMT",
+    "company": "Remote Employer",
+    "title": "Backend Node.js Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer",
+    "score": 6.0,
+    "reason": "Matches Node.js backend skills, but experience level is undefined.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Node.js Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:mpaniesrezifijobsgen-ai-engineer": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:22:53 GMT",
+    "company": "Remote Employer",
+    "title": "Generative AI Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/gen-ai-engineer",
+    "score": 7.0,
+    "reason": "Good match for candidate's GenAI and LLM skills.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "GENAI_AGENTIC"
+    ],
+    "matched_roles": [
+      "AI Developer",
+      "Generative AI Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:rezifijobsfrontend-web-developer": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:23:00 GMT",
+    "company": "Remote Employer",
+    "title": "React.js Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/frontend-web-developer",
+    "score": 6.0,
+    "reason": "React skills match, but candidate is more generalist than dedicated frontend.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:fijobsreact-full-stack-developer": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:23:06 GMT",
+    "company": "Remote Employer",
+    "title": "Full Stack Node.js Developer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer",
+    "score": 7.0,
+    "reason": "Matches React and Node.js full stack skill set.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Node.js Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:fijobsfresher-back-end-developer": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:23:13 GMT",
+    "company": "Remote Employer",
+    "title": "Backend Developer Fresher",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer",
+    "score": 8.0,
+    "reason": "Entry-level backend role matches candidate experience and Node.js skills.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:esrezifijobsfresher-ai-developer": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:23:19 GMT",
+    "company": "Remote Employer",
+    "title": "AI Engineer Fresher",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer",
+    "score": 9.0,
+    "reason": "Strong match for junior AI engineer with prompt engineering and LLM focus.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 9.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:fijobsfresher-software-developer": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:23:32 GMT",
+    "company": "Remote Employer",
+    "title": "Full Stack Developer Fresher",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/fresher-software-developer",
+    "score": 8.0,
+    "reason": "Fresher full-stack role aligns well with React and Node.js capabilities.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:zifijobsjunior-software-engineer": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:23:51 GMT",
+    "company": "Remote Employer",
+    "title": "New Grad Software Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/rezifi/jobs/junior-software-engineer",
+    "score": 8.0,
+    "reason": "Strong match for a junior full-stack role matching React and Node.js skills.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:kjobscloud-migration-engineer-mx": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 10:41:54 GMT",
+    "company": "Remote Employer",
+    "title": "Cloud Migration Engineer - MX",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/whitestack/jobs/cloud-migration-engineer-mx",
+    "score": 2.0,
+    "reason": "Wrong focus on cloud migration with Spanish language requirements.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:italjobsplatform-engineer-dgraph": {
+    "first_seen": "2026-12-29T11:34:14+00:00",
+    "posted_at": "Tue, 29 Dec 2026 11:06:25 GMT",
+    "company": "Remote Employer",
+    "title": "Platform Engineer - Dgraph",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/istari-digital/jobs/platform-engineer-dgraph",
+    "score": 3.0,
+    "reason": "Seniority and platform engineering focus do not align with candidate profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "PLATFORM"
+    ],
+    "matched_roles": [
+      "Platform Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
