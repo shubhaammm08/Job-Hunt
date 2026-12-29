@@ -28520,5 +28520,213 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4507018260": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "iDWTeam",
+    "title": "JUNIOR AI ENGINEERS",
+    "location": "Thiruvananthapuram, Kerala, India",
+    "url": "https://www.linkedin.com/jobs/view/4507018260",
+    "score": 8.0,
+    "reason": "Junior AI Engineer role matches candidate's target titles and Python skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505878161": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Scoutit",
+    "title": "AI Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4505878161",
+    "score": 7.0,
+    "reason": "AI Engineer role aligns well with candidate's Python and LLM integration background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505839800": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "SoftSages Technology",
+    "title": "Java Software Engineer",
+    "location": "Vadodara, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4505839800",
+    "score": 2.0,
+    "reason": "Wrong stack; requires Java whereas candidate uses Python and Node.js.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505873290": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Scoutit",
+    "title": "Java Backend Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505873290",
+    "score": 2.0,
+    "reason": "Wrong stack; role requires Java backend development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505834932": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Zensar Technologies",
+    "title": "Flutter Developer",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4505834932",
+    "score": 5.0,
+    "reason": "Candidate has Flutter experience, but role targets dedicated Flutter developers rather than AI.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505833840": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505833840",
+    "score": 3.0,
+    "reason": "Data analyst role does not match candidate's AI engineering and backend focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505831835": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "Info Origin Inc.",
+    "title": "Pharma Data Analytics",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4505831835",
+    "score": 3.0,
+    "reason": "Data analytics position falls outside candidate's target AI and Python engineering titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506897950": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "FE fundinfo",
+    "title": "Data Analyst",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4506897950",
+    "score": 3.0,
+    "reason": "Data analyst role misaligned with candidate's AI and software engineering profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505878080": {
+    "first_seen": "2026-12-29T09:48:45+00:00",
+    "posted_at": "2026-12-29",
+    "company": "WEDTREE ONLINE STORE PRIVATE LIMITED",
+    "title": "Data Analyst",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4505878080",
+    "score": 3.0,
+    "reason": "Wrong role family as the candidate targets AI and backend engineering, not data analysis.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
