@@ -29435,5 +29435,219 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4506297147": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "SolGuruz®",
+    "title": "AI/ML Engineer (WFO - Ahmedabad)",
+    "location": "Ahmedabad, Gujarat, India",
+    "url": "https://www.linkedin.com/jobs/view/4506297147",
+    "score": 8.0,
+    "reason": "Strong match for candidate's AI engineering background and target titles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506508354": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "TELSYS WEB INFOTECH PRIVATE LIMITED",
+    "title": "Python Developer",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4506508354",
+    "score": 7.0,
+    "reason": "Good match for Python skills, aligning well with target backend roles.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506297252": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4506297252",
+    "score": 7.0,
+    "reason": "Matches candidate's Python proficiency and general backend focus.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505361325": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "AlphaHAQ",
+    "title": "Python Developer",
+    "location": "Gurugram, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505361325",
+    "score": 7.0,
+    "reason": "Solid Python developer role fitting candidate's primary skill set.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505344223": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "Algonox Technologies",
+    "title": "Python Developer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505344223",
+    "score": 7.0,
+    "reason": "Aligns well with Python backend experience and target role criteria.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506283569": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "Paribus AI",
+    "title": "Python Backend Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506283569",
+    "score": 8.0,
+    "reason": "Combines Python backend requirements with AI context at an AI company.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Backend Engineer",
+      "Python Backend Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507357123": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "Innova ESI",
+    "title": "Python Developer (Only Immediate)",
+    "location": "Bangalore Urban, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4507357123",
+    "score": 7.0,
+    "reason": "Standard Python developer role matching core programming skills.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506291928": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "Fireblaze AI School",
+    "title": "Full Stack Developer",
+    "location": "Nagpur, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506291928",
+    "score": 8.0,
+    "reason": "Full stack role matches candidate's stack and presence in Maharashtra.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507350121": {
+    "first_seen": "2026-12-30T09:40:07+00:00",
+    "posted_at": "2026-12-30",
+    "company": "EngRadar",
+    "title": "Fullstack Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4507350121",
+    "score": 7.0,
+    "reason": "Good match for junior full-stack profile with matching technical stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
