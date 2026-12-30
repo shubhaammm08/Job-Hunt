@@ -29902,5 +29902,124 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4507393395": {
+    "first_seen": "2026-12-30T17:51:05+00:00",
+    "posted_at": "2026-12-30",
+    "company": "EAZYGURUS IT TRAINING",
+    "title": "AI/ML Engineer",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4507393395",
+    "score": 8.0,
+    "reason": "Strong match for junior AI/ML profile focusing on Python and LLM integrations.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506510988": {
+    "first_seen": "2026-12-30T17:51:05+00:00",
+    "posted_at": "2026-12-30",
+    "company": "CotoPay",
+    "title": "Software Engineer - App Developer",
+    "location": "Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4506510988",
+    "score": 5.0,
+    "reason": "Plausible app developer role, but candidate lacks deep dedicated mobile framework experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505394049": {
+    "first_seen": "2026-12-30T17:51:05+00:00",
+    "posted_at": "2026-12-30",
+    "company": "TGG Technologies Private Limited (ChfMart)",
+    "title": "Full-stack Developer",
+    "location": "Guwahati, Assam, India",
+    "url": "https://www.linkedin.com/jobs/view/4505394049",
+    "score": 7.0,
+    "reason": "Good match for full-stack developer aligning well with candidate's React and Node.js stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506293698": {
+    "first_seen": "2026-12-30T17:51:05+00:00",
+    "posted_at": "2026-12-30",
+    "company": "Dhyati",
+    "title": "Full Stack Integration Engineer (MarTech, Tracking & mobile app SDKS)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506293698",
+    "score": 4.0,
+    "reason": "Wrong specialization focusing on MarTech and mobile SDKs rather than core backend or AI.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE",
+      "PRODUCT_TECH"
+    ],
+    "matched_roles": [
+      "Integration Engineer",
+      "Integration Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507324291": {
+    "first_seen": "2026-12-30T17:51:05+00:00",
+    "posted_at": "2026-12-30",
+    "company": "Internshala",
+    "title": "Software Development Engineering (App) Internship in Gurgaon",
+    "location": "Gurgaon, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4507324291",
+    "score": 3.0,
+    "reason": "An internship role is a step down for a candidate with 2 years of experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
