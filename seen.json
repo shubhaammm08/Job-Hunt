@@ -30141,5 +30141,102 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4506708750": {
+    "first_seen": "2026-12-31T17:59:29+00:00",
+    "posted_at": "2026-12-31",
+    "company": "Talentgigs",
+    "title": "Python Developer",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4506708750",
+    "score": 6.0,
+    "reason": "General Python developer role matching core stack, but experience level is unspecified.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4505750158": {
+    "first_seen": "2026-12-31T17:59:29+00:00",
+    "posted_at": "2026-12-31",
+    "company": "Swarnasky Technologies",
+    "title": "Python Developer –  (7+ Years Experience Immediate Joiner)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4505750158",
+    "score": 2.0,
+    "reason": "Requires 7+ years of experience, whereas candidate has only 2 years.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Python Developer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4498370988": {
+    "first_seen": "2026-12-31T17:59:29+00:00",
+    "posted_at": "2026-12-31",
+    "company": "Archer",
+    "title": "Custom Software Engineer (Python, 2-4 yrs)",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4498370988",
+    "score": 5.0,
+    "reason": "Requires 2-4 years of experience, slightly above the candidate's 2 years.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507595196": {
+    "first_seen": "2026-12-31T17:59:29+00:00",
+    "posted_at": "2026-12-31",
+    "company": "Societe Generale Global Solution Centre",
+    "title": "Specialist Software Engineer - Python Developer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4507595196",
+    "score": 4.0,
+    "reason": "Specialist engineer title indicates higher seniority than the candidate's new-grad profile.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer",
+      "Python Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
