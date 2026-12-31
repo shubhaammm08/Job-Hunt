@@ -30021,5 +30021,125 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "himalayas:rss:analytics-engineer-perioperative": {
+    "first_seen": "2026-12-31T11:28:47+00:00",
+    "posted_at": "Thu, 31 Dec 2026 10:17:09 GMT",
+    "company": "Remote Employer",
+    "title": "AI Analytics Engineer - Perioperative",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/ochsner-health/jobs/ai-analytics-engineer-perioperative",
+    "score": 3.0,
+    "reason": "Lacks required data analytics stack and healthcare domain experience for this role.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Analytics Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ed-systems-networking-3684512545": {
+    "first_seen": "2026-12-31T11:28:47+00:00",
+    "posted_at": "Thu, 31 Dec 2026 10:17:11 GMT",
+    "company": "Remote Employer",
+    "title": "Software Engineer, Distributed Systems & Networking",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/ford/jobs/software-engineer-distributed-systems-networking-3684512545",
+    "score": 2.0,
+    "reason": "Role focuses on distributed systems and networking at massive scale, mismatching junior profile.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:lvedor-fullstack-time-de-produto": {
+    "first_seen": "2026-12-31T11:28:47+00:00",
+    "posted_at": "Thu, 31 Dec 2026 11:06:54 GMT",
+    "company": "Remote Employer",
+    "title": "Desenvolvedor Fullstack (Time de Produto)",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/contaja/jobs/desenvolvedor-fullstack-time-de-produto",
+    "score": 2.0,
+    "reason": "Job description and requirements are entirely in Portuguese, which the candidate does not list.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [],
+    "matched_roles": [],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:iosjobsdata-engineer-data-bricks": {
+    "first_seen": "2026-12-31T11:28:47+00:00",
+    "posted_at": "Thu, 31 Dec 2026 11:24:08 GMT",
+    "company": "Remote Employer",
+    "title": "Data Engineer - Data Bricks",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/angel-studios/jobs/data-engineer-data-bricks",
+    "score": 3.0,
+    "reason": "Requires specific Databricks data engineering experience which is outside the candidate's core stack.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "nodesk:rss:trike-ai-systems-engineer-remote": {
+    "first_seen": "2026-12-31T11:28:47+00:00",
+    "posted_at": "Wed, 30 Dec 2026 19:20:04 +0200",
+    "company": "CrowdStrike",
+    "title": "AI Systems Engineer (Remote)",
+    "location": "Remote",
+    "url": "https://nodesk.co/remote-jobs/crowdstrike-ai-systems-engineer-remote/",
+    "score": 4.0,
+    "reason": "CrowdStrike enterprise AI systems role requires senior distributed systems experience beyond a junior engineer.",
+    "canonical_source": "nodesk",
+    "sources": [
+      "nodesk"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "PLATFORM",
+      "OTHER_TECH"
+    ],
+    "matched_roles": [
+      "AI Systems Engineer",
+      "AI Systems Engineer",
+      "Systems Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
