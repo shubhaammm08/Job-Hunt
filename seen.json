@@ -30238,5 +30238,149 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4506776446": {
+    "first_seen": "2027-01-01T09:57:46+00:00",
+    "posted_at": "2027-01-01",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Generative AI, 2-4 yrs)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.linkedin.com/jobs/view/4506776446",
+    "score": 3.0,
+    "reason": "Requires 2-4 years of experience, but candidate is a new graduate with zero years of professional experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506784132": {
+    "first_seen": "2027-01-01T09:57:46+00:00",
+    "posted_at": "2027-01-01",
+    "company": "Archer",
+    "title": "AI / ML Engineer (Generative AI, 2-4 yrs)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506784132",
+    "score": 3.0,
+    "reason": "Requires 2-4 years of experience, but candidate is a new graduate with zero years of professional experience.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "ML Engineer"
+    ],
+    "fit_score": 3.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506780350": {
+    "first_seen": "2027-01-01T09:57:46+00:00",
+    "posted_at": "2027-01-01",
+    "company": "Scoutit",
+    "title": "Data Analyst",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506780350",
+    "score": 2.0,
+    "reason": "Role is Data Analyst, whereas candidate targets AI and backend development positions.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506766505": {
+    "first_seen": "2027-01-01T09:57:46+00:00",
+    "posted_at": "2027-01-01",
+    "company": "Husky Technologies",
+    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.linkedin.com/jobs/view/4506766505",
+    "score": 2.0,
+    "reason": "Role is Data Analyst, which does not match candidate's core profile in AI and backend engineering.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506757584": {
+    "first_seen": "2027-01-01T09:57:46+00:00",
+    "posted_at": "2027-01-01",
+    "company": "Whipl",
+    "title": "Data Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4506757584",
+    "score": 2.0,
+    "reason": "Role is Data Analyst, completely misaligned with the candidate's software and AI engineering background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "Data Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506779418": {
+    "first_seen": "2027-01-01T09:57:46+00:00",
+    "posted_at": "2027-01-01",
+    "company": "JobSPhere",
+    "title": "Power BI Analyst",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4506779418",
+    "score": 2.0,
+    "reason": "Role is Power BI Analyst, while candidate focuses on full-stack development and generative AI integration.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA"
+    ],
+    "matched_roles": [
+      "BI Analyst"
+    ],
+    "fit_score": 2.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
