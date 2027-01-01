@@ -30498,5 +30498,152 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4506786446": {
+    "first_seen": "2027-01-01T18:22:30+00:00",
+    "posted_at": "2027-01-01",
+    "company": "UBS",
+    "title": "AI Engineer (Forward Deployed), AI Solutions",
+    "location": "Pune Division, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4506786446",
+    "score": 6.0,
+    "reason": "Forward-deployed AI Engineer role in Pune matches candidate's AI focus, but experience requirements are unspecified.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4475908028": {
+    "first_seen": "2027-01-01T18:22:30+00:00",
+    "posted_at": "2027-01-01",
+    "company": "BCG X",
+    "title": "Delivery AI Software Engineer",
+    "location": "Gurgaon, Haryana, India",
+    "url": "https://www.linkedin.com/jobs/view/4475908028",
+    "score": 7.0,
+    "reason": "BCG X Delivery AI Software Engineer role aligns well with candidate's AI development and software stack.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "AI_CORE",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "AI Software Engineer",
+      "Software Engineer",
+      "AI Software Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506774958": {
+    "first_seen": "2027-01-01T18:22:30+00:00",
+    "posted_at": "2027-01-01",
+    "company": "Design Tokri",
+    "title": "Full Stack Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4506774958",
+    "score": 5.0,
+    "reason": "Full Stack Engineer role in Bengaluru is a plausible match, though location requires relocation from Mumbai.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506741856": {
+    "first_seen": "2027-01-01T18:22:30+00:00",
+    "posted_at": "2027-01-01",
+    "company": "EduKation Group",
+    "title": "Full Stack Developer (AI/LLM) – Night Shift",
+    "location": "New Delhi, Delhi, India",
+    "url": "https://www.linkedin.com/jobs/view/4506741856",
+    "score": 8.0,
+    "reason": "Full Stack Developer with AI/LLM focus strongly matches candidate's specific blend of skills and projects.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Developer"
+    ],
+    "fit_score": 8.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4506758866": {
+    "first_seen": "2027-01-01T18:22:30+00:00",
+    "posted_at": "2027-01-01",
+    "company": "VISALIV PRIVATE LIMITED",
+    "title": "Full Stack Engineer",
+    "location": "Noida, Uttar Pradesh, India",
+    "url": "https://www.linkedin.com/jobs/view/4506758866",
+    "score": 5.0,
+    "reason": "Generic Full Stack Engineer role requires relocation to Noida with no explicit mention of AI work.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4476959606": {
+    "first_seen": "2027-01-01T18:22:30+00:00",
+    "posted_at": "2027-01-01",
+    "company": "Revun",
+    "title": "Full-Stack Developer",
+    "location": "Jaipur, Rajasthan, India",
+    "url": "https://www.linkedin.com/jobs/view/4476959606",
+    "score": 4.0,
+    "reason": "Full-Stack Developer role in Jaipur is a generic fit requiring relocation and lacking AI components.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full-Stack Developer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
