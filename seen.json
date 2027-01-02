@@ -30645,5 +30645,127 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4507123845": {
+    "first_seen": "2027-01-02T09:25:07+00:00",
+    "posted_at": "2027-01-02",
+    "company": "MaxIQ",
+    "title": "Backend Engineer – Python & Data Engineering",
+    "location": "Pune District, Maharashtra, India",
+    "url": "https://www.linkedin.com/jobs/view/4507123845",
+    "score": 7.0,
+    "reason": "Good match for Python backend skills, located in India.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "DATA",
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Data Engineering",
+      "Backend Engineer"
+    ],
+    "fit_score": 7.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507119879": {
+    "first_seen": "2027-01-02T09:25:07+00:00",
+    "posted_at": "2027-01-02",
+    "company": "Archer",
+    "title": "Custom Software Engineer (Python, 2-4 yrs)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4507119879",
+    "score": 5.0,
+    "reason": "Requires 2-4 years experience, slightly above candidate's 2 years.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507963525": {
+    "first_seen": "2027-01-02T09:25:07+00:00",
+    "posted_at": "2027-01-02",
+    "company": "TaskVerse",
+    "title": "Software Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4507963525",
+    "score": 5.0,
+    "reason": "Broad software developer role in India with unstated experience requirements.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Software Developer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507972186": {
+    "first_seen": "2027-01-02T09:25:07+00:00",
+    "posted_at": "2027-01-02",
+    "company": "TaskVerse",
+    "title": "Flutter Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4507972186",
+    "score": 6.0,
+    "reason": "Matches candidate's Flutter and mobile development background.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "linkedin:4507120860": {
+    "first_seen": "2027-01-02T09:25:07+00:00",
+    "posted_at": "2027-01-02",
+    "company": "Talemexa",
+    "title": "Flutter Developer",
+    "location": "India",
+    "url": "https://www.linkedin.com/jobs/view/4507120860",
+    "score": 6.0,
+    "reason": "Fits candidate's Flutter experience for mobile app development.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Flutter Developer"
+    ],
+    "fit_score": 6.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
