@@ -30767,5 +30767,78 @@
     "emailed": true,
     "applied": false,
     "applied_on": null
+  },
+  "linkedin:4507139238": {
+    "first_seen": "2027-01-02T10:44:40+00:00",
+    "posted_at": "2027-01-02",
+    "company": "Talentgigs",
+    "title": "Full Stack Engineer",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.linkedin.com/jobs/view/4507139238",
+    "score": 4.0,
+    "reason": "Location mismatch as the candidate targets Mumbai or remote, but this requires Bengaluru.",
+    "canonical_source": "linkedin",
+    "sources": [
+      "linkedin"
+    ],
+    "role_families": [
+      "SOFTWARE"
+    ],
+    "matched_roles": [
+      "Full Stack Engineer"
+    ],
+    "fit_score": 4.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:y-software-incjobsai-ml-engineer": {
+    "first_seen": "2027-01-02T10:44:40+00:00",
+    "posted_at": "Sat, 02 Jan 2027 05:23:20 GMT",
+    "company": "Remote Employer",
+    "title": "AI/ML Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/triunity-software-inc/jobs/ai-ml-engineer",
+    "score": 5.0,
+    "reason": "Seniority and experience requirements are vague, and location specifies Austin, TX.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI/ML Engineer",
+      "ML Engineer"
+    ],
+    "fit_score": 5.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
+  },
+  "himalayas:rss:ogiesjobsentry-level-ai-engineer": {
+    "first_seen": "2027-01-02T10:44:40+00:00",
+    "posted_at": "Sat, 02 Jan 2027 09:26:58 GMT",
+    "company": "Remote Employer",
+    "title": "Entry Level AI Engineer",
+    "location": "Remote",
+    "url": "https://himalayas.app/companies/red-hawk-technologies/jobs/entry-level-ai-engineer",
+    "score": 9.0,
+    "reason": "Perfect match for a junior AI engineer with 0-1 years experience seeking remote work.",
+    "canonical_source": "himalayas",
+    "sources": [
+      "himalayas"
+    ],
+    "role_families": [
+      "AI_CORE"
+    ],
+    "matched_roles": [
+      "AI Engineer"
+    ],
+    "fit_score": 9.0,
+    "emailed": true,
+    "applied": false,
+    "applied_on": null
   }
 }
